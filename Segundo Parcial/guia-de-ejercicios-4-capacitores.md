@@ -12,7 +12,7 @@ Un capacitor guarda carga y energía. Se empieza por $Q = CV$ y la energía como
 
 ### Ejercicio 1
 
-**Nivel:** 🟢 Concepto · **Fuente:** ejercicio propio · **Tipo de la guía de resolución:** [1. Capacitores con llaves: energía disipada](guia-de-resolucion.md#1-capacitores-con-llaves-energ%C3%ADa-disipada)
+**Nivel:** 🟢 Concepto · **Fuente:** ejercicio propio · **Tipo de la guía de resolución:** [1. Capacitores con llaves: energía disipada](guia-de-resolucion-4-capacitores.md#1-capacitores-con-llaves-energ%C3%ADa-disipada)
 
 Un capacitor de 10 μF se conecta a una pila de 12 V y se espera hasta que deja de circular corriente.
 
@@ -74,7 +74,7 @@ $$U = \tfrac12CV^2 = \tfrac12\cdot10\cdot12^2\ \mu\text{J} = 720\ \mu\text{J}$$
 
 ### Ejercicio 2
 
-**Nivel:** 🟢 Concepto · **Fuente:** ejercicio propio · **Tipo de la guía de resolución:** [1. Capacitores con llaves: energía disipada](guia-de-resolucion.md#1-capacitores-con-llaves-energ%C3%ADa-disipada)
+**Nivel:** 🟢 Concepto · **Fuente:** ejercicio propio · **Tipo de la guía de resolución:** [1. Capacitores con llaves: energía disipada](guia-de-resolucion-4-capacitores.md#1-capacitores-con-llaves-energ%C3%ADa-disipada)
 
 Se tienen dos capacitores, $C_1 = 3$ μF y $C_2 = 6$ μF, y una pila de 12 V.
 
@@ -138,7 +138,7 @@ En serie, el capacitor más chico se queda con la mayor tensión ($V = Q/C$ con 
 
 ### Ejercicio 3
 
-**Nivel:** 🟢 Concepto · **Fuente:** ejercicio propio · **Tipo de la guía de resolución:** [1. Capacitores con llaves: energía disipada](guia-de-resolucion.md#1-capacitores-con-llaves-energ%C3%ADa-disipada)
+**Nivel:** 🟢 Concepto · **Fuente:** ejercicio propio · **Tipo de la guía de resolución:** [1. Capacitores con llaves: energía disipada](guia-de-resolucion-4-capacitores.md#1-capacitores-con-llaves-energ%C3%ADa-disipada)
 
 Una pila de 20 V carga, a través de una resistencia $R$ de valor desconocido, un capacitor de 5 μF inicialmente descargado. Se espera hasta que deja de circular corriente.
 
@@ -201,7 +201,7 @@ No depende de $R$: con una resistencia grande la corriente es chica pero dura m�
 
 ### Ejercicio 4
 
-**Nivel:** 🟡 Práctica · **Fuente:** [Práctica de Capacitores y dieléctricos, Ej. 1](../4%20-%20Capacitores%20y%20Diel%C3%A9ctricos/practica.md#ejercicio-1) (enunciado textual de la guía de la cátedra) · **Tipo de la guía de resolución:** [1. Capacitores con llaves: energía disipada](guia-de-resolucion.md#1-capacitores-con-llaves-energ%C3%ADa-disipada)
+**Nivel:** 🟡 Práctica · **Fuente:** [Práctica de Capacitores y dieléctricos, Ej. 1](../4%20-%20Capacitores%20y%20Diel%C3%A9ctricos/practica.md#ejercicio-1) (enunciado textual de la guía de la cátedra) · **Tipo de la guía de resolución:** [1. Capacitores con llaves: energía disipada](guia-de-resolucion-4-capacitores.md#1-capacitores-con-llaves-energ%C3%ADa-disipada)
 
 Los capacitores del circuito de la figura valen *C<sub>1</sub>*=4μF; *C<sub>2</sub>*=6μF; *C<sub>3</sub>*=12,6μF; *C<sub>4</sub>*=2μF; *C<sub>5</sub>*=8μF. En régimen estacionario, calcule:
 
@@ -312,7 +312,7 @@ Total: 7500 μJ. Control: $\tfrac12C_{eq}V^2 = \tfrac12\cdot6\cdot50^2 = 7500\ \
 
 ### Ejercicio 5
 
-**Nivel:** 🟡 Práctica · **Fuente:** [Práctica de Capacitores y dieléctricos, Ej. 5](../4%20-%20Capacitores%20y%20Diel%C3%A9ctricos/practica.md#ejercicio-5) (enunciado textual de la guía de la cátedra) · **Tipo de la guía de resolución:** [1. Capacitores con llaves: energía disipada](guia-de-resolucion.md#1-capacitores-con-llaves-energ%C3%ADa-disipada)
+**Nivel:** 🟡 Práctica · **Fuente:** [Práctica de Capacitores y dieléctricos, Ej. 5](../4%20-%20Capacitores%20y%20Diel%C3%A9ctricos/practica.md#ejercicio-5) (enunciado textual de la guía de la cátedra) · **Tipo de la guía de resolución:** [1. Capacitores con llaves: energía disipada](guia-de-resolucion-4-capacitores.md#1-capacitores-con-llaves-energ%C3%ADa-disipada)
 
 Los capacitores *C<sub>1</sub>* = 12μF y *C<sub>2</sub>*= 6μF de la figura se cargan con la llave en la posición (1). Una vez cargados se lleva la llave a la posición (2). Suponiendo que el capacitor *C<sub>3</sub>* = 2μF está inicialmente descargado, calcule:
 
@@ -384,7 +384,7 @@ La energía disminuye: la diferencia se disipa en los cables durante la redistri
 
 ### Ejercicio 6
 
-**Nivel:** 🟡 Práctica · **Fuente:** ejercicio propio · **Tipo de la guía de resolución:** [16. RLC serie con la frecuencia de resonancia como dato](guia-de-resolucion.md#16-rlc-serie-con-la-frecuencia-de-resonancia-como-dato)
+**Nivel:** 🟡 Práctica · **Fuente:** ejercicio propio · **Tipo de la guía de resolución:** [16. RLC serie con la frecuencia de resonancia como dato](guia-de-resolucion-7-alterna.md#16-rlc-serie-con-la-frecuencia-de-resonancia-como-dato)
 
 Un capacitor cilíndrico está formado por un cilindro metálico interior de radio $a = 1$ mm y una cáscara cilíndrica coaxial de radio $b = 5$ mm, ambos de largo $\ell = 2$ m, con vacío entre ellos.
 
@@ -445,7 +445,7 @@ $$E(a) = \frac{V}{a\ln(b/a)} = \frac{100}{10^{-3}\cdot1{,}609}\ \tfrac{\text{V}}
 
 ### Ejercicio 7
 
-**Nivel:** 🔴 Parcial · **Fuente:** [1er Recuperatorio del 2º Parcial — 12/12/2024, Ej. 1](2024-12-12-1er-recuperatorio-2do-parcial.md#ejercicio-1) (enunciado textual) · **Tipo de la guía de resolución:** [1. Capacitores con llaves: energía disipada](guia-de-resolucion.md#1-capacitores-con-llaves-energ%C3%ADa-disipada)
+**Nivel:** 🔴 Parcial · **Fuente:** [1er Recuperatorio del 2º Parcial — 12/12/2024, Ej. 1](2024-12-12-1er-recuperatorio-2do-parcial.md#ejercicio-1) (enunciado textual) · **Tipo de la guía de resolución:** [1. Capacitores con llaves: energía disipada](guia-de-resolucion-4-capacitores.md#1-capacitores-con-llaves-energ%C3%ADa-disipada)
 
 **Probabilidad de que aparezca uno parecido:** ≈ 65 % · el tipo 1 apareció en 2 de los 3 exámenes desde 2024 (antes no se tomaba), la última vez el 12/12/2024 ([cómo se calcula](guia-de-ejercicios.md#composición-de-los-parciales)).
 
@@ -503,7 +503,7 @@ $$V_f = \frac{1200\ \mu\text{C}}{50\ \mu\text{F}} = 24\ \text{V} \qquad U_f = \t
 
 ### Ejercicio 8
 
-**Nivel:** 🔴 Parcial · **Fuente:** [2º Parcial — 28/11/2024, Ej. 1](2024-11-28-2do-parcial.md#ejercicio-1) (enunciado textual) · **Tipo de la guía de resolución:** [1. Capacitores con llaves: energía disipada](guia-de-resolucion.md#1-capacitores-con-llaves-energ%C3%ADa-disipada)
+**Nivel:** 🔴 Parcial · **Fuente:** [2º Parcial — 28/11/2024, Ej. 1](2024-11-28-2do-parcial.md#ejercicio-1) (enunciado textual) · **Tipo de la guía de resolución:** [1. Capacitores con llaves: energía disipada](guia-de-resolucion-4-capacitores.md#1-capacitores-con-llaves-energ%C3%ADa-disipada)
 
 **Probabilidad de que aparezca uno parecido:** ≈ 65 % · el tipo 1 apareció en 2 de los 3 exámenes desde 2024 (antes no se tomaba), la última vez el 12/12/2024 ([cómo se calcula](guia-de-ejercicios.md#composición-de-los-parciales)).
 

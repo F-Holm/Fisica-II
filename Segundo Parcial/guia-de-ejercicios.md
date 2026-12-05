@@ -71,25 +71,25 @@ Son estimaciones con pocos datos (10 exámenes, y de 2025 hay uno solo). Sirven 
 
 | Unidad | Tipo | Probabilidad | Ejercicio de esta guía |
 |---|---|---|---|
-| 4 | [1. Capacitores con llaves](guia-de-resolucion.md#1-capacitores-con-llaves-energ%C3%ADa-disipada) | **≈ 65 %** | [7](guia-de-ejercicios-4-capacitores.md#ejercicio-7) · [8](guia-de-ejercicios-4-capacitores.md#ejercicio-8) |
-| 5 | [6. Hilo doblado: Biot-Savart por tramos](guia-de-resolucion.md#6-hilo-doblado-biot-savart-por-tramos) | **≈ 55 %** | [25](guia-de-ejercicios-5-magnetostatica.md#ejercicio-25) |
-| 5 | [2. Hilos paralelos: campo y punto de campo nulo](guia-de-resolucion.md#2-hilos-paralelos-campo-en-un-punto-y-punto-de-campo-nulo) | **≈ 45 %** | [21](guia-de-ejercicios-5-magnetostatica.md#ejercicio-21) |
-| 5 | [5. Espiras: campo en el centro](guia-de-resolucion.md#5-espiras-campo-en-el-centro) | ≈ 40 % | [23](guia-de-ejercicios-5-magnetostatica.md#ejercicio-23) |
-| 7 | [17. Dos capacitores posibles](guia-de-resolucion.md#17-dos-capacitores-posibles-corregir-el-factor-de-potencia) | ≈ 40 % | [52](guia-de-ejercicios-7-alterna.md#ejercicio-52) |
-| 7 | [16. RLC con la frecuencia de resonancia como dato](guia-de-resolucion.md#16-rlc-serie-con-la-frecuencia-de-resonancia-como-dato) | ≈ 30 % | [51](guia-de-ejercicios-7-alterna.md#ejercicio-51) |
-| 5 | [3. Fuerza entre hilos](guia-de-resolucion.md#3-fuerza-entre-hilos) | ≈ 25 % | [22](guia-de-ejercicios-5-magnetostatica.md#ejercicio-22) |
-| 6 | [10. Barra sobre rieles](guia-de-resolucion.md#10-barra-sobre-rieles) | ≈ 25 % | [40](guia-de-ejercicios-6-induccion.md#ejercicio-40) |
-| 6 | [11. Barra que se mueve junto a un hilo](guia-de-resolucion.md#11-barra-que-se-mueve-junto-a-un-hilo) | ≈ 25 % | [41](guia-de-ejercicios-6-induccion.md#ejercicio-41) |
-| 6 | [14. Solenoide: campo, inductancia, energía](guia-de-resolucion.md#14-solenoide-campo-inductancia-energ%C3%ADa-y-longitud) | ≈ 25 % | [44](guia-de-ejercicios-6-induccion.md#ejercicio-44) |
-| 7 | [15. RLC serie a partir de mediciones](guia-de-resolucion.md#15-rlc-serie-a-partir-de-mediciones) | ≈ 25 % | [50](guia-de-ejercicios-7-alterna.md#ejercicio-50) |
-| 5 | [4. Campo en 3D (anillo + hilo)](guia-de-resolucion.md#4-campo-en-3d-anillo--hilo-y-fuerza-sobre-una-carga) | ≈ 15 % | [24](guia-de-ejercicios-5-magnetostatica.md#ejercicio-24) |
-| 5 | [7. Carga en un campo magnético](guia-de-resolucion.md#7-movimiento-de-una-carga-en-un-campo-magn%C3%A9tico) | ≈ 15 % | [26](guia-de-ejercicios-5-magnetostatica.md#ejercicio-26) |
-| 6 | [9. Espira junto a un hilo](guia-de-resolucion.md#9-espira-junto-a-un-hilo-flujo-con-integral) | ≈ 15 % | [39](guia-de-ejercicios-6-induccion.md#ejercicio-39) |
-| 6 | [13. Autoinductancia e inductancia mutua](guia-de-resolucion.md#13-autoinductancia-e-inductancia-mutua-de-solenoides) | ≈ 15 % | [43](guia-de-ejercicios-6-induccion.md#ejercicio-43) |
-| 7 | [18. Diagrama de fasores](guia-de-resolucion.md#18-diagrama-de-fasores-identificar-los-elementos) | ≈ 15 % | [53](guia-de-ejercicios-7-alterna.md#ejercicio-53) |
-| 6 | [8. Bobina en un campo que varía](guia-de-resolucion.md#8-bobina-en-un-campo-que-var%C3%ADa-con-el-tiempo) | ≈ 10 % | [38](guia-de-ejercicios-6-induccion.md#ejercicio-38) |
-| 6 | [12. Barra que gira](guia-de-resolucion.md#12-barra-que-gira) | ≈ 10 % | [42](guia-de-ejercicios-6-induccion.md#ejercicio-42) |
-| 7 | [19. Verdadero o falso sobre RLC](guia-de-resolucion.md#19-afirmaciones-verdaderas-o-falsas-sobre-rlc) | ≈ 10 % | [54](guia-de-ejercicios-7-alterna.md#ejercicio-54) |
+| 4 | [1. Capacitores con llaves](guia-de-resolucion-4-capacitores.md#1-capacitores-con-llaves-energ%C3%ADa-disipada) | **≈ 65 %** | [7](guia-de-ejercicios-4-capacitores.md#ejercicio-7) · [8](guia-de-ejercicios-4-capacitores.md#ejercicio-8) |
+| 5 | [6. Hilo doblado: Biot-Savart por tramos](guia-de-resolucion-5-magnetostatica.md#6-hilo-doblado-biot-savart-por-tramos) | **≈ 55 %** | [25](guia-de-ejercicios-5-magnetostatica.md#ejercicio-25) |
+| 5 | [2. Hilos paralelos: campo y punto de campo nulo](guia-de-resolucion-5-magnetostatica.md#2-hilos-paralelos-campo-en-un-punto-y-punto-de-campo-nulo) | **≈ 45 %** | [21](guia-de-ejercicios-5-magnetostatica.md#ejercicio-21) |
+| 5 | [5. Espiras: campo en el centro](guia-de-resolucion-5-magnetostatica.md#5-espiras-campo-en-el-centro) | ≈ 40 % | [23](guia-de-ejercicios-5-magnetostatica.md#ejercicio-23) |
+| 7 | [17. Dos capacitores posibles](guia-de-resolucion-7-alterna.md#17-dos-capacitores-posibles-corregir-el-factor-de-potencia) | ≈ 40 % | [52](guia-de-ejercicios-7-alterna.md#ejercicio-52) |
+| 7 | [16. RLC con la frecuencia de resonancia como dato](guia-de-resolucion-7-alterna.md#16-rlc-serie-con-la-frecuencia-de-resonancia-como-dato) | ≈ 30 % | [51](guia-de-ejercicios-7-alterna.md#ejercicio-51) |
+| 5 | [3. Fuerza entre hilos](guia-de-resolucion-5-magnetostatica.md#3-fuerza-entre-hilos) | ≈ 25 % | [22](guia-de-ejercicios-5-magnetostatica.md#ejercicio-22) |
+| 6 | [10. Barra sobre rieles](guia-de-resolucion-6-induccion.md#10-barra-sobre-rieles) | ≈ 25 % | [40](guia-de-ejercicios-6-induccion.md#ejercicio-40) |
+| 6 | [11. Barra que se mueve junto a un hilo](guia-de-resolucion-6-induccion.md#11-barra-que-se-mueve-junto-a-un-hilo) | ≈ 25 % | [41](guia-de-ejercicios-6-induccion.md#ejercicio-41) |
+| 6 | [14. Solenoide: campo, inductancia, energía](guia-de-resolucion-6-induccion.md#14-solenoide-campo-inductancia-energ%C3%ADa-y-longitud) | ≈ 25 % | [44](guia-de-ejercicios-6-induccion.md#ejercicio-44) |
+| 7 | [15. RLC serie a partir de mediciones](guia-de-resolucion-7-alterna.md#15-rlc-serie-a-partir-de-mediciones) | ≈ 25 % | [50](guia-de-ejercicios-7-alterna.md#ejercicio-50) |
+| 5 | [4. Campo en 3D (anillo + hilo)](guia-de-resolucion-5-magnetostatica.md#4-campo-en-3d-anillo--hilo-y-fuerza-sobre-una-carga) | ≈ 15 % | [24](guia-de-ejercicios-5-magnetostatica.md#ejercicio-24) |
+| 5 | [7. Carga en un campo magnético](guia-de-resolucion-5-magnetostatica.md#7-movimiento-de-una-carga-en-un-campo-magn%C3%A9tico) | ≈ 15 % | [26](guia-de-ejercicios-5-magnetostatica.md#ejercicio-26) |
+| 6 | [9. Espira junto a un hilo](guia-de-resolucion-6-induccion.md#9-espira-junto-a-un-hilo-flujo-con-integral) | ≈ 15 % | [39](guia-de-ejercicios-6-induccion.md#ejercicio-39) |
+| 6 | [13. Autoinductancia e inductancia mutua](guia-de-resolucion-6-induccion.md#13-autoinductancia-e-inductancia-mutua-de-solenoides) | ≈ 15 % | [43](guia-de-ejercicios-6-induccion.md#ejercicio-43) |
+| 7 | [18. Diagrama de fasores](guia-de-resolucion-7-alterna.md#18-diagrama-de-fasores-identificar-los-elementos) | ≈ 15 % | [53](guia-de-ejercicios-7-alterna.md#ejercicio-53) |
+| 6 | [8. Bobina en un campo que varía](guia-de-resolucion-6-induccion.md#8-bobina-en-un-campo-que-var%C3%ADa-con-el-tiempo) | ≈ 10 % | [38](guia-de-ejercicios-6-induccion.md#ejercicio-38) |
+| 6 | [12. Barra que gira](guia-de-resolucion-6-induccion.md#12-barra-que-gira) | ≈ 10 % | [42](guia-de-ejercicios-6-induccion.md#ejercicio-42) |
+| 7 | [19. Verdadero o falso sobre RLC](guia-de-resolucion-7-alterna.md#19-afirmaciones-verdaderas-o-falsas-sobre-rlc) | ≈ 10 % | [54](guia-de-ejercicios-7-alterna.md#ejercicio-54) |
 
 Las probabilidades no suman 100 % porque cada examen tiene varios ejercicios. Dentro de cada unidad sí se reparten: en promedio sale 1 de inducción y 1 de alterna, así que conviene saber resolver todos los tipos de esas unidades, empezando por los de mayor porcentaje.
 

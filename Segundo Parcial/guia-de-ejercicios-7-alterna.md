@@ -12,7 +12,7 @@ Con tensión alterna, cada elemento (R, L, C) relaciona tensión y corriente de 
 
 ### Ejercicio 45
 
-**Nivel:** 🟢 Concepto · **Fuente:** ejercicio propio · **Tipo de la guía de resolución:** [15. RLC serie a partir de mediciones](guia-de-resolucion.md#15-rlc-serie-a-partir-de-mediciones)
+**Nivel:** 🟢 Concepto · **Fuente:** ejercicio propio · **Tipo de la guía de resolución:** [15. RLC serie a partir de mediciones](guia-de-resolucion-7-alterna.md#15-rlc-serie-a-partir-de-mediciones)
 
 La tensión de la red domiciliaria es de 220 V eficaces a 50 Hz.
 
@@ -73,7 +73,7 @@ $$I_{EF} = \frac{V_{EF}}{R} = \frac{220}{100} = 2{,}2\ \text{A} \qquad P = \frac
 
 ### Ejercicio 46
 
-**Nivel:** 🟢 Concepto · **Fuente:** ejercicio propio · **Tipo de la guía de resolución:** [15. RLC serie a partir de mediciones](guia-de-resolucion.md#15-rlc-serie-a-partir-de-mediciones)
+**Nivel:** 🟢 Concepto · **Fuente:** ejercicio propio · **Tipo de la guía de resolución:** [15. RLC serie a partir de mediciones](guia-de-resolucion-7-alterna.md#15-rlc-serie-a-partir-de-mediciones)
 
 Se tienen una bobina ideal de 0,2 H y un capacitor de 50 μF.
 
@@ -144,7 +144,7 @@ Es la **frecuencia de resonancia** de un circuito con esta bobina y este capacit
 
 ### Ejercicio 47
 
-**Nivel:** 🟡 Práctica · **Fuente:** [Práctica de Corriente alterna, Ej. 1](../7%20-%20Corriente%20Alterna/practica.md#ejercicio-1) (enunciado textual de la guía de la cátedra) · **Tipo de la guía de resolución:** [15. RLC serie a partir de mediciones](guia-de-resolucion.md#15-rlc-serie-a-partir-de-mediciones)
+**Nivel:** 🟡 Práctica · **Fuente:** [Práctica de Corriente alterna, Ej. 1](../7%20-%20Corriente%20Alterna/practica.md#ejercicio-1) (enunciado textual de la guía de la cátedra) · **Tipo de la guía de resolución:** [15. RLC serie a partir de mediciones](guia-de-resolucion-7-alterna.md#15-rlc-serie-a-partir-de-mediciones)
 
 Un generador de corriente alterna que entrega 100V de tensión eficaz a 50 Hz se halla conectado a un circuito RC serie. Por el circuito circula una corriente eficaz *i<sub>ef</sub>*= 0,2 sen (2π50 t + π/3) A.
 
@@ -260,7 +260,7 @@ $$L = \frac{1}{(2\omega)^2C} = \frac{1}{628{,}3^2\cdot7{,}35\times10^{-6}}\ \tex
 
 ### Ejercicio 48
 
-**Nivel:** 🟡 Práctica · **Fuente:** [Práctica de Corriente alterna, Ej. 4](../7%20-%20Corriente%20Alterna/practica.md#ejercicio-4) (enunciado textual de la guía de la cátedra) · **Tipo de la guía de resolución:** [18. Diagrama de fasores: identificar los elementos](guia-de-resolucion.md#18-diagrama-de-fasores-identificar-los-elementos)
+**Nivel:** 🟡 Práctica · **Fuente:** [Práctica de Corriente alterna, Ej. 4](../7%20-%20Corriente%20Alterna/practica.md#ejercicio-4) (enunciado textual de la guía de la cátedra) · **Tipo de la guía de resolución:** [18. Diagrama de fasores: identificar los elementos](guia-de-resolucion-7-alterna.md#18-diagrama-de-fasores-identificar-los-elementos)
 
 El diagrama de fases de la figura corresponde a un circuito de CA de sólo dos elementos pasivos que disipa 40W a 50Hz. Calcule el valor de esos elementos.
 
@@ -327,7 +327,7 @@ $$C = \frac{1}{314{,}16\cdot34{,}6}\ \text{F} = 92\ \mu\text{F}$$
 
 ### Ejercicio 49
 
-**Nivel:** 🟡 Práctica · **Fuente:** ejercicio propio · **Tipo de la guía de resolución:** [16. RLC serie con la frecuencia de resonancia como dato](guia-de-resolucion.md#16-rlc-serie-con-la-frecuencia-de-resonancia-como-dato)
+**Nivel:** 🟡 Práctica · **Fuente:** ejercicio propio · **Tipo de la guía de resolución:** [16. RLC serie con la frecuencia de resonancia como dato](guia-de-resolucion-7-alterna.md#16-rlc-serie-con-la-frecuencia-de-resonancia-como-dato)
 
 Un circuito RLC serie tiene $R = 10$ Ω, $L = 0{,}1$ H y $C = 100$ μF, y está alimentado por un generador de 20 V eficaces y frecuencia variable.
 
@@ -400,7 +400,7 @@ $X_C > X_L$: **capacitivo**, la corriente adelanta 55,7°. Es lo esperable: 40 H
 
 ### Ejercicio 50
 
-**Nivel:** 🔴 Parcial · **Fuente:** [2º Parcial — 03/12/2020, Ej. 5](2020-12-03-2do-parcial.md#ejercicio-5) (enunciado textual) · **Tipo de la guía de resolución:** [15. RLC serie a partir de mediciones](guia-de-resolucion.md#15-rlc-serie-a-partir-de-mediciones)
+**Nivel:** 🔴 Parcial · **Fuente:** [2º Parcial — 03/12/2020, Ej. 5](2020-12-03-2do-parcial.md#ejercicio-5) (enunciado textual) · **Tipo de la guía de resolución:** [15. RLC serie a partir de mediciones](guia-de-resolucion-7-alterna.md#15-rlc-serie-a-partir-de-mediciones)
 
 **Probabilidad de que aparezca uno parecido:** ≈ 25 % · el tipo 15 apareció en 3 de los 10 exámenes, la última vez el 09/12/2021 ([cómo se calcula](guia-de-ejercicios.md#composición-de-los-parciales)).
 
@@ -477,7 +477,7 @@ Coherente: capacitivo y $50 < 76{,}3$ Hz ✓.
 
 ### Ejercicio 51
 
-**Nivel:** 🔴 Parcial · **Fuente:** [2º Parcial — 25/11/2021, Ej. 4](2021-11-25-2do-parcial.md#ejercicio-4) (enunciado textual) · **Tipo de la guía de resolución:** [16. RLC serie con la frecuencia de resonancia como dato](guia-de-resolucion.md#16-rlc-serie-con-la-frecuencia-de-resonancia-como-dato)
+**Nivel:** 🔴 Parcial · **Fuente:** [2º Parcial — 25/11/2021, Ej. 4](2021-11-25-2do-parcial.md#ejercicio-4) (enunciado textual) · **Tipo de la guía de resolución:** [16. RLC serie con la frecuencia de resonancia como dato](guia-de-resolucion-7-alterna.md#16-rlc-serie-con-la-frecuencia-de-resonancia-como-dato)
 
 **Probabilidad de que aparezca uno parecido:** ≈ 30 % · el tipo 16 apareció en 3 de los 10 exámenes, la última vez el 12/12/2024 ([cómo se calcula](guia-de-ejercicios.md#composición-de-los-parciales)).
 
@@ -509,7 +509,7 @@ En c), cada elemento tiene su propia "resistencia" ($R$, $X_L$, $X_C$), y su ten
 
 #### Ítem a)
 
-De $S = V_{EF}I_{EF}$: $V_{EF} = S/I_{EF} = 100$ V. Del módulo de $v = Zi$: $Z = V_{EF}/I_{EF} = 100/0{,}6 = 166{,}7\ \Omega$. De la parte real de $Z$: $R = Z\cos30^\circ = 144{,}3\ \Omega$. (Estas tres relaciones se deducen en el [tipo 15](guia-de-resolucion.md#15-rlc-serie-a-partir-de-mediciones).)
+De $S = V_{EF}I_{EF}$: $V_{EF} = S/I_{EF} = 100$ V. Del módulo de $v = Zi$: $Z = V_{EF}/I_{EF} = 100/0{,}6 = 166{,}7\ \Omega$. De la parte real de $Z$: $R = Z\cos30^\circ = 144{,}3\ \Omega$. (Estas tres relaciones se deducen en el [tipo 15](guia-de-resolucion-7-alterna.md#15-rlc-serie-a-partir-de-mediciones).)
 
 #### Ítem b)
 
@@ -543,7 +543,7 @@ $$V_R = 86{,}6\ \text{V} \qquad V_L = 89\ \text{V} \qquad V_C = 138{,}8\ \text{V
 
 ### Ejercicio 52
 
-**Nivel:** 🔴 Parcial · **Fuente:** [Simulacro del 2º Parcial (sin fecha), Ej. 5](simulacro-2do-parcial.md#ejercicio-5) (enunciado textual) · **Tipo de la guía de resolución:** [17. Dos capacitores posibles (corregir el factor de potencia)](guia-de-resolucion.md#17-dos-capacitores-posibles-corregir-el-factor-de-potencia)
+**Nivel:** 🔴 Parcial · **Fuente:** [Simulacro del 2º Parcial (sin fecha), Ej. 5](simulacro-2do-parcial.md#ejercicio-5) (enunciado textual) · **Tipo de la guía de resolución:** [17. Dos capacitores posibles (corregir el factor de potencia)](guia-de-resolucion-7-alterna.md#17-dos-capacitores-posibles-corregir-el-factor-de-potencia)
 
 **Probabilidad de que aparezca uno parecido:** ≈ 40 % · el tipo 17 apareció en 4 de los 10 exámenes, la última vez el 28/11/2024 ([cómo se calcula](guia-de-ejercicios.md#composición-de-los-parciales)).
 
@@ -613,7 +613,7 @@ $$X_C = 5{,}33 + 1{,}94 = 7{,}27\ \Omega \Rightarrow C_2 = \frac{1}{100\pi\cdot7
 
 ### Ejercicio 53
 
-**Nivel:** 🔴 Parcial · **Fuente:** [2º Parcial (Tema 2) — 27/11/2025, Ej. 4](2025-11-27-2do-parcial-tema-2.md#ejercicio-4) (enunciado textual) · **Tipo de la guía de resolución:** [18. Diagrama de fasores: identificar los elementos](guia-de-resolucion.md#18-diagrama-de-fasores-identificar-los-elementos)
+**Nivel:** 🔴 Parcial · **Fuente:** [2º Parcial (Tema 2) — 27/11/2025, Ej. 4](2025-11-27-2do-parcial-tema-2.md#ejercicio-4) (enunciado textual) · **Tipo de la guía de resolución:** [18. Diagrama de fasores: identificar los elementos](guia-de-resolucion-7-alterna.md#18-diagrama-de-fasores-identificar-los-elementos)
 
 **Probabilidad de que aparezca uno parecido:** ≈ 15 % · el tipo 18 apareció en 1 de los 10 exámenes, la última vez el 27/11/2025 ([cómo se calcula](guia-de-ejercicios.md#composición-de-los-parciales)).
 
@@ -667,7 +667,7 @@ El ángulo del dibujo es esquemático: solo importa cuál fasor va adelante.
 
 ### Ejercicio 54
 
-**Nivel:** 🔴 Parcial · **Fuente:** [2º Recuperatorio del 2º Parcial — 19/02/2021, Ej. 5](2021-02-19-2do-recuperatorio-2do-parcial.md#ejercicio-5) (enunciado textual) · **Tipo de la guía de resolución:** [19. Afirmaciones verdaderas o falsas sobre RLC](guia-de-resolucion.md#19-afirmaciones-verdaderas-o-falsas-sobre-rlc)
+**Nivel:** 🔴 Parcial · **Fuente:** [2º Recuperatorio del 2º Parcial — 19/02/2021, Ej. 5](2021-02-19-2do-recuperatorio-2do-parcial.md#ejercicio-5) (enunciado textual) · **Tipo de la guía de resolución:** [19. Afirmaciones verdaderas o falsas sobre RLC](guia-de-resolucion-7-alterna.md#19-afirmaciones-verdaderas-o-falsas-sobre-rlc)
 
 **Probabilidad de que aparezca uno parecido:** ≈ 10 % · el tipo 19 apareció en 1 de los 10 exámenes, la última vez el 19/02/2021 ([cómo se calcula](guia-de-ejercicios.md#composición-de-los-parciales)).
 
