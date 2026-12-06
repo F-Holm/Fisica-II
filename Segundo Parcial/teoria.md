@@ -325,4 +325,4 @@ Ejemplos: [28/11/24 Ej 1](2024-11-28-2do-parcial.md#ejercicio-1), [12/12/24 Ej 1
 | Resonancia | $\omega_0 = 1/\sqrt{LC}$ |
 | Capacitores | $U = \tfrac12CV^2$; cilíndrico $2\pi\varepsilon_0\ell/\ln(b/a)$ |
 
-Tablas completas por tema: [Magnetostática](../5%20-%20Magnetost%C3%A1tica/teoria.md#14-tabla-de-fórmulas), [Inducción](../6%20-%20Inducci%C3%B3n%20Magn%C3%A9tica/teoria.md#14-tabla-de-fórmulas), [Corriente alterna](../7%20-%20Corriente%20Alterna/teoria.md#12-tabla-de-fórmulas).
+Formularios completos por tema (con la unidad de cada resultado): [Magnetostática](../5%20-%20Magnetost%C3%A1tica/teoria.md#formulario-de-la-unidad), [Inducción](../6%20-%20Inducci%C3%B3n%20Magn%C3%A9tica/teoria.md#formulario-de-la-unidad), [Corriente alterna](../7%20-%20Corriente%20Alterna/teoria.md#formulario-de-la-unidad).

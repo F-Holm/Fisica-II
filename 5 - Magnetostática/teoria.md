@@ -6,7 +6,71 @@ Ejercicios: [práctica del tema](practica.md).
 
 ---
 
+## Formulario de la unidad
+
+Todas las fórmulas de la unidad, agrupadas por tema. En **negrita** está la fórmula general, con la unidad de su resultado; debajo (↳) están sus casos particulares, que dan la misma magnitud salvo que se indique otra unidad. El § lleva a la sección donde se explica.
+
+### Fuerza sobre cargas ([§1](#1-fuerza-magnética-sobre-una-carga) a [§4](#4-aplicaciones-ciclotrón-selector-de-velocidades-espectrómetro))
+
+| Fórmula | Unidad del resultado |
+|---|---|
+| **Fuerza magnética:** $\vec F = q\ \vec v\times\vec B$, $\ F = \lvert q\rvert vB\ \mathrm{sen}\ \theta$ | N ($B$ en T = N/(A m)) |
+| ↳ Lorentz (con campo eléctrico): $\vec F = q\vec E + q\ \vec v\times\vec B$ | |
+| ↳ Selector de velocidades (no se desvía): $v = \dfrac EB$ | m/s |
+| **Movimiento circular** ($\vec v\perp\vec B$; sale de $\lvert q\rvert vB = mv^2/R$): radio $R = \dfrac{mv}{\lvert q\rvert B}$ | m |
+| ↳ Período: $T = \dfrac{2\pi m}{\lvert q\rvert B}$ (no depende de $v$) | s |
+| ↳ Frecuencia de ciclotrón: $f = \dfrac{\lvert q\rvert B}{2\pi m}$; pulsación $\omega = \dfrac{\lvert q\rvert B}{m}$ | Hz; rad/s |
+| ↳ Hélice ($\vec v$ oblicua): $R = \dfrac{mv_\perp}{\lvert q\rvert B}$, con $v_\perp = v\ \mathrm{sen}\ \theta$ | |
+| ↳ Paso de la hélice: $p = v_\parallel T$, con $v_\parallel = v\cos\theta$ | m |
+| ↳ Espectrómetro: $\dfrac{\lvert q\rvert}{m} = \dfrac{E}{R\ B_1B_2}$ | C/kg |
+| **Velocidad tras acelerarse** desde el reposo: $\lvert q\rvert\Delta V = \tfrac12mv^2$, $\ v = \sqrt{\dfrac{2\lvert q\rvert\Delta V}{m}}$ | m/s ($1\ \text{eV} = 1{,}6\times10^{-19}$ J) |
+
+### Fuerza sobre corrientes ([§5](#5-fuerza-sobre-un-conductor-con-corriente), [§6](#6-momento-sobre-una-espira-momento-dipolar-magnético), [§11](#11-fuerza-entre-dos-hilos-paralelos))
+
+| Fórmula | Unidad del resultado |
+|---|---|
+| **Fuerza sobre un conductor:** $\vec F = \displaystyle\int I\ d\vec\ell\times\vec B$ | N |
+| ↳ Tramo recto en campo uniforme: $\vec F = I\ \vec\ell\times\vec B$ | |
+| ↳ Cable de cualquier forma en campo uniforme: $\vec F = I\ \vec L_{AB}\times\vec B$ (segmento que une los extremos) | |
+| ↳ Espira cerrada en campo uniforme: $\vec F = 0$ | |
+| ↳ Entre dos hilos paralelos, por unidad de largo: $\dfrac F\ell = \dfrac{\mu_0 I_1I_2}{2\pi D}$ (paralelas se atraen) | N/m |
+| **Momento dipolar magnético:** $\vec\mu = N\ I\ A\ \hat n$ | A m² |
+| **Torque sobre una espira:** $\vec M = \vec\mu\times\vec B$, $\ M = NIAB\ \mathrm{sen}\ \theta$ | N m |
+
+### Campo de corrientes ([§7](#7-ley-de-biot-savart) a [§9](#9-ley-de-ampère))
+
+| Fórmula | Unidad del resultado |
+|---|---|
+| **Biot-Savart:** $d\vec B = \dfrac{\mu_0 I}{4\pi}\ \dfrac{d\vec\ell\times\hat r}{r^2}$ | T |
+| ↳ Tramo recto: $B = \dfrac{\mu_0 I}{4\pi y}(\mathrm{sen}\ \theta_2 - \mathrm{sen}\ \theta_1)$ | |
+| ↳ Hilo infinito: $B = \dfrac{\mu_0 I}{2\pi r}$ | |
+| ↳ Semiinfinito, frente a su extremo: $B = \dfrac{\mu_0 I}{4\pi r}$; en su prolongación: $B = 0$ | |
+| ↳ Espira cuadrada de lado $a$, en el centro: $B = \dfrac{2\sqrt2\ \mu_0 I}{\pi a}$ | |
+| ↳ Espira circular en su eje: $B = \dfrac{\mu_0 IR^2}{2(R^2 + z^2)^{3/2}}$; en el centro $\dfrac{\mu_0 I}{2R}$ | |
+| ↳ Arco, en su centro: $B = \dfrac{\mu_0 I}{2R}\ \dfrac{\theta_2 - \theta_1}{2\pi}$; semiespira $\dfrac{\mu_0 I}{4R}$ | |
+| ↳ Solenoide finito en su eje: $B = \dfrac{\mu_0 NI}{2\ell}(\cos\phi_1 + \cos\phi_2)$ | |
+| **Ampère:** $\oint_C\vec B\cdot d\vec\ell = \mu_0 I_C$ | T (despejando $B$) |
+| ↳ Hilo infinito: $B\ 2\pi r = \mu_0 I$ | |
+| ↳ Dentro de un cable de radio $a$: $B = \dfrac{\mu_0 I}{2\pi a^2}\ r$ | |
+| ↳ Solenoide infinito: $B = \mu_0 nI$, con $n = N/\ell$ | |
+| ↳ Toroide: $B = \mu_0 nI = \dfrac{\mu_0 NI}{2\pi R}$ | |
+| **Gauss para $B$:** $\oint_S\vec B\cdot\hat n\ ds = 0$ | Wb |
+
+### Flujo ([§12](#12-flujo-magnético))
+
+| Fórmula | Unidad del resultado |
+|---|---|
+| **Flujo magnético:** $\phi_B = \displaystyle\int_S\vec B\cdot\hat n\ ds$ | Wb = T m² |
+| ↳ Campo uniforme: $\phi = BA\cos\theta$ | |
+| ↳ Espira rectangular junto a un hilo: $\phi = \dfrac{\mu_0 Ic}{2\pi}\ln\dfrac{a + b}{a}$ | |
+
+**Constantes:** $\mu_0 = 4\pi\times10^{-7}$ T m/A ($\mu_0/2\pi = 2\times10^{-7}$, $\mu_0/4\pi = 10^{-7}$); $e = 1{,}6\times10^{-19}$ C; $m_e = 9{,}1\times10^{-31}$ kg; $m_p = 1{,}67\times10^{-27}$ kg.
+
+---
+
 ## Índice
+
+**[Formulario de la unidad](#formulario-de-la-unidad)**: todas las fórmulas, con la unidad de cada resultado.
 
 1. [Fuerza magnética sobre una carga](#1-fuerza-magnética-sobre-una-carga)
 2. [Fuerza de Lorentz y Gauss para B](#2-fuerza-de-lorentz-y-gauss-para-b)
@@ -21,7 +85,6 @@ Ejercicios: [práctica del tema](practica.md).
 11. [Fuerza entre dos hilos paralelos](#11-fuerza-entre-dos-hilos-paralelos)
 12. [Flujo magnético](#12-flujo-magnético)
 13. [Ejemplos resueltos en clase](#13-ejemplos-resueltos-en-clase)
-14. [Tabla de fórmulas](#14-tabla-de-fórmulas)
 
 ---
 
@@ -366,28 +429,3 @@ $I_1 = 100$ A, $I_2 = 10$ A, $a = b = 1$ cm, $c = 4$ cm. Las fuerzas sobre los l
 
 $$\vec F = c\ \frac{\mu_0I_1I_2}{2\pi}\left(\frac1a - \frac{1}{a + b}\right)\hat\imath = 4\times10^{-4}\ \text{N}\ \hat\imath$$
 
----
-
-## 14. Tabla de fórmulas
-
-| Tema | Fórmula |
-|---|---|
-| Fuerza sobre una carga | $\vec F = q\vec v\times\vec B$ |
-| Lorentz | $\vec F = q\vec E + q\vec v\times\vec B$ |
-| MCU | $R = mv/(\lvert q\rvert B)$, $T = 2\pi m/(\lvert q\rvert B)$, $\omega = \lvert q\rvert B/m$ |
-| Hélice | $R = mv_\perp/(\lvert q\rvert B)$, paso $p = v_\parallel T$ |
-| Selector | $v = E/B$ |
-| Espectrómetro | $\lvert q\rvert/m = E/(RB_1B_2)$ |
-| Conductor | $\vec F = I\vec\ell\times\vec B$, $d\vec F = I\ d\vec\ell\times\vec B$ |
-| Momento dipolar | $\vec\mu = NIA\hat n$, $\vec M = \vec\mu\times\vec B$ |
-| Biot-Savart | $d\vec B = \frac{\mu_0 I}{4\pi}\frac{d\vec\ell\times\hat r}{r^2}$ |
-| Hilo finito | $B = \frac{\mu_0 I}{4\pi y}(\sin\theta_2 - \sin\theta_1)$ |
-| Hilo infinito | $B = \mu_0 I/(2\pi r)$ |
-| Espira circular (eje) | $B = \mu_0 IR^2/[2(R^2 + z^2)^{3/2}]$; centro $\mu_0 I/(2R)$ |
-| Arco (centro) | $B = \frac{\mu_0 I}{2R}\frac{\Delta\theta}{2\pi}$ |
-| Espira cuadrada (centro) | $B = 2\sqrt2\mu_0 I/(\pi a)$ |
-| Solenoide | $B = \frac{\mu_0 NI}{2\ell}(\cos\phi_1 + \cos\phi_2)$; infinito $\mu_0 nI$ |
-| Ampère | $\oint\vec B\cdot d\vec\ell = \mu_0 I_C$ |
-| Gauss para B | $\oint\vec B\cdot\hat n\ ds = 0$ |
-| Hilos paralelos | $F/\ell = \mu_0 I_1I_2/(2\pi D)$ |
-| Flujo | $\phi_B = \int\vec B\cdot\hat n\ ds$ |

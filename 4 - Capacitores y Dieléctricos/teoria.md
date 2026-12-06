@@ -6,7 +6,82 @@ Ejercicios: [práctica del tema](practica.md).
 
 ---
 
+## Formulario de la unidad
+
+Todas las fórmulas de la unidad, agrupadas por tema. En **negrita** está la fórmula general, con la unidad de su resultado; debajo (↳) están sus casos particulares, que dan la misma magnitud salvo que se indique otra unidad. El § lleva a la sección donde se explica.
+
+### Capacidad ([§1](#1-capacitor-y-capacitancia) a [§4](#4-capacitor-esférico), [§6](#6-conexión-en-serie-y-en-paralelo), [§12](#12-dieléctricos-en-capacitores), [§16](#16-capacitores-con-varios-dieléctricos))
+
+| Fórmula | Unidad del resultado |
+|---|---|
+| **Capacidad:** $C = \dfrac QV$, con $V = \left\lvert\displaystyle\int\vec E\cdot d\vec\ell\right\rvert$ | F = C/V |
+| ↳ Plano: $C = \dfrac{\varepsilon A}{d}$ (vacío: $\varepsilon = \varepsilon_0$) | |
+| ↳ Cilíndrico: $C = \dfrac{2\pi\varepsilon\ell}{\ln(b/a)}$ | |
+| ↳ Esférico: $C = \dfrac{1}{k\left(\frac{1}{r_1} - \frac{1}{r_2}\right)} = \dfrac{4\pi\varepsilon_0 r_1r_2}{r_2 - r_1}$ | |
+| ↳ Esfera aislada: $C = 4\pi\varepsilon_0R = R/k$ | |
+| ↳ Con dieléctrico: $C = K\ C_0$ | |
+| ↳ Serie (misma $Q$): $\dfrac{1}{C_{eq}} = \sum\dfrac{1}{C_i}$ | |
+| ↳ Paralelo (misma $V$): $C_{eq} = \sum C_i$ | |
+| ↳ Dieléctricos uno al lado del otro (paralelo): $C = \dfrac{\varepsilon_1A_1}{d} + \dfrac{\varepsilon_2A_2}{d}$ | |
+| ↳ Dieléctricos apilados (serie): $\dfrac1C = \dfrac{d_1}{\varepsilon_1A} + \dfrac{d_2}{\varepsilon_2A}$ | |
+| ↳ Lámina metálica de espesor $e$: $C = \dfrac{\varepsilon_0A}{d - e}$ | |
+| ↳ Interfaz diagonal: $C = C_0\dfrac{K_1K_2}{K_1 - K_2}\ln\dfrac{K_1}{K_2}$ | |
+| **Campo en un capacitor plano:** $E = \dfrac{\sigma}{\varepsilon_0} = \dfrac{Q}{\varepsilon_0A}$, $\ V = Ed$ | V/m |
+| ↳ Con dieléctrico: $E = \dfrac{E_0}{K}$ | |
+
+### Redistribución de carga ([§7](#7-redistribución-de-carga-entre-capacitores))
+
+| Fórmula | Unidad del resultado |
+|---|---|
+| **Conservación de la carga en una isla:** $\sum Q_i' = \sum Q_i$ | C |
+| ↳ Malla sin batería: $\sum\dfrac{Q_i}{C_i} = 0$ (con los signos de las placas) | V |
+| ↳ Capacitores en serie: misma carga | |
+
+### Energía ([§8](#8-energía-almacenada), [§10](#10-densidad-de-energía-del-campo), [§13](#13-energía-con-dieléctrico-batería-conectada-o-desconectada))
+
+| Fórmula | Unidad del resultado |
+|---|---|
+| **Energía de un capacitor:** $U = \displaystyle\int_0^Q\frac qC\ dq = \frac{Q^2}{2C} = \frac{QV}{2} = \frac{CV^2}{2}$ | J |
+| ↳ Entregada por la batería al cargar: $U_{BAT} = V_{BAT}\ Q$ (la mitad se disipa) | |
+| ↳ Conjunto: $U_T = \tfrac12C_{eq}V^2$ | |
+| ↳ Desde el campo: $U = \displaystyle\int u\ dVol$ | |
+| ↳ Dieléctrico con batería conectada: $U = KU_0$; desconectado: $U = U_0/K$ | |
+| **Densidad de energía:** $u = \tfrac12\varepsilon E^2 = \tfrac12\vec D\cdot\vec E$ | J/m³ |
+
+### Transitorios RC ([§9](#9-transitorios-rc-carga-y-descarga))
+
+| Fórmula | Unidad del resultado |
+|---|---|
+| **Carga en función del tiempo:** sale de la malla $V - RI - Q/C = 0$, con $I = dQ/dt$ | C |
+| ↳ Carga: $Q(t) = CV\left(1 - e^{-t/RC}\right)$ | |
+| ↳ Descarga: $Q(t) = Q_0\ e^{-t/RC}$ | |
+| **Corriente:** $I = \lvert dQ/dt\rvert$ | A |
+| ↳ Carga: $I(t) = \dfrac VR\ e^{-t/RC}$ | |
+| ↳ Descarga: $I(t) = \dfrac{Q_0}{RC}\ e^{-t/RC}$ | |
+| **Constante de tiempo:** $\tau = RC$ (estacionario para $t > 5\tau$) | s |
+
+### Dieléctricos ([§11](#11-dipolo-en-un-campo-externo), [§12](#12-dieléctricos-en-capacitores), [§14](#14-polarización-y-desplazamiento-eléctrico), [§15](#15-condiciones-de-contorno-entre-dos-dieléctricos))
+
+| Fórmula | Unidad del resultado |
+|---|---|
+| **Momento dipolar:** $\vec p = q\ \vec d$ | C m |
+| **Torque sobre un dipolo:** $\vec M = \vec p\times\vec E$, $\ M = pE\ \mathrm{sen}\ \theta$ | N m |
+| **Polarización:** $\vec P = n\ \vec p = \chi\varepsilon_0\vec E$ | C/m² |
+| ↳ Susceptibilidad: $\chi = K - 1$ (sin unidad) | |
+| ↳ Carga de polarización en una cara: $\sigma_P = \vec P\cdot\hat n = \dfrac{K - 1}{K}\ \sigma$ | |
+| **Desplazamiento:** $\vec D = \varepsilon_0\vec E + \vec P = \varepsilon\vec E$, con $\varepsilon = K\varepsilon_0$ | C/m² |
+| ↳ Gauss para $D$: $\oint\vec D\cdot\hat n\ ds = Q_{libre}$ | |
+| ↳ En una placa: $D = \sigma_{libre}$ | |
+| **Condiciones de contorno** (sin carga libre en la superficie): $D_{1n} = D_{2n}$ y $E_{1t} = E_{2t}$ | C/m² y V/m |
+| ↳ Con carga libre: $D_{2n} - D_{1n} = \sigma_{libre}$ | |
+
+**Constantes:** $\varepsilon_0 = 8{,}85\times10^{-12}$ F/m; $k = 9\times10^9$ N m²/C²; $1\ \mu\text{F} = 10^{-6}$ F, $1\ \text{nF} = 10^{-9}$ F, $1\ \text{pF} = 10^{-12}$ F.
+
+---
+
 ## Índice
+
+**[Formulario de la unidad](#formulario-de-la-unidad)**: todas las fórmulas, con la unidad de cada resultado.
 
 1. [Capacitor y capacitancia](#1-capacitor-y-capacitancia)
 2. [Capacitor plano](#2-capacitor-plano)
@@ -24,7 +99,6 @@ Ejercicios: [práctica del tema](practica.md).
 14. [Polarización y desplazamiento eléctrico](#14-polarización-y-desplazamiento-eléctrico)
 15. [Condiciones de contorno entre dos dieléctricos](#15-condiciones-de-contorno-entre-dos-dieléctricos)
 16. [Capacitores con varios dieléctricos](#16-capacitores-con-varios-dieléctricos)
-17. [Tabla de fórmulas](#17-tabla-de-fórmulas)
 
 ---
 
@@ -306,27 +380,3 @@ En la superficie que separa dos medios ($\hat n$ apuntando del 1 al 2):
 
 $$C = C_0\ \frac{K_1K_2}{K_1 - K_2}\ln\left(\frac{K_1}{K_2}\right)$$
 
----
-
-## 17. Tabla de fórmulas
-
-| Tema | Fórmula |
-|---|---|
-| Capacitancia | $C = Q/V$ |
-| Plano | $C = \varepsilon A/d$ |
-| Cilíndrico | $C = 2\pi\varepsilon\ell/\ln(b/a)$ |
-| Esférico | $C = 1/\left[k(1/r_1 - 1/r_2)\right]$ |
-| Serie | $1/C_{eq} = \sum 1/C_i$ (misma $Q$) |
-| Paralelo | $C_{eq} = \sum C_i$ (misma $V$) |
-| Energía | $U = Q^2/(2C) = QV/2 = CV^2/2$ |
-| Densidad de energía | $u = \tfrac12\varepsilon E^2$ |
-| Carga RC | $Q = CV(1 - e^{-t/RC})$, $I = \frac VR e^{-t/RC}$ |
-| Descarga RC | $Q = Q_0e^{-t/RC}$ |
-| Constante de tiempo | $\tau = RC$; estacionario si $t > 5\tau$ |
-| Dipolo | $\vec p = q\vec d$, $\vec M = \vec p\times\vec E$ |
-| Dieléctrico | $E = E_0/K$, $C = KC_0$, $\varepsilon = K\varepsilon_0$ |
-| Carga inducida | $\sigma_{ind} = \frac{K - 1}{K}\sigma = P$ |
-| Polarización | $\vec P = \chi\varepsilon_0\vec E$, $\chi = K - 1$ |
-| Desplazamiento | $\vec D = \varepsilon_0\vec E + \vec P = \varepsilon\vec E$ |
-| Gauss para D | $\oint\vec D\cdot\hat n\ ds = Q_{libre}$ |
-| Contorno | $D_{1n} = D_{2n}$ (sin $\sigma_{libre}$), $E_{1t} = E_{2t}$ |

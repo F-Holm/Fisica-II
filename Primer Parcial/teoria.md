@@ -277,4 +277,4 @@ Con Joule, la energía eléctrica entra como calor: $I^2Rt = mc\ \Delta T$, con 
 | Primer principio | $\Delta U = Q - W$ |
 | Calorimetría | $Q = mc\Delta T$, $Q = mL$ |
 
-Tablas completas por tema: [Termodinámica](../1%20-%20Termodin%C3%A1mica/teoria.md#13-tabla-de-fórmulas), [Electrostática](../2%20-%20Electrost%C3%A1tica/teoria.md#15-tabla-de-fórmulas), [Electrodinámica](../3%20-%20Electrodin%C3%A1mica/teoria.md#14-tabla-de-fórmulas), [Capacitores](../4%20-%20Capacitores%20y%20Diel%C3%A9ctricos/teoria.md#17-tabla-de-fórmulas).
+Formularios completos por tema (con la unidad de cada resultado): [Termodinámica](../1%20-%20Termodin%C3%A1mica/teoria.md#formulario-de-la-unidad), [Electrostática](../2%20-%20Electrost%C3%A1tica/teoria.md#formulario-de-la-unidad), [Electrodinámica](../3%20-%20Electrodin%C3%A1mica/teoria.md#formulario-de-la-unidad), [Capacitores](../4%20-%20Capacitores%20y%20Diel%C3%A9ctricos/teoria.md#formulario-de-la-unidad).

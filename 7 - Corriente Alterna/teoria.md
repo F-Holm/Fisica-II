@@ -6,7 +6,71 @@ Ejercicios: [práctica del tema](practica.md).
 
 ---
 
+## Formulario de la unidad
+
+Todas las fórmulas de la unidad, agrupadas por tema. En **negrita** está la fórmula general, con la unidad de su resultado; debajo (↳) están sus casos particulares, que dan la misma magnitud salvo que se indique otra unidad. El § lleva a la sección donde se explica.
+
+### Señal alterna ([§1](#1-tensión-alterna), [§3](#3-valores-eficaces))
+
+| Fórmula | Unidad del resultado |
+|---|---|
+| **Tensión alterna:** $\mathcal E(t) = \mathcal E_{MAX}\cos\omega t$ (o con $\mathrm{sen}$) | V |
+| ↳ Pulsación y frecuencia: $\omega = 2\pi f$ | rad/s |
+| **Valor eficaz:** $I_{EF} = \sqrt{\langle I^2\rangle}$ | A (igual para $V$, en V) |
+| ↳ Senoidal: $I_{EF} = \dfrac{I_{MAX}}{\sqrt2}$, $\ V_{EF} = \dfrac{V_{MAX}}{\sqrt2}$ | |
+
+### Reactancias e impedancia ([§4](#4-capacitor-con-generador-de-alterna) a [§6](#6-circuito-rlc-serie), [§9](#9-formalismo-complejo))
+
+| Fórmula | Unidad del resultado |
+|---|---|
+| **Ley de Ohm en alterna:** $V = Z\ I$ (con picos o con eficaces); compleja $\mathbb V = \mathbb Z\ \mathbb I$ | V |
+| ↳ Resistencia: $V_R = RI$, en fase con $I$ | |
+| ↳ Capacitor: $V_C = X_CI$, la corriente adelanta 90° | |
+| ↳ Inductor: $V_L = X_LI$, la corriente atrasa 90° | |
+| ↳ Tensión total en un RLC serie: $\mathcal E = \sqrt{V_R^2 + (V_L - V_C)^2}$ (suma de fasores) | |
+| **Impedancia:** $Z = \dfrac{\mathcal E_{EF}}{I_{EF}} = \dfrac{\mathcal E_{MAX}}{I_{MAX}}$ | Ω |
+| ↳ Reactancia capacitiva: $X_C = \dfrac{1}{\omega C}$ | |
+| ↳ Reactancia inductiva: $X_L = \omega L$ | |
+| ↳ RLC serie: $Z = \sqrt{R^2 + (X_L - X_C)^2}$ | |
+| ↳ Complejas: $\mathbb Z_R = R$, $\ \mathbb Z_L = j\omega L$, $\ \mathbb Z_C = -\dfrac{j}{\omega C}$ | |
+| ↳ Serie: $\mathbb Z_{EQ} = \sum\mathbb Z_i$; paralelo: $\mathbb Z_{EQ}^{-1} = \sum\mathbb Z_i^{-1}$ | |
+| ↳ Reactancia neta con la resonancia como dato: $X_L - X_C = \omega L\left(1 - \dfrac{\omega_R^2}{\omega^2}\right)$ | |
+| **Ángulo de fase:** $\tan\phi = \dfrac{X_L - X_C}{R} = \dfrac{\mathrm{Im}\ \mathbb Z}{\mathrm{Re}\ \mathbb Z}$ | grados o rad ($\phi > 0$: inductivo) |
+| ↳ Factor de potencia: $\cos\phi = \dfrac RZ = \dfrac PS$ (sin unidad) | |
+
+### Potencias ([§2](#2-resistencia-con-generador-de-alterna), [§7](#7-potencias-activa-aparente-y-reactiva))
+
+| Fórmula | Unidad del resultado |
+|---|---|
+| **Potencia activa (media):** $P = V_{EF}I_{EF}\cos\phi$ | W |
+| ↳ $P = RI_{EF}^2 = \tfrac12RI_{MAX}^2$ | |
+| ↳ En una resistencia sola: $P = I_{EF}V_{EF} = \dfrac{V_{EF}^2}{R}$ | |
+| ↳ En un capacitor o un inductor solos: $P = 0$ | |
+| **Potencia aparente:** $S = V_{EF}I_{EF} = ZI_{EF}^2$ | VA |
+| **Potencia reactiva:** $Q = V_{EF}I_{EF}\ \mathrm{sen}\ \phi = XI_{EF}^2$ | VAR |
+| ↳ Triángulo de potencias: $S^2 = P^2 + Q^2$ | |
+
+### Resonancia ([§8](#8-resonancia), [§9](#9-formalismo-complejo))
+
+| Fórmula | Unidad del resultado |
+|---|---|
+| **Condición de resonancia:** $X_L = X_C$ ($\mathrm{Im}\ \mathbb Z = 0$, corriente máxima): $Z = R$ | Ω |
+| ↳ Pulsación: $\omega_R = \dfrac{1}{\sqrt{LC}}$ | rad/s |
+| ↳ Frecuencia: $f_R = \dfrac{1}{2\pi\sqrt{LC}}$ | Hz |
+| ↳ Bobina real ($R$, $L$) en paralelo con $C$: $f = \dfrac{1}{2\pi}\sqrt{\dfrac{1}{LC} - \dfrac{R^2}{L^2}}$ | Hz |
+
+### Transformador ([§10](#10-transformador))
+
+| Fórmula | Unidad del resultado |
+|---|---|
+| **Relación de tensiones:** $\dfrac{V_P}{V_S} = \dfrac{N_P}{N_S}$ | sin unidad ($V_S$ en V) |
+| ↳ Ideal (conserva la potencia): $V_PI_P = V_SI_S$ | W |
+
+---
+
 ## Índice
+
+**[Formulario de la unidad](#formulario-de-la-unidad)**: todas las fórmulas, con la unidad de cada resultado.
 
 1. [Tensión alterna](#1-tensión-alterna)
 2. [Resistencia con generador de alterna](#2-resistencia-con-generador-de-alterna)
@@ -19,7 +83,6 @@ Ejercicios: [práctica del tema](practica.md).
 9. [Formalismo complejo](#9-formalismo-complejo)
 10. [Transformador](#10-transformador)
 11. [Cómo encarar un ejercicio de RLC serie](#11-cómo-encarar-un-ejercicio-de-rlc-serie)
-12. [Tabla de fórmulas](#12-tabla-de-fórmulas)
 
 ---
 
@@ -245,23 +308,3 @@ Variando la relación de vueltas se obtiene una tensión de salida distinta de l
 > 6. Si se conoce $f_R$: $X = \omega L(1 - \omega_R^2/\omega^2)$ da $L$, y luego $C = 1/(\omega_R^2L)$.
 > 7. Tensiones: $V_R = RI$, $V_L = X_LI$, $V_C = X_CI$; las fases se miden respecto de la corriente ($+90°$ para L, $-90°$ para C).
 
----
-
-## 12. Tabla de fórmulas
-
-| Tema | Fórmula |
-|---|---|
-| Tensión alterna | $\mathcal E = \mathcal E_{MAX}\cos\omega t$, $\omega = 2\pi f$ |
-| Eficaces | $V_{EF} = V_{MAX}/\sqrt2$, $I_{EF} = I_{MAX}/\sqrt2$ |
-| Reactancias | $X_L = \omega L$, $X_C = 1/(\omega C)$ |
-| Fases | R en fase; L: $I$ atrasa 90°; C: $I$ adelanta 90° |
-| Impedancia | $Z = \sqrt{R^2 + (X_L - X_C)^2}$, $V = ZI$ |
-| Fase | $\tan\phi = (X_L - X_C)/R$, $\cos\phi = R/Z$ |
-| Tensión total | $\mathcal E = \sqrt{V_R^2 + (V_L - V_C)^2}$ |
-| Activa | $P = V_{EF}I_{EF}\cos\phi = RI_{EF}^2$ [W] |
-| Aparente | $S = V_{EF}I_{EF}$ [VA] |
-| Reactiva | $Q = V_{EF}I_{EF}\mathrm{sen}\ \phi$ [VAR], $S^2 = P^2 + Q^2$ |
-| Resonancia | $\omega_R = 1/\sqrt{LC}$, $Z = R$ |
-| Reactancia neta | $X = \omega L(1 - \omega_R^2/\omega^2)$ |
-| Complejos | $\mathbb Z_L = j\omega L$, $\mathbb Z_C = -j/(\omega C)$, $\mathbb V = \mathbb Z\mathbb I$ |
-| Transformador | $V_P/V_S = N_P/N_S$ |

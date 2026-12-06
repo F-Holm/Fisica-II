@@ -6,7 +6,75 @@ Ejercicios: [práctica del tema](practica.md).
 
 ---
 
+## Formulario de la unidad
+
+Todas las fórmulas de la unidad, agrupadas por tema. En **negrita** está la fórmula general, con la unidad de su resultado; debajo (↳) están sus casos particulares, que dan la misma magnitud salvo que se indique otra unidad. El § lleva a la sección donde se explica.
+
+### Fuerza y campo ([§3](#3-ley-de-coulomb), [§4](#4-campo-eléctrico))
+
+| Fórmula | Unidad del resultado |
+|---|---|
+| **Fuerza sobre una carga:** $\vec F = q\ \vec E$ | N |
+| ↳ Coulomb (dos cargas puntuales): $F = k\dfrac{\lvert q_1\rvert\lvert q_2\rvert}{d^2}$ | |
+| ↳ Dos hilos alineados (largo $\ell$, separados $a$): $F = k\lambda^2\ln\dfrac{(a + \ell)^2}{a(a + 2\ell)}$ | |
+| **Campo de una distribución:** $\vec E(\vec r) = k\displaystyle\int\frac{\vec r - \vec r\ '}{\lvert\vec r - \vec r\ '\rvert^3}\ \delta q'$ | N/C = V/m |
+| ↳ Carga puntual: $\vec E = \dfrac{kQ}{r^2}\ \hat r$ | |
+| ↳ Varias cargas (superposición): $\vec E = \vec E_1 + \vec E_2 + \dots$ | |
+| ↳ Hilo finito, sobre su eje: $E = k\lambda\left(\dfrac{1}{x - x_2} - \dfrac{1}{x - x_1}\right)$ | |
+| ↳ Hilo finito, fuera del eje: $\vec E = \dfrac{k\lambda}{y}\left[(\cos\theta_2 - \cos\theta_1)\hat\imath + (\mathrm{sen}\ \theta_2 - \mathrm{sen}\ \theta_1)\hat\jmath\right]$ | |
+| ↳ Hilo finito, en la mediatriz: $E = \dfrac{2k\lambda}{y}\ \dfrac{\ell/2}{\sqrt{(\ell/2)^2 + y^2}}$ | |
+| ↳ Hilo infinito: $E = \dfrac{2k\lambda}{r} = \dfrac{\lambda}{2\pi\varepsilon_0 r}$ | |
+| ↳ Anillo en su eje: $E = \dfrac{kQz}{(R^2 + z^2)^{3/2}}$ | |
+| ↳ Disco en su eje: $E = \dfrac{\sigma}{2\varepsilon_0}\ \text{sg}(z)\left[1 - \dfrac{1}{\sqrt{1 + R^2/z^2}}\right]$ | |
+| ↳ Plano infinito: $E = \dfrac{\sigma}{2\varepsilon_0}$ (uniforme) | |
+| ↳ Capacitor plano: $E = \dfrac{\sigma}{\varepsilon_0}$ entre las placas, 0 afuera | |
+| ↳ Arco, en su centro: $\vec E = \dfrac{k\lambda}{R}\left[-(\mathrm{sen}\ \theta_2 - \mathrm{sen}\ \theta_1)\hat\imath + (\cos\theta_2 - \cos\theta_1)\hat\jmath\right]$ | |
+| **Carga de una distribución:** $Q = \int\rho\ dV = \int\sigma\ ds = \int\lambda\ d\ell$ | C |
+| ↳ Uniforme: $Q = \rho V = \sigma S = \lambda\ell$ | |
+
+### Flujo y Gauss ([§8](#8-flujo-de-campo-eléctrico), [§9](#9-ley-de-gauss), [§10](#10-conductores-en-equilibrio-electrostático))
+
+| Fórmula | Unidad del resultado |
+|---|---|
+| **Flujo:** $\phi = \displaystyle\int_S\vec E\cdot\hat n\ ds$ | N m²/C = V m |
+| ↳ Campo uniforme sobre una superficie plana: $\phi = EA\cos\theta$ | |
+| **Gauss:** $\oint\vec E\cdot\hat n\ ds = \dfrac{Q_{enc}}{\varepsilon_0}$ | (despejando) N/C |
+| ↳ Con simetría: $E = \dfrac{Q_{enc}}{\varepsilon_0 S}$ | |
+| ↳ Esfera (afuera) o carga puntual: $E = \dfrac{kQ}{r^2}$ | |
+| ↳ Cilindro con $\rho$ uniforme: $E = \dfrac{\rho r}{2\varepsilon_0}$ adentro, $\ E = \dfrac{\rho R^2}{2\varepsilon_0 r}$ afuera | |
+| ↳ Placa de espesor $d$ con $\rho$ uniforme: $E = \dfrac{\rho x}{\varepsilon_0}$ ($\lvert x\rvert < d/2$) | |
+| ↳ Junto a la superficie de un conductor: $E = \dfrac{\sigma}{\varepsilon_0}$; adentro, $E = 0$ | |
+
+### Potencial y energía ([§11](#11-potencial-eléctrico), [§13](#13-potenciales-de-distribuciones-típicas))
+
+| Fórmula | Unidad del resultado |
+|---|---|
+| **Diferencia de potencial:** $V_B - V_A = -\displaystyle\int_A^B\vec E\cdot d\vec\ell$ | V = J/C |
+| ↳ Campo uniforme, avanzando $d$ a favor del campo: $\Delta V = -Ed$ | |
+| ↳ Carga puntual (cero en el infinito): $V = \dfrac{kq}{r}$; varias, $V = \sum\dfrac{kq_i}{r_i}$ | |
+| ↳ Distribución continua: $V = k\displaystyle\int\frac{\delta q}{\lvert\vec r - \vec r\ '\rvert}$ | |
+| ↳ Anillo en su eje: $V = \dfrac{kQ}{\sqrt{R^2 + z^2}}$ | |
+| ↳ Disco en su eje: $V = \dfrac{\sigma}{2\varepsilon_0}\left(\sqrt{R^2 + z^2} - \lvert z\rvert\right)$ | |
+| ↳ Hilo infinito (cero en $r_0$): $V = -\dfrac{\lambda}{2\pi\varepsilon_0}\ln\dfrac{r}{r_0}$ | |
+| **Del potencial al campo:** $\vec E = -\nabla V$ | V/m |
+| **Energía potencial:** $\Delta U = q\ \Delta V$ | J |
+| ↳ Trabajo del campo: $W_{campo} = -q\ \Delta V$; trabajo externo sin cambiar $E_c$: $W_{ext} = q\ \Delta V$ | |
+
+### Oscilaciones ([§14](#14-ejemplos-resueltos-en-clase))
+
+| Fórmula | Unidad del resultado |
+|---|---|
+| **Movimiento armónico:** $\ddot x + \omega^2x = 0$, $\ f = \dfrac{\omega}{2\pi}$ | Hz |
+| ↳ Carga $-q$ en el eje de un anillo ($x \ll R$): $\omega^2 = \dfrac{kQq}{mR^3}$ | |
+| ↳ Electrón dentro de una placa cargada: $\omega^2 = \dfrac{e\rho}{\varepsilon_0 m}$ | |
+
+**Constantes:** $k = \dfrac{1}{4\pi\varepsilon_0} = 9\times10^9$ N m²/C²; $\varepsilon_0 = 8{,}85\times10^{-12}$ C²/(N m²); $e = 1{,}6\times10^{-19}$ C; $m_e = 9{,}1\times10^{-31}$ kg; $m_p = 1{,}67\times10^{-27}$ kg.
+
+---
+
 ## Índice
+
+**[Formulario de la unidad](#formulario-de-la-unidad)**: todas las fórmulas, con la unidad de cada resultado.
 
 1. [Carga eléctrica](#1-carga-eléctrica)
 2. [Conductores y dieléctricos](#2-conductores-y-dieléctricos)
@@ -22,7 +90,6 @@ Ejercicios: [práctica del tema](practica.md).
 12. [Superficies equipotenciales](#12-superficies-equipotenciales)
 13. [Potenciales de distribuciones típicas](#13-potenciales-de-distribuciones-típicas)
 14. [Ejemplos resueltos en clase](#14-ejemplos-resueltos-en-clase)
-15. [Tabla de fórmulas](#15-tabla-de-fórmulas)
 
 ---
 
@@ -424,23 +491,3 @@ Esfera de radio $R_1$ con carga $q$, rodeada por un casquete de radios $R_2 < R_
 - **Esfera interna a tierra:** $V_1 = 0$, de donde la esfera adquiere $q' = \dfrac{R_1R_2}{R_1R_3 - R_1R_2 - R_2R_3}\ Q$.
 - **Ambos unidos por un cable:** forman un único conductor. Toda la carga $Q' = q + Q$ va a la superficie externa $R_3$.
 
----
-
-## 15. Tabla de fórmulas
-
-| Tema | Fórmula |
-|---|---|
-| Coulomb | $F = k\lvert q_1q_2\rvert/d^2$, $k = 1/(4\pi\varepsilon_0) = 9\times10^9$ N m²/C² |
-| Fuerza y campo | $\vec F = q\vec E$ |
-| Carga puntual | $\vec E = kq\ \hat r/r^2$, $V = kq/r$ |
-| Distribución continua | $\vec E = k\int \delta q\ (\vec r - \vec r\ ')/\lvert\vec r - \vec r\ '\rvert^3$ |
-| Hilo infinito | $E = \lambda/(2\pi\varepsilon_0 r)$ |
-| Anillo (eje) | $E = kQz/(R^2 + z^2)^{3/2}$, $V = kQ/\sqrt{R^2 + z^2}$ |
-| Disco (eje) | $E = \frac{\sigma}{2\varepsilon_0}\text{sg}(z)\big[1 - 1/\sqrt{1 + R^2/z^2}\big]$ |
-| Plano infinito | $E = \sigma/(2\varepsilon_0)$ |
-| Capacitor plano | $E = \sigma/\varepsilon_0$ (adentro), 0 afuera |
-| Superficie de conductor | $E = \sigma/\varepsilon_0$ |
-| Flujo | $\phi = \int_S \vec E\cdot\hat n\ ds$ |
-| Gauss | $\oint\vec E\cdot\hat n\ ds = Q_{enc}/\varepsilon_0$ |
-| Potencial | $V_B - V_A = -\int_A^B\vec E\cdot d\vec\ell$, $\vec E = -\nabla V$ |
-| Energía y trabajo | $\Delta U = q\Delta V$, $W_{campo} = -q\Delta V$ |

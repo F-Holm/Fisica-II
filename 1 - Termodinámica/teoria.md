@@ -6,7 +6,93 @@ Ejercicios: [práctica del tema](practica.md).
 
 ---
 
+## Formulario de la unidad
+
+Todas las fórmulas de la unidad, agrupadas por tema. En **negrita** está la fórmula general, con la unidad de su resultado; debajo (↳) están sus casos particulares, que dan la misma magnitud salvo que se indique otra unidad. El § lleva a la sección donde se explica.
+
+### Temperatura y calor ([§1](#1-temperatura-y-calor), [§2](#2-calorimetría))
+
+| Fórmula | Unidad del resultado |
+|---|---|
+| **Escala absoluta:** $T[\text{K}] = T[^\circ\text{C}] + 273{,}15$ | K (una diferencia $\Delta T$ vale lo mismo en K que en °C) |
+| **Calor sensible:** $Q = m\ c\ \Delta T$, con $\Delta T = T_f - T_i$ | J o cal ($1\ \text{cal} = 4{,}18\ \text{J}$) |
+| ↳ Calor latente (cambio de fase, $T$ constante): $Q = \pm\ m\ L$ | |
+| ↳ Balance en un calorímetro: $Q_{cal} + \sum Q_i = 0$ | |
+| ↳ Equivalente en agua del calorímetro: $M\ c_{cal} = \pi\ c_{agua}$ | g (masa $\pi$) |
+
+### Dilatación ([§3](#3-dilatación-térmica))
+
+| Fórmula | Unidad del resultado |
+|---|---|
+| **Coeficiente de dilatación lineal:** $\alpha = \dfrac{1}{L}\dfrac{dL}{dT}$ | 1/°C |
+| ↳ Dilatación lineal: $\Delta L = \alpha\ L_0\ \Delta T$, $\ L = L_0(1 + \alpha\ \Delta T)$ | m (longitud) |
+| **Coeficiente de dilatación volumétrica:** $\beta = \dfrac{1}{V}\dfrac{dV}{dT} = -\dfrac{1}{\rho}\dfrac{d\rho}{dT}$ | 1/°C |
+| ↳ Dilatación volumétrica: $\Delta V = \beta\ V_0\ \Delta T$ | m³ (volumen) |
+| ↳ Material isótropo: $\beta = 3\alpha$ | |
+
+### Transmisión del calor ([§4](#4-transmisión-del-calor-radiación-convección-y-conducción))
+
+| Fórmula | Unidad del resultado |
+|---|---|
+| **Corriente térmica:** $I = \dfrac{dQ}{dt}$ | W |
+| ↳ Radiación (Stefan-Boltzmann): $P = \varepsilon\ \sigma\ A\ T^4$; neta con el ambiente $\varepsilon\sigma A(T^4 - T_{amb}^4)$ | |
+| ↳ Convección (Newton): $I = h\ A\ (T_F - T_S)$ | |
+| ↳ Conducción (Fourier): $I = k\ \dfrac{A}{\ell}\ \lvert T_1 - T_2\rvert$ | |
+| ↳ Caño cilíndrico (radial): $I = \dfrac{2\pi\ell k\ \lvert T_1 - T_2\rvert}{\ln(R_2/R_1)}$ | |
+| **Resistencia térmica:** $\Delta T = R_T\ I$ | K/W (= °C/W) |
+| ↳ Barra: $R_T = \dfrac{\ell}{kA}$ | |
+| ↳ Convección: $R_{conv} = \dfrac{1}{hA}$ | |
+| ↳ Caño cilíndrico: $R = \dfrac{\ln(R_2/R_1)}{2\pi\ell k}$ | |
+| ↳ Serie (misma $I$): $R_{eq} = R_1 + R_2 + \dots$ | |
+| ↳ Paralelo (misma $\Delta T$): $\dfrac{1}{R_{eq}} = \dfrac{1}{R_1} + \dfrac{1}{R_2} + \dots$ | |
+
+### Gas ideal y trabajo ([§5](#5-gas-ideal), [§6](#6-trabajo-en-un-gas))
+
+| Fórmula | Unidad del resultado |
+|---|---|
+| **Ecuación de estado:** $PV = nRT$ | Pa m³ = J (con kPa y litros, $PV$ sale en J) |
+| ↳ Energía cinética media por partícula: $\langle\varepsilon_c\rangle = \tfrac32k_BT$ | J |
+| **Trabajo del gas:** $W = \displaystyle\int_A^B P\ dV$ (área bajo la curva en $P$-$V$) | J |
+| ↳ Isocórico ($V$ cte): $W = 0$ | |
+| ↳ Isobárico ($P$ cte): $W = P\ \Delta V = nR\ \Delta T$ | |
+| ↳ Isotérmico ($T$ cte): $W = nRT\ln\dfrac{V_B}{V_A}$ | |
+| ↳ Adiabático ($Q = 0$): $W = -\Delta U = -n\ c_V\ \Delta T$ | |
+| ↳ Ciclo: $W_{ciclo}$ = área encerrada (positiva si es horario) | |
+
+### Primer principio y energía interna ([§7](#7-primer-principio), [§8](#8-calores-específicos-molares-y-energía-interna), [§9](#9-transformaciones-adiabáticas))
+
+| Fórmula | Unidad del resultado |
+|---|---|
+| **Primer principio:** $\Delta U = Q - W$ | J |
+| ↳ Energía interna del gas ideal (cualquier proceso): $\Delta U = n\ c_V\ \Delta T$ | |
+| ↳ Ciclo: $\Delta U = 0$, $\ Q_{ciclo} = W_{ciclo}$ | |
+| ↳ Isotérmico: $\Delta U = 0$, $\ Q = W$ | |
+| **Calor en un proceso:** $Q = n\ c_x\ \Delta T$ | J |
+| ↳ Isocórico: $Q = n\ c_V\ \Delta T$ | |
+| ↳ Isobárico: $Q = n\ c_P\ \Delta T$ | |
+| **Calores molares:** $c_x = \dfrac{1}{n}\dfrac{dQ}{dT}\bigg\rvert_x$ | J/(mol K) |
+| ↳ Mayer: $c_P = c_V + R$ | |
+| ↳ Monoatómico: $c_V = \tfrac32R$, $c_P = \tfrac52R$, $\gamma = \tfrac53$ | |
+| ↳ Diatómico: $c_V = \tfrac52R$, $c_P = \tfrac72R$, $\gamma = \tfrac75$ | |
+| **Adiabática reversible:** $PV^\gamma = \text{cte}$, con $\gamma = c_P/c_V$ | (sin unidad: relación entre estados) |
+| ↳ $TV^{\gamma - 1} = \text{cte}$ y $T^\gamma P^{1 - \gamma} = \text{cte}$ | |
+
+### Máquinas ([§10](#10-máquinas-térmicas-y-frigoríficas), [§11](#11-ciclo-de-carnot))
+
+| Fórmula | Unidad del resultado |
+|---|---|
+| **Máquina térmica:** $\varepsilon = \dfrac{W}{Q_A} = 1 + \dfrac{Q_C}{Q_A}$, con $W = Q_A + Q_C$ | sin unidad ($\varepsilon < 1$) |
+| ↳ Carnot: $\varepsilon = 1 - \dfrac{T_2}{T_1}$, $\ \dfrac{Q_C}{Q_A} = -\dfrac{T_2}{T_1}$ (temperaturas en K) | |
+| **Máquina frigorífica:** $\eta = -\dfrac{Q_A}{W} = -\dfrac{Q_A}{Q_A + Q_C}$ | sin unidad (puede ser mayor que 1) |
+| ↳ Carnot: $\eta = \dfrac{T_2}{T_1 - T_2}$ | |
+
+**Constantes:** $R = 8{,}314$ J/(mol K) $= 0{,}082$ ℓ atm/(mol K); $k_B = 1{,}38\times10^{-23}$ J/K; $N_A = 6{,}02\times10^{23}$ 1/mol; $\sigma = 5{,}67\times10^{-8}$ W/(m² K⁴); $1\ \text{atm} = 101{,}325$ kPa; agua: $c = 1$ cal/(g °C), $L_f = 80$ cal/g, $L_v = 540$ cal/g.
+
+---
+
 ## Índice
+
+**[Formulario de la unidad](#formulario-de-la-unidad)**: todas las fórmulas, con la unidad de cada resultado.
 
 1. [Temperatura y calor](#1-temperatura-y-calor)
 2. [Calorimetría](#2-calorimetría)
@@ -20,7 +106,6 @@ Ejercicios: [práctica del tema](practica.md).
 10. [Máquinas térmicas y frigoríficas](#10-máquinas-térmicas-y-frigoríficas)
 11. [Ciclo de Carnot](#11-ciclo-de-carnot)
 12. [Segundo principio](#12-segundo-principio)
-13. [Tabla de fórmulas](#13-tabla-de-fórmulas)
 
 ---
 
@@ -478,35 +563,3 @@ Tiene muchos enunciados equivalentes:
 
 **Equivalencia.** Si Kelvin fuera falso, se podría convertir todo el calor de una fuente fría en trabajo y, con rozamiento, pasar ese trabajo como calor a un cuerpo más caliente, lo que viola Clausius. Si Clausius fuera falso, se podría devolver espontáneamente al foco caliente el calor que una máquina cede al foco frío; el foco frío quedaría irrelevante y la máquina convertiría $Q_1 - Q_2$ íntegramente en trabajo, lo que viola Kelvin.
 
----
-
-## 13. Tabla de fórmulas
-
-| Tema | Fórmula |
-|---|---|
-| Kelvin–Celsius | $T[\text{K}] = T[^\circ\text{C}] + 273{,}15$ |
-| Calor sensible | $Q = m\ c\ \Delta T$ |
-| Calor latente | $Q = \pm\ m\ L$ |
-| Balance en calorímetro | $\sum Q_i = 0$ |
-| Equivalente en agua | $M\ c = \pi\ c_{agua}$ |
-| Dilatación lineal | $\Delta L = \alpha\ L_0\ \Delta T$ |
-| Dilatación volumétrica | $\Delta V = \beta\ V_0\ \Delta T$, con $\beta = 3\alpha$ |
-| Stefan-Boltzmann | $P = \varepsilon\ \sigma\ A\ T^4$ |
-| Convección (Newton) | $\dot Q = h\ A\ \Delta T$ |
-| Fourier | $I = k\ A\ \Delta T/\ell$ |
-| Resistencia térmica | $R_T = \ell/(kA)$, $\Delta T = R_T\ I$ |
-| Resistencia de convección | $R_{conv} = 1/(hA)$ |
-| Serie / paralelo | $R_{eq} = \sum R_i$ / $1/R_{eq} = \sum 1/R_i$ |
-| Caño cilíndrico | $R = \ln(R_2/R_1)/(2\pi\ell k)$ |
-| Gas ideal | $PV = nRT$ |
-| Trabajo | $W = \int P\ dV$ |
-| Isobárica | $W = P\ \Delta V$, $Q = n\ c_P\ \Delta T$ |
-| Isocórica | $W = 0$, $Q = n\ c_V\ \Delta T$ |
-| Isotérmica | $W = Q = nRT\ln(V_B/V_A)$ |
-| Adiabática | $Q = 0$, $PV^\gamma$ = cte, $TV^{\gamma-1}$ = cte |
-| Primer principio | $\Delta U = Q - W$ |
-| Energía interna | $\Delta U = n\ c_V\ \Delta T$ |
-| Mayer | $c_P = c_V + R$ |
-| Eficiencia máquina | $\varepsilon = W/Q_A = 1 + Q_C/Q_A$ |
-| Carnot | $\varepsilon = 1 - T_2/T_1$, $Q_C/Q_A = -T_2/T_1$ |
-| Frigorífico | $\eta = -Q_A/W$; Carnot: $\eta = T_2/(T_1 - T_2)$ |

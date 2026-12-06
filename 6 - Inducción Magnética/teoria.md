@@ -6,7 +6,83 @@ Ejercicios: [práctica del tema](practica.md).
 
 ---
 
+## Formulario de la unidad
+
+Todas las fórmulas de la unidad, agrupadas por tema. En **negrita** está la fórmula general, con la unidad de su resultado; debajo (↳) están sus casos particulares, que dan la misma magnitud salvo que se indique otra unidad. El § lleva a la sección donde se explica.
+
+### Flujo y Faraday ([§1](#1-flujo-magnético) a [§7](#7-ejemplos-resueltos-en-clase))
+
+| Fórmula | Unidad del resultado |
+|---|---|
+| **Flujo magnético:** $\phi = \displaystyle\int_S\vec B\cdot\hat n\ ds$ | Wb = T m² |
+| ↳ Campo uniforme: $\phi = BA\cos\theta$; bobina de $N$ vueltas: $N$ veces | |
+| ↳ Espira rectangular junto a un hilo: $\phi = \dfrac{\mu_0 Ic}{2\pi}\ln\dfrac{a + b}{a}$ | |
+| ↳ Generador (bobina que gira): $\phi = NBA\cos\omega t$ | |
+| **Faraday-Lenz:** $\mathcal E = \oint\vec E\cdot d\vec\ell = -\dfrac{d\phi}{dt}$ | V |
+| ↳ Bobina de $N$ vueltas: $\mathcal E = -N\dfrac{d\phi_1}{dt}$ | |
+| ↳ Fem de movimiento: $\mathcal E = \displaystyle\int(\vec v\times\vec B)\cdot d\vec\ell$ | |
+| ↳ Barra recta perpendicular a $\vec B$ y a $\vec v$: $\lvert\mathcal E\rvert = B\ell v$ | |
+| ↳ Barra que gira alrededor de un extremo: $\lvert\mathcal E\rvert = \tfrac12B\omega\ell^2$; alrededor de un punto a $d$ del extremo: $\tfrac12B\omega\ell(\ell - 2d)$ | |
+| ↳ Barra que se mueve paralela a un hilo: $\lvert\mathcal E\rvert = \dfrac{\mu_0 Iv}{2\pi}\ln\left(1 + \dfrac\ell d\right)$ | |
+| ↳ Generador: $\mathcal E = \omega NBA\ \mathrm{sen}\ \omega t$; eficaz $\mathcal E_{máx}/\sqrt2$ | |
+| **Corriente inducida:** $I = \dfrac{\mathcal E}{R}$ | A |
+| ↳ Barra sobre rieles: $I = \dfrac{B\ell v}{R}$ | |
+| ↳ Carga que circula: $Q = \dfrac{\Delta\phi}{R}$ | C |
+
+### Barra sobre rieles ([§5](#5-barra-sobre-rieles))
+
+| Fórmula | Unidad del resultado |
+|---|---|
+| **Fuerza que frena la barra:** $F = I\ell B = \dfrac{B^2\ell^2v}{R}$ | N |
+| **Balance de potencias** (velocidad constante): $F\ v = \dfrac{B^2\ell^2v^2}{R} = RI^2$ | W |
+| **Velocidad en función del tiempo:** sale de Newton, $m\dfrac{dv}{dt} = F_{otras} - \dfrac{B^2\ell^2}{R}v$ | m/s |
+| ↳ Sin agente externo: $v(t) = v_0\ e^{-\frac{B^2\ell^2}{Rm}t}$ | |
+| ↳ Barra que cae: $v(t) = v_T\left(1 - e^{-\frac{B^2\ell^2}{mR}t}\right)$, con velocidad terminal $v_T = \dfrac{mgR}{B^2\ell^2}$ | |
+| **Energía disipada** (espira que entra a una región de campo): $E = \dfrac{ab^2vB^2}{R}$ al entrar, otro tanto al salir | J |
+
+### Inductancia ([§8](#8-autoinductancia), [§10](#10-inductancia-mutua), [§11](#11-conexión-de-inductancias))
+
+| Fórmula | Unidad del resultado |
+|---|---|
+| **Autoinductancia:** $N\phi = L\ I$ | H = Wb/A = V s/A |
+| ↳ Solenoide largo: $L = \mu_0\dfrac{N^2}{\ell}A$ | |
+| ↳ Cable coaxial: $L = \dfrac{\mu_0\ell}{2\pi}\ln\dfrac ba$ | |
+| ↳ Serie sin acoplamiento: $L_{ef} = L_1 + L_2$; paralelo: $\dfrac{1}{L_{ef}} = \dfrac{1}{L_1} + \dfrac{1}{L_2}$ | |
+| ↳ Serie con acoplamiento: $L_{ef} = L_1 + L_2\pm2M$ | |
+| **Inductancia mutua:** $N_1\phi_{12} = M\ I_2$, $\ N_2\phi_{21} = M\ I_1$ ($M_{12} = M_{21}$) | H |
+| ↳ Solenoides coaxiales: $M = \dfrac{\mu_0N_1N_2\pi R_1^2}{\ell}$ (área del interior) | |
+| **Fem autoinducida:** $\mathcal E = -L\dfrac{dI}{dt}$ | V |
+| ↳ Mutua: $\mathcal E_1 = -M\dfrac{dI_2}{dt}$, $\ \mathcal E_2 = -M\dfrac{dI_1}{dt}$ | |
+
+### Circuitos RL y RLC ([§9](#9-circuito-rl), [§13](#13-circuito-rlc))
+
+| Fórmula | Unidad del resultado |
+|---|---|
+| **Corriente en un RL:** sale de la malla $V - L\dfrac{dI}{dt} - RI = 0$ | A |
+| ↳ Al cerrar la llave: $I(t) = \dfrac VR\left(1 - e^{-\frac RLt}\right)$ | |
+| ↳ Derivada: $\dfrac{dI}{dt} = \dfrac VLe^{-\frac RLt}$ | A/s |
+| **Constante de tiempo:** $\tau = \dfrac LR$ | s |
+| **RLC serie:** $\dfrac{d^2I}{dt^2} + \dfrac RL\dfrac{dI}{dt} + \dfrac{I}{LC} = 0$, con $\lambda_\pm = \dfrac{R}{2L}\pm\sqrt{\dfrac{R^2}{4L^2} - \dfrac{1}{LC}}$ | 1/s ($\lambda$) |
+| ↳ Sobreamortiguado ($R^2 > 4L/C$): $I = Ae^{-\lambda_+t} + Be^{-\lambda_-t}$ | A |
+| ↳ Subamortiguado ($R^2 < 4L/C$): $I = Ce^{-\frac{R}{2L}t}\cos(\omega t + \varphi)$, con $\omega = \sqrt{\dfrac{1}{LC} - \dfrac{R^2}{4L^2}}$ | A; rad/s |
+| ↳ Crítico ($R^2 = 4L/C$): $I = (A + Bt)e^{-\frac{R}{2L}t}$ | A |
+
+### Energía magnética ([§12](#12-energía-magnética))
+
+| Fórmula | Unidad del resultado |
+|---|---|
+| **Energía en un inductor:** $U = \displaystyle\int_0^IL\ i\ di = \tfrac12LI^2$ | J |
+| ↳ Desde el campo: $U = \dfrac{1}{2\mu_0}\displaystyle\int B^2\ dVol$ | |
+| ↳ Cable coaxial: $U = \dfrac{\mu_0}{4\pi}\ell\ln\dfrac ba\ I^2$ | |
+| **Densidad de energía:** $u_M = \dfrac{B^2}{2\mu_0}$ | J/m³ |
+
+**Constantes:** $\mu_0 = 4\pi\times10^{-7}$ T m/A ($\mu_0/2\pi = 2\times10^{-7}$).
+
+---
+
 ## Índice
+
+**[Formulario de la unidad](#formulario-de-la-unidad)**: todas las fórmulas, con la unidad de cada resultado.
 
 1. [Flujo magnético](#1-flujo-magnético)
 2. [Ley de Faraday-Lenz](#2-ley-de-faraday-lenz)
@@ -21,7 +97,6 @@ Ejercicios: [práctica del tema](practica.md).
 11. [Conexión de inductancias](#11-conexión-de-inductancias)
 12. [Energía magnética](#12-energía-magnética)
 13. [Circuito RLC](#13-circuito-rlc)
-14. [Tabla de fórmulas](#14-tabla-de-fórmulas)
 
 ---
 
@@ -298,27 +373,3 @@ Las constantes salen de las condiciones iniciales: $I(0) = 0$ (la corriente en l
 
 $$I(t) = 0{,}021\ \text{A}\left(e^{-20{,}42t} - e^{-979{,}58t}\right)$$
 
----
-
-## 14. Tabla de fórmulas
-
-| Tema | Fórmula |
-|---|---|
-| Flujo | $\phi = \int\vec B\cdot\hat n\ ds$ |
-| Faraday-Lenz | $\mathcal E = \oint\vec E\cdot d\vec\ell = -d\phi/dt$ |
-| Bobina de N vueltas | $\mathcal E = -N\ d\phi_1/dt$ |
-| Fem de movimiento | $\mathcal E = \int(\vec v\times\vec B)\cdot d\vec\ell$; barra recta $B\ell v$ |
-| Barra que gira | $\mathcal E = \tfrac12B\omega\ell^2$ |
-| Barra sobre rieles | $I = B\ell v/R$, $F = B^2\ell^2v/R$ |
-| Velocidad terminal | $v_T = mgR/(B^2\ell^2)$ |
-| Generador | $\mathcal E = NBA\omega\sin\omega t$ |
-| Carga inducida | $Q = \Delta\phi/R$ |
-| Autoinductancia | $\phi = LI$, $\mathcal E = -L\ dI/dt$ |
-| Solenoide | $L = \mu_0N^2A/\ell$ |
-| RL | $I = \frac VR(1 - e^{-Rt/L})$, $\tau = L/R$ |
-| Mutua | $\phi_{12} = MI_2$, $\mathcal E_1 = -M\ dI_2/dt$ |
-| Solenoides coaxiales | $M = \mu_0N_1N_2\pi R_1^2/\ell$ |
-| Serie con M | $L_{ef} = L_1 + L_2\pm2M$ |
-| Energía | $U = \tfrac12LI^2$, $u_M = B^2/(2\mu_0)$ |
-| Coaxial | $L = \frac{\mu_0\ell}{2\pi}\ln(b/a)$ |
-| RLC | oscila si $R^2 < 4L/C$, $\omega = \sqrt{1/(LC) - R^2/(4L^2)}$ |

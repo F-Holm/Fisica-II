@@ -6,7 +6,65 @@ Ejercicios: [práctica del tema](practica.md).
 
 ---
 
+## Formulario de la unidad
+
+Todas las fórmulas de la unidad, agrupadas por tema. En **negrita** está la fórmula general, con la unidad de su resultado; debajo (↳) están sus casos particulares, que dan la misma magnitud salvo que se indique otra unidad. El § lleva a la sección donde se explica.
+
+### Corriente ([§1](#1-corriente-eléctrica), [§2](#2-densidad-de-corriente-y-conductividad))
+
+| Fórmula | Unidad del resultado |
+|---|---|
+| **Corriente:** $I = \dfrac{dQ}{dt}$ | A = C/s |
+| ↳ Media: $I_m = \dfrac{\Delta Q}{\Delta t}$ | |
+| ↳ Microscópica: $I = q\ n\ A\ v$ | |
+| ↳ Desde la densidad: $I = \displaystyle\int_S\vec J\cdot\hat n\ ds$ | |
+| **Densidad de corriente:** $\vec J = q\ n\ \vec v$ | A/m² |
+| ↳ Uniforme: $J = \dfrac IA$ | |
+| ↳ Material óhmico: $\vec J = \sigma\ \vec E$ | |
+
+### Resistencia ([§3](#3-resistividad-y-temperatura), [§4](#4-ley-de-ohm-y-resistencia), [§6](#6-conexión-de-resistencias), [§7](#7-resistencia-radial-de-un-cable-coaxial))
+
+| Fórmula | Unidad del resultado |
+|---|---|
+| **Resistividad:** $\rho = \dfrac{1}{\sigma}$ | Ω m ($\sigma$ en 1/(Ω m)) |
+| ↳ Con la temperatura: $\rho(T) = \rho_{20}\left[1 + \alpha(T - 20\ ^\circ\text{C})\right]$ (igual para $R$) | |
+| **Ley de Ohm:** $V_1 - V_2 = R\ I$ | V (despejando, $R$ en Ω = V/A) |
+| **Resistencia de un tramo uniforme:** $R = \rho\dfrac{\ell}{A}$ | Ω |
+| ↳ Alambre estirado $k$ veces conservando la masa: $R' = k^2R$ | |
+| ↳ Coaxial (corriente radial): $R = \dfrac{\rho}{2\pi\ell}\ln\dfrac ba$ | |
+| ↳ Serie (misma $I$): $R_{eq} = R_1 + R_2 + \dots$; $N$ iguales: $NR$ | |
+| ↳ Paralelo (misma $V$): $\dfrac{1}{R_{eq}} = \dfrac{1}{R_1} + \dfrac{1}{R_2} + \dots$; dos: $\dfrac{R_1R_2}{R_1 + R_2}$; $N$ iguales: $R/N$ | |
+| ↳ Puente de Wheatstone en equilibrio: $R_1R_4 = R_2R_3$ | |
+| **Divisor de tensión** (serie): $V_k = V\dfrac{R_k}{R_{eq}}$ | V |
+| **Divisor de corriente** (dos en paralelo): $I_1 = I\dfrac{R_2}{R_1 + R_2}$ | A |
+
+### Potencia ([§5](#5-potencia-y-efecto-joule), [§8](#8-fuerza-electromotriz-y-baterías))
+
+| Fórmula | Unidad del resultado |
+|---|---|
+| **Potencia:** $P = I\ \Delta V$ | W |
+| ↳ En una resistencia (Joule): $P = I^2R = \dfrac{(\Delta V)^2}{R}$ | |
+| ↳ Entregada por una batería: $P = \mathcal E\ I$ | |
+| ↳ Energía en un tiempo $t$ (P constante): $E = P\ t$ | J |
+
+### Circuitos ([§8](#8-fuerza-electromotriz-y-baterías), [§10](#10-leyes-de-kirchhoff), [§12](#12-capacitores-en-circuitos-de-corriente-continua))
+
+| Fórmula | Unidad del resultado |
+|---|---|
+| **Fem:** $\mathcal E = \oint\vec E\cdot d\vec\ell$ | V |
+| **Ley de nodos:** $\sum I_{entran} = \sum I_{salen}$ | A |
+| **Ley de mallas:** $\sum\Delta V = 0$ ($-RI$ a favor de la corriente; $+\mathcal E$ de $-$ a $+$) | V |
+| ↳ Tensión entre dos puntos: $V_B = V_A + \sum(\text{subidas y caídas})$ | |
+| ↳ Ecuaciones independientes: $N - 1$ de nodos y $B - N + 1$ de mallas | |
+| **Capacitor en régimen estacionario:** $I = 0$, $\ Q = C\ V_C$ | C |
+| ↳ Energía: $U = \tfrac12CV_C^2$ | J |
+| ↳ Tiempo para llegar al estacionario: $\approx5\tau$, con $\tau = RC$ | s |
+
+---
+
 ## Índice
+
+**[Formulario de la unidad](#formulario-de-la-unidad)**: todas las fórmulas, con la unidad de cada resultado.
 
 1. [Corriente eléctrica](#1-corriente-eléctrica)
 2. [Densidad de corriente y conductividad](#2-densidad-de-corriente-y-conductividad)
@@ -21,7 +79,6 @@ Ejercicios: [práctica del tema](practica.md).
 11. [Instrumentos de medición](#11-instrumentos-de-medición)
 12. [Capacitores en circuitos de corriente continua](#12-capacitores-en-circuitos-de-corriente-continua)
 13. [Ejemplos resueltos en clase](#13-ejemplos-resueltos-en-clase)
-14. [Tabla de fórmulas](#14-tabla-de-fórmulas)
 
 ---
 
@@ -252,23 +309,3 @@ $$\boxed{R_1R_4 = R_2R_3}$$
 
 Sirve para **medir una resistencia desconocida**: se varía $R_3$ hasta que un amperímetro en la rama central marque cero y se despeja $R_4$.
 
----
-
-## 14. Tabla de fórmulas
-
-| Tema | Fórmula |
-|---|---|
-| Corriente | $I = dQ/dt$, $I = qnAv$ |
-| Densidad de corriente | $J = I/A$, $\vec J = \sigma\vec E$ |
-| Resistividad | $\rho = 1/\sigma$, $\rho(T) = \rho_{20}[1 + \alpha(T - 20)]$ |
-| Resistencia | $R = \rho\ \ell/A$ |
-| Ley de Ohm | $V = RI$ |
-| Potencia | $P = IV = I^2R = V^2/R$ |
-| Serie | $R_{eq} = \sum R_i$ (misma $I$) |
-| Paralelo | $1/R_{eq} = \sum 1/R_i$ (misma $V$) |
-| Coaxial (radial) | $R = \frac{\rho}{2\pi\ell}\ln(b/a)$ |
-| Batería | $P = \mathcal E I$ |
-| Nodos | $\sum I_{entran} = \sum I_{salen}$ |
-| Mallas | $\sum\Delta V = 0$ |
-| Wheatstone (equilibrio) | $R_1R_4 = R_2R_3$ |
-| Capacitor estacionario | $I = 0$, $Q = CV_C$, $\tau = RC$ |
