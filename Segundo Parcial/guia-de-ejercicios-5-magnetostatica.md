@@ -30,6 +30,31 @@ d) ¿Y si el protón se moviera en la dirección $\hat y$?
 <details>
 <summary>Solución paso a paso</summary>
 
+#### Ítem a)
+
+**Paso 1 — Módulo.** $\vec v\perp\vec B$, así que $\mathrm{sen}\ 90^\circ = 1$:
+
+$$F = qvB = 1{,}6\times10^{-19}\cdot2\times10^5\cdot0{,}5\ \text{N} = 1{,}6\times10^{-14}\ \text{N}$$
+
+#### Ítem b)
+
+**Paso 2 — Dirección.**
+
+$$\vec F = q\ v\ B\ (\hat x\times\hat y) = qvB\ \hat z$$
+
+Apunta en $+\hat z$, perpendicular a la velocidad y al campo (si $x$ va a la derecha e $y$ hacia arriba en la hoja, $\hat z$ sale de la hoja).
+
+#### Ítem c)
+
+**Paso 3 — Electrón.** Mismo módulo, pero $q < 0$ invierte el sentido: $\vec F = -1{,}6\times10^{-14}$ N $\hat z$.
+
+#### Ítem d)
+
+**Paso 4 — Velocidad paralela al campo.** $\hat y\times\hat y = 0$: la fuerza es nula y el protón sigue derecho.
+
+<details>
+<summary>Solución paso a paso desde 0</summary>
+
 **Qué piden, en palabras.**
 
 - Una carga positiva que se mueve hacia la derecha ($\hat x$) dentro de un campo que apunta hacia arriba ($\hat y$).
@@ -69,6 +94,8 @@ Apunta en $+\hat z$, perpendicular a la velocidad y al campo (si $x$ va a la der
 
 </details>
 
+</details>
+
 **Respuesta:** a) $F = 1{,}6\times10^{-14}$ N; b) $+\hat z$; c) mismo módulo, sentido $-\hat z$; d) $F = 0$.
 
 </details>
@@ -92,6 +119,27 @@ c) ¿Qué pasa con el radio y con el período si la velocidad se duplica?
 
 <details>
 <summary>Solución paso a paso</summary>
+
+#### Ítem a)
+
+**Paso 1 — Radio.**
+
+$$r = \frac{1{,}67\times10^{-27}\cdot2\times10^5}{1{,}6\times10^{-19}\cdot0{,}5}\ \text{m} = 4{,}18\times10^{-3}\ \text{m} = 4{,}18\ \text{mm}$$
+
+#### Ítem b)
+
+**Paso 2 — Período.**
+
+$$T = \frac{2\pi\cdot1{,}67\times10^{-27}}{1{,}6\times10^{-19}\cdot0{,}5}\ \text{s} = 1{,}31\times10^{-7}\ \text{s}$$
+
+Control: $2\pi r/v = 2\pi\cdot4{,}18\times10^{-3}/2\times10^5 = 1{,}31\times10^{-7}$ s ✓.
+
+#### Ítem c)
+
+**Paso 3 — Doble velocidad.** $r\propto v$: el radio se duplica (8,35 mm). $T$ no depende de $v$: queda igual. Va el doble de rápido pero recorre un círculo el doble de grande.
+
+<details>
+<summary>Solución paso a paso desde 0</summary>
 
 **Qué piden, en palabras.**
 
@@ -130,6 +178,8 @@ Control: $2\pi r/v = 2\pi\cdot4{,}18\times10^{-3}/2\times10^5 = 1{,}31\times10^{
 
 </details>
 
+</details>
+
 **Respuesta:** a) $r = 4{,}18$ mm; b) $T = 1{,}31\times10^{-7}$ s; c) el radio se duplica y el período no cambia.
 
 </details>
@@ -147,6 +197,27 @@ Un electrón (masa $m$ =9,1x10<sup>-31</sup> kg y carga $q$ =−1,6x10<sup>-19</
 
 <details>
 <summary>Solución paso a paso</summary>
+
+**Paso 1 — Descomponer la velocidad.** Con $\theta = 89^\circ$ entre $\vec v$ y $\vec B$:
+
+$$v_\perp = v\sin\theta \qquad v_\parallel = v\cos\theta \qquad v = \sqrt{\frac{2E}{m}}$$
+
+**Paso 2 — Fórmulas de la hélice.**
+
+$$T = \frac{2\pi m}{|q|B} \qquad p = v_\parallel\ T \qquad r = \frac{m\ v_\perp}{|q|B}$$
+
+**Paso 3 — Cálculo.** $E = 2\ \text{keV} = 3{,}2\times10^{-16}$ J:
+
+$$v = \sqrt{\frac{2\cdot3{,}2\times10^{-16}}{9{,}1\times10^{-31}}}\ \tfrac{\text{m}}{\text{s}} = 2{,}65\times10^7\ \tfrac{\text{m}}{\text{s}}$$
+
+$$T = \frac{2\pi\cdot9{,}1\times10^{-31}}{1{,}6\times10^{-19}\cdot0{,}1}\ \text{s} = 3{,}57\times10^{-10}\ \text{s}$$
+
+$$p = 2{,}65\times10^7\cdot\cos89^\circ\cdot3{,}57\times10^{-10}\ \text{m} = 1{,}65\times10^{-4}\ \text{m} = 0{,}16\ \text{mm}$$
+
+$$r = \frac{9{,}1\times10^{-31}\cdot2{,}65\times10^7\cdot\sin89^\circ}{1{,}6\times10^{-19}\cdot0{,}1}\ \text{m} = 1{,}5\times10^{-3}\ \text{m}$$
+
+<details>
+<summary>Solución paso a paso desde 0</summary>
 
 **Qué piden, en palabras.**
 
@@ -181,6 +252,8 @@ $$r = \frac{9{,}1\times10^{-31}\cdot2{,}65\times10^7\cdot\sin89^\circ}{1{,}6\tim
 
 </details>
 
+</details>
+
 **Respuesta:** $\tau = 3{,}57\times10^{-10}$ s; $p = 0{,}16$ mm; $r = 1{,}5$ mm
 
 </details>
@@ -204,6 +277,25 @@ c) Indique hacia dónde apunta el campo en un punto a la derecha del hilo y en u
 
 <details>
 <summary>Solución paso a paso</summary>
+
+#### Ítem a)
+
+**Paso 1 — Ampère** sobre una circunferencia de radio $d$ centrada en el hilo:
+
+$$B\cdot2\pi d = \mu_0 I \quad\Rightarrow\quad B = \frac{\mu_0 I}{2\pi d}$$
+
+#### Ítem b)
+
+**Paso 2 — Valores**, con $\mu_0/2\pi = 2\times10^{-7}$:
+
+$$B(2\ \text{cm}) = \frac{2\times10^{-7}\cdot5}{0{,}02}\ \text{T} = 50\ \mu\text{T} \qquad B(10\ \text{cm}) = \frac{2\times10^{-7}\cdot5}{0{,}1}\ \text{T} = 10\ \mu\text{T}$$
+
+#### Ítem c)
+
+**Paso 3 — Sentido.** Mano derecha con el pulgar hacia arriba: a la derecha **entrante** (⊗), a la izquierda **saliente** (⊙).
+
+<details>
+<summary>Solución paso a paso desde 0</summary>
 
 **Qué piden, en palabras.**
 
@@ -244,6 +336,8 @@ A 5 veces más distancia, 5 veces menos campo.
 
 </details>
 
+</details>
+
 **Respuesta:** a) $B = \dfrac{\mu_0 I}{2\pi d}$; b) 50 μT a 2 cm y 10 μT a 10 cm; c) entrante a la derecha, saliente a la izquierda.
 
 </details>
@@ -265,6 +359,27 @@ b) Ídem si tienen sentidos opuestos.
 
 <details>
 <summary>Solución paso a paso</summary>
+
+**Paso 1 — Módulos.** Cada hilo está a $d = 0{,}05$ m:
+
+$$B_1 = \frac{2\times10^{-7}\cdot4}{0{,}05}\ \text{T} = 16\ \mu\text{T} \qquad B_2 = \frac{2\times10^{-7}\cdot6}{0{,}05}\ \text{T} = 24\ \mu\text{T}$$
+
+#### Ítem a)
+
+**Paso 2 — Mismo sentido.** Hilo 1 a la izquierda y hilo 2 a la derecha, las dos corrientes hacia arriba. El punto está a la derecha del hilo 1: su campo es entrante. Está a la izquierda del hilo 2: su campo es saliente. Se oponen:
+
+$$B = 24 - 16 = 8\ \mu\text{T}\ \text{(saliente, el del hilo de más corriente)}$$
+
+#### Ítem b)
+
+**Paso 3 — Sentidos opuestos.** Si la corriente del hilo 2 baja, su campo a su izquierda pasa a ser entrante, igual que el del hilo 1. Se suman:
+
+$$B = 16 + 24 = 40\ \mu\text{T}\ \text{(entrante)}$$
+
+**Regla que queda:** entre dos hilos, corrientes del mismo sentido dan campos opuestos (y el campo puede anularse ahí); corrientes opuestas dan campos que se suman.
+
+<details>
+<summary>Solución paso a paso desde 0</summary>
 
 **Qué piden, en palabras.**
 
@@ -295,6 +410,8 @@ $$B = 16 + 24 = 40\ \mu\text{T}\ \text{(entrante)}$$
 
 </details>
 
+</details>
+
 **Respuesta:** a) $B = 8\ \mu\text{T}$; b) $B = 40\ \mu\text{T}$.
 
 </details>
@@ -316,6 +433,25 @@ b) las corrientes son antiparalelas. (μ<sub>0</sub>=4π×10<sup>−7</sup> N/A<
 
 <details>
 <summary>Solución paso a paso</summary>
+
+#### Ítem a)
+
+**Paso 1 — Fórmula.** El hilo inferior está en el campo del superior, $B = \dfrac{\mu_0 i_1}{2\pi D}$, perpendicular a él. Sobre un metro de hilo actúa $F = i_2\cdot1\cdot B$:
+
+$$\frac F\ell = i_2B = \frac{\mu_0 i_1i_2}{2\pi D}$$
+
+**Paso 2 — Cálculo.**
+
+$$\frac F\ell = \frac{4\pi\times10^{-7}\cdot0{,}2\cdot0{,}3}{2\pi\cdot0{,}6}\ \tfrac{\text{N}}{\text{m}} = 2\times10^{-8}\ \tfrac{\text{N}}{\text{m}}$$
+
+**Paso 3 — Sentido.** Con las corrientes en el mismo sentido, el producto vectorial $i_2\ d\vec l\times\vec B_1$ apunta hacia el hilo superior: la fuerza es **atractiva**.
+
+#### Ítem b)
+
+**Paso 4 — Corrientes antiparalelas.** El módulo no depende de los sentidos: sigue siendo $2\times10^{-8}$ N/m. Pero al invertir una corriente se invierte $d\vec l$ (o el campo), y con él la fuerza: ahora es **repulsiva**.
+
+<details>
+<summary>Solución paso a paso desde 0</summary>
 
 **Qué piden, en palabras.**
 
@@ -350,6 +486,8 @@ $$\frac F\ell = \frac{4\pi\times10^{-7}\cdot0{,}2\cdot0{,}3}{2\pi\cdot0{,}6}\ \t
 
 </details>
 
+</details>
+
 **Respuesta:** En ambos casos es $F = 2\times10^{-8}$ N/m, atractiva en (a) y repulsiva en (b).
 
 </details>
@@ -373,6 +511,27 @@ c) discuta cuáles son las componentes que tendrá el campo magnético generado 
 
 <details>
 <summary>Solución paso a paso</summary>
+
+**Paso 1 — Sentidos.** En la región **externa** a dos hilos, los campos son opuestos solo si las corrientes son **antiparalelas** (con corrientes paralelas, afuera se suman).
+
+#### Ítem a)
+
+**Paso 2 — Igualar módulos.** El punto está a $d/3$ del hilo 1 y a $d + d/3 = 4d/3$ del hilo 2:
+
+$$\frac{\mu_0 i_1}{2\pi(d/3)} = \frac{\mu_0 i_2}{2\pi(4d/3)} \quad\Rightarrow\quad 3i_1 = \frac34 i_2 \quad\Rightarrow\quad i_2 = 4i_1$$
+
+#### Ítem b)
+
+**Paso 3 — Punto medio.** Entre dos hilos antiparalelos los campos se **suman**. Cada hilo está a $d/2$:
+
+$$B = \frac{\mu_0 i_1}{2\pi(d/2)} + \frac{\mu_0 i_2}{2\pi(d/2)} = \frac{\mu_0}{\pi d}(i_1 + i_2)$$
+
+#### Ítem c)
+
+**Paso 4 — Fuera del plano.** Cada hilo genera un campo perpendicular al hilo y perpendicular a la recta que lo une con el punto. A una altura $z$, esas direcciones tienen componentes tanto en la dirección que une los hilos como en la normal al plano, pero **ninguna componente a lo largo de los hilos**.
+
+<details>
+<summary>Solución paso a paso desde 0</summary>
 
 **Qué piden, en palabras.**
 
@@ -407,6 +566,8 @@ $$B = \frac{\mu_0 i_1}{2\pi(d/2)} + \frac{\mu_0 i_2}{2\pi(d/2)} = \frac{\mu_0}{\
 
 </details>
 
+</details>
+
 **Respuesta:** a) $i_2 = 4i_1$, antiparalelas; b) $B = \dfrac{\mu_0}{\pi d}(i_1 + i_2)$; c) en ambas direcciones perpendiculares a la dirección de los alambres.
 
 </details>
@@ -430,6 +591,25 @@ c) ¿Cuánto valdría el campo en el centro si el cable fuera solo media circunf
 
 <details>
 <summary>Solución paso a paso</summary>
+
+#### Ítem a)
+
+**Paso 1 — Valor.**
+
+$$B = \frac{4\pi\times10^{-7}\cdot3}{2\cdot0{,}05}\ \text{T} = 3{,}77\times10^{-5}\ \text{T} = 37{,}7\ \mu\text{T}$$
+
+#### Ítem b)
+
+**Paso 2 — Sentido.** Regla de la mano derecha para espiras: los dedos siguen la corriente y el pulgar da el campo en el centro. Antihoraria → el pulgar sale de la hoja: **saliente** (⊙). (Equivalente: $d\vec l\times\hat r$ apunta hacia afuera de la hoja.)
+
+#### Ítem c)
+
+**Paso 3 — Media vuelta.** Los cables que apuntan hacia el centro no aportan: en ellos $d\vec l$ es paralelo a $\hat r$ y $d\vec l\times\hat r = 0$. Queda el arco con $\theta = \pi$:
+
+$$B = \frac{\mu_0 I\pi}{4\pi R} = \frac{\mu_0 I}{4R} = 18{,}8\ \mu\text{T}$$
+
+<details>
+<summary>Solución paso a paso desde 0</summary>
 
 **Qué piden, en palabras.**
 
@@ -466,6 +646,8 @@ $$B = \frac{\mu_0 I\pi}{4\pi R} = \frac{\mu_0 I}{4R} = 18{,}8\ \mu\text{T}$$
 
 </details>
 
+</details>
+
 **Respuesta:** a) $B = \dfrac{\mu_0 I}{2R} = 37{,}7\ \mu\text{T}$; b) saliente; c) $\dfrac{\mu_0 I}{4R} = 18{,}8\ \mu\text{T}$.
 
 </details>
@@ -487,6 +669,46 @@ Halle la expresión del vector ***B*** en el centro *C* de las siguientes config
 
 <details>
 <summary>Solución paso a paso</summary>
+
+**Paso 1 — Herramientas.**
+
+- Los tramos rectos están alineados con C: no aportan campo.
+- Cada semiespira de radio $R$ aporta $\dfrac{\mu_0 i}{4R}$ en C: saliente ($+\hat e_z$) si la corriente la recorre en sentido antihorario y entrante ($-\hat e_z$) si la recorre en sentido horario.
+
+#### Configuración (a)
+
+**Paso 2 — (a).** La semiespira exterior $R_2$ se recorre en sentido horario ($-\hat e_z$) y la interior $R_1$ en sentido antihorario ($+\hat e_z$):
+
+$$\vec B = \frac{\mu_0 i}{4}\left(\frac{1}{R_1} - \frac{1}{R_2}\right)\hat e_z$$
+
+#### Configuración (b)
+
+**Paso 3 — (b).** La semiespira superior $R_2$ y la inferior $R_1$ se recorren ambas en sentido horario:
+
+$$\vec B = \frac{\mu_0 i}{4}\left(\frac{1}{R_2} + \frac{1}{R_1}\right)(-\hat e_z)$$
+
+#### Configuración (c)
+
+**Paso 4 — (c).** $R_3$ (abajo) y $R_1$ (arriba) en sentido antihorario; $R_2$ en sentido horario:
+
+$$\vec B = \frac{\mu_0 i}{4}\left(\frac{1}{R_3} + \frac{1}{R_1} - \frac{1}{R_2}\right)\hat e_z$$
+
+#### Configuración (d)
+
+**Paso 5 — (d).** Las semiespiras consecutivas se recorren alternadamente en un sentido y en el otro. Cada una aporta
+
+$$\frac{\mu_0 i_n}{4R_n} = \frac{\mu_0\ (i_0/n^2)}{4\ r_a/(2n)} = \frac{\mu_0 i_0}{2r_a}\cdot\frac1n$$
+
+con signos alternados $(-1)^n$:
+
+$$\vec B = \frac{\mu_0 i_0}{2r_a}\sum_{n=1}^\infty\frac{(-1)^n}{n}\ \hat e_z = \frac{\mu_0 i_0}{2r_a}(-\ln2)\ \hat e_z = \frac{\mu_0 i}{2r_a}\ln2\ (-\hat e_z)$$
+
+#### Si se invierte la corriente
+
+**Paso 6 — Invertir la corriente.** En todos los casos el campo cambia de sentido (el módulo no cambia).
+
+<details>
+<summary>Solución paso a paso desde 0</summary>
 
 **Qué piden, en palabras.**
 
@@ -536,6 +758,8 @@ $$\vec B = \frac{\mu_0 i_0}{2r_a}\sum_{n=1}^\infty\frac{(-1)^n}{n}\ \hat e_z = \
 
 </details>
 
+</details>
+
 **Respuesta:**
 
 - a) $\vec B = \dfrac{\mu_0 i}{4}\left(\dfrac{1}{R_1} - \dfrac{1}{R_2}\right)(\hat e_z)$
@@ -561,6 +785,21 @@ La figura muestra un segmento rectilíneo de alambre, de longitud *L*, que condu
 
 <details>
 <summary>Solución paso a paso</summary>
+
+**Paso 1 — Ubicar los extremos respecto del punto.** P está a una altura $h$ por encima del centro del segmento. Los extremos están en $\pm L/2$, es decir a alturas $-(h - L/2)$ y $-(h + L/2)$ respecto de P: **los dos por debajo**.
+
+**Paso 2 — Senos de los ángulos.** Con la fórmula $B = \frac{\mu_0 i}{4\pi R}(\sin\theta_2 - \sin\theta_1)$:
+
+$$\sin\theta_2 = \frac{-(h - L/2)}{\sqrt{R^2 + (h - L/2)^2}} \qquad \sin\theta_1 = \frac{-(h + L/2)}{\sqrt{R^2 + (h + L/2)^2}}$$
+
+**Paso 3 — Resultado.**
+
+$$\vec B = \frac{\mu_0 i}{4\pi R}\left[\frac{h + L/2}{\left(R^2 + (h + L/2)^2\right)^{1/2}} - \frac{h - L/2}{\left(R^2 + (h - L/2)^2\right)^{1/2}}\right]\hat e_\phi$$
+
+Es positivo, porque el primer término es mayor.
+
+<details>
+<summary>Solución paso a paso desde 0</summary>
 
 **Qué piden, en palabras.**
 
@@ -589,6 +828,8 @@ Es positivo, porque el primer término es mayor.
 
 </details>
 
+</details>
+
 **Respuesta:** $\vec B = \dfrac{\mu_0 i}{4\pi R}\left[\dfrac{h + (L/2)}{\left(R^2 + \left(h + \frac L2\right)^2\right)^{1/2}} - \dfrac{h - (L/2)}{\left(R^2 + \left(h - \frac L2\right)^2\right)^{1/2}}\right]\hat e_\phi$
 
 </details>
@@ -608,6 +849,19 @@ Calcule el campo magnético generado en su centro por una espira cuadrada de lad
 
 <details>
 <summary>Solución paso a paso</summary>
+
+**Paso 1 — Un lado.** Está a $L/2$ del centro, con $\theta_1 = -45^\circ$ y $\theta_2 = 45^\circ$:
+
+$$B_{lado} = \frac{\mu_0 i}{4\pi(L/2)}\left(\sin45^\circ - \sin(-45^\circ)\right) = \frac{\mu_0 i}{2\pi L}\sqrt2$$
+
+**Paso 2 — Cuatro lados.** Todos aportan lo mismo y en el mismo sentido:
+
+$$B = 4\ B_{lado} = 2\sqrt2\ \frac{\mu_0 i}{\pi L}$$
+
+**Paso 3 — Sentido.** En la figura la corriente circula en sentido **horario** (en el lado superior va hacia la derecha), así que el campo en el centro es **entrante**: $-\hat e_z$.
+
+<details>
+<summary>Solución paso a paso desde 0</summary>
 
 **Qué piden, en palabras.**
 
@@ -634,6 +888,8 @@ $$B = 4\ B_{lado} = 2\sqrt2\ \frac{\mu_0 i}{\pi L}$$
 
 </details>
 
+</details>
+
 **Respuesta:** $\vec B = 2\sqrt2\ \dfrac{\mu_0 i}{\pi L}\ (-\hat e_z)$
 
 </details>
@@ -657,6 +913,35 @@ c) escriba ahora la expresión que permite calcular el campo generado por un ani
 
 <details>
 <summary>Solución paso a paso</summary>
+
+**Paso 1 — Biot-Savart.** Elemento en $\vec r' = R(\cos\phi';\ \sin\phi';\ 0)$, con $d\vec\ell = R\ d\phi'(-\sin\phi';\ \cos\phi';\ 0)$. Vector del elemento al punto $(0;0;z)$: $(-R\cos\phi';\ -R\sin\phi';\ z)$, de módulo $\sqrt{R^2 + z^2}$.
+
+**Paso 2 — Producto vectorial.**
+
+$$d\vec\ell\times(\vec r - \vec r') = R\ d\phi'\ (z\cos\phi';\ z\sin\phi';\ R)$$
+
+$$\vec B(z) = \frac{\mu_0 i}{4\pi}\int\frac{(Rz\cos\phi';\ Rz\sin\phi';\ R^2)}{(R^2 + z^2)^{3/2}}\ d\phi'$$
+
+#### Ítem a)
+
+**Paso 3 (de 0 a 2π).** Las integrales de $\cos\phi'$ y $\sin\phi'$ se anulan:
+
+$$\vec B(z) = \frac{\mu_0 i}{4\pi}\ \frac{2\pi R^2}{(R^2 + z^2)^{3/2}}\ \hat e_z = \frac{\mu_0 i}{2}\ \frac{R^2}{(R^2 + z^2)^{3/2}}\ \hat e_z$$
+
+#### Ítem b)
+
+**Paso 4 (de 0 a π).** $\int_0^\pi\cos\phi' = 0$, $\int_0^\pi\sin\phi' = 2$, $\int_0^\pi d\phi' = \pi$:
+
+$$\vec B(z) = \frac{\mu_0 i}{4\pi(R^2 + z^2)^{3/2}}\left(2Rz\ \hat e_y + \pi R^2\ \hat e_z\right)$$
+
+Ahora aparece una componente perpendicular al eje, porque la media espira no es simétrica. La componente $z$ es la mitad de la del anillo completo, como era de esperar.
+
+#### Ítem c)
+
+**Paso 5.** Basta con cambiar los límites de integración por $\phi_1$ y $\phi_2$.
+
+<details>
+<summary>Solución paso a paso desde 0</summary>
 
 **Qué piden, en palabras.**
 
@@ -695,6 +980,8 @@ Ahora aparece una componente perpendicular al eje, porque la media espira no es 
 
 </details>
 
+</details>
+
 **Respuesta:**
 
 - a) $\vec B(z) = \dfrac{\mu_0 i}{4\pi}\displaystyle\int_0^{2\pi}\dfrac{(Rz\cos\phi';\ Rz\sin\phi';\ R^2)}{(R^2 + z^2)^{3/2}}\ d\phi' = \dfrac{\mu_0 i}{2}\ \dfrac{R^2}{(R^2 + z^2)^{3/2}}\ \hat e_z$
@@ -720,6 +1007,29 @@ Dos alambres paralelos infinitos, separados por una distancia de 8 cm, están ci
 
 <details>
 <summary>Solución paso a paso</summary>
+
+#### Ítem a)
+
+El cero está **afuera**: por la tabla, las corrientes son **antiparalelas**. El punto está a 2 cm del hilo 1 y a $2 + 8 = 10$ cm del hilo 2:
+
+$$\frac{\mu_0 I_1}{2\pi\cdot0{,}02} = \frac{\mu_0 I_2}{2\pi\cdot0{,}10} \quad\Rightarrow\quad I_2 = 5I_1 = 5\ \text{A}\ (\text{sentido opuesto a } I_1)$$
+
+Coherente: el cero quedó del lado del hilo con menos corriente.
+
+#### Ítem b)
+
+Entre hilos antiparalelos los campos se suman. Cada uno está a 4 cm:
+
+$$B = \frac{\mu_0}{2\pi}\left(\frac{I_1}{0{,}04} + \frac{I_2}{0{,}04}\right) = 2\times10^{-7}\cdot\frac{6}{0{,}04}\ \text{T} = 30\ \mu\text{T}$$
+
+#### Ítem c)
+
+El campo de un hilo es tangente a circunferencias alrededor del hilo, o sea **perpendicular** a él. La velocidad es paralela a los hilos, así que $\vec v\perp\vec B$ y, de $\vec F = q\ \vec v\times\vec B$, el módulo es $\lvert\vec F\rvert = qvB\ \mathrm{sen}\ 90^\circ = qvB$:
+
+$$F = 6\times10^{-6}\cdot4\times10^4\cdot30\times10^{-6}\ \text{N} = 7{,}2\ \mu\text{N}$$
+
+<details>
+<summary>Solución paso a paso desde 0</summary>
 
 **Qué piden, en palabras.**
 
@@ -770,6 +1080,8 @@ $$F = 6\times10^{-6}\cdot4\times10^4\cdot30\times10^{-6}\ \text{N} = 7{,}2\ \mu\
 
 </details>
 
+</details>
+
 **Respuesta:** a) $I_2 = 5$ A, en sentido opuesto a $I_1$; b) $B = 30\ \mu\text{T}$; c) $F = 7{,}2\ \mu\text{N}$.
 
 </details>
@@ -793,6 +1105,25 @@ Dos hilos muy largos y que transportan corrientes I<sub>1</sub>=I e I<sub>2</sub
 
 <details>
 <summary>Solución paso a paso</summary>
+
+#### Ítem a)
+
+Se atraen → I₂ va en el **mismo sentido** que I₁ (hacia arriba). Su valor:
+
+$$\frac{\mu_0 I\ I_2}{2\pi D} = \frac{4\mu_0 I^2}{3\pi D} \quad\Rightarrow\quad I_2 = \frac83 I$$
+
+P está a la derecha de ambos hilos y las dos corrientes suben: los dos campos son **entrantes** y se suman. Cada uno es el de un hilo infinito, $\dfrac{\mu_0 I}{2\pi d}$ (deducido con Ampère en el [tipo 2](guia-de-resolucion-5-magnetostatica.md#2-hilos-paralelos-campo-en-un-punto-y-punto-de-campo-nulo)):
+
+$$B_P = \frac{\mu_0 I}{2\pi(6D/5)} + \frac{\mu_0(8I/3)}{2\pi(D/5)} = \frac{\mu_0 I}{2\pi D}\left(\frac56 + \frac{40}{3}\right) = \frac{85\ \mu_0 I}{12\pi D}\ \text{entrante}$$
+
+#### Ítem b)
+
+Corrientes paralelas → el cero está **entre** los hilos. A distancia $x$ del hilo 1:
+
+$$\frac{I}{x} = \frac{8I/3}{D - x} \quad\Rightarrow\quad 3(D - x) = 8x \quad\Rightarrow\quad x = \frac{3D}{11}$$
+
+<details>
+<summary>Solución paso a paso desde 0</summary>
 
 **Qué piden, en palabras.**
 
@@ -837,6 +1168,8 @@ $$\frac{I}{x} = \frac{8I/3}{D - x} \quad\Rightarrow\quad 3(D - x) = 8x \quad\Rig
 
 </details>
 
+</details>
+
 **Respuesta:** a) $I_2 = \tfrac83I$, en el mismo sentido que $I_1$; $B_P = \dfrac{85\ \mu_0 I}{12\pi D}$, entrante. b) Sí: sobre la recta entre los hilos, a $x = \tfrac{3D}{11}$ del hilo 1.
 
 </details>
@@ -856,6 +1189,29 @@ $$\frac{I}{x} = \frac{8I/3}{D - x} \quad\Rightarrow\quad 3(D - x) = 8x \quad\Rig
 
 <details>
 <summary>Solución paso a paso</summary>
+
+#### Ítem a)
+
+**Paso 1 — Campo de un lado** (tramo recto de largo $\ell$, visto desde su mediatriz a distancia $d$):
+
+$$B_{lado} = \frac{\mu_0 I}{4\pi d}\cdot\frac{\ell}{\sqrt{(\ell/2)^2 + d^2}}$$
+
+Los cuatro lados dan campo en el mismo sentido y se suman.
+
+**Paso 2 — Cálculo.** En los dos casos $\sqrt{(\ell/2)^2 + d^2} = 0{,}0559$ m.
+
+$$B_{10} = \frac{10^{-7}\cdot2}{0{,}025}\cdot\frac{0{,}10}{0{,}0559}\ \text{T} = 14{,}31\ \mu\text{T} \qquad B_5 = \frac{10^{-7}\cdot2}{0{,}05}\cdot\frac{0{,}05}{0{,}0559}\ \text{T} = 3{,}58\ \mu\text{T}$$
+
+$$B = 2(14{,}31 + 3{,}58)\ \mu\text{T} = 35{,}8\ \mu\text{T}$$
+
+#### Ítem b)
+
+**Paso 3 — Espira circular.** En el centro $B = \mu_0 I/2R$. Igualando:
+
+$$R = \frac{\mu_0\cdot0{,}5}{2\cdot35{,}8\times10^{-6}}\ \text{m} = 8{,}8\ \text{mm}$$
+
+<details>
+<summary>Solución paso a paso desde 0</summary>
 
 **Qué piden, en palabras.**
 
@@ -903,6 +1259,8 @@ $$\frac{\mu_0\cdot0{,}5}{2R} = 35{,}8\times10^{-6} \quad\Rightarrow\quad R = \fr
 
 </details>
 
+</details>
+
 **Respuesta:** a) $B = 35{,}8\ \mu\text{T}$; b) $R = 8{,}8$ mm.
 
 </details>
@@ -924,6 +1282,27 @@ Un anillo de radio R=8 cm, cuyo eje coincide con el eje de las Z y cuyo centro e
 
 <details>
 <summary>Solución paso a paso</summary>
+
+#### Ítem a)
+
+*Anillo* (en $z_1 = 0{,}10$ m, apunta en $+\hat k$ por la mano derecha):
+
+$$B_a = \frac{4\pi\times10^{-7}\cdot2\cdot0{,}08^2}{2\ (0{,}08^2 + 0{,}10^2)^{3/2}}\ \text{T} = \frac{1{,}608\times10^{-8}}{2\cdot0{,}0021}\ \text{T} = 3{,}83\ \mu\text{T}$$
+
+*Hilo* (está en $z_2$, a $d = 8$ cm por encima del punto). Módulo $\dfrac{\mu_0 I}{2\pi d}$, de la circulación de Ampère sobre una circunferencia de radio $d$ ($B\cdot2\pi d = \mu_0 I$, ver [tipo 2](guia-de-resolucion-5-magnetostatica.md#2-hilos-paralelos-campo-en-un-punto-y-punto-de-campo-nulo)). Dirección: la de $d\vec l\times\hat r$ de Biot-Savart, con $d\vec l\parallel\hat\imath$ y, del hilo al punto, $\hat u = -\hat k$. Queda $\hat\imath\times(-\hat k) = \hat\jmath$:
+
+$$B_h = \frac{2\times10^{-7}\cdot2}{0{,}08}\ \text{T} = 5\ \mu\text{T}$$
+
+$$\vec B(z_1) = (5\ \hat\jmath + 3{,}83\ \hat k)\ \mu\text{T}$$
+
+#### Ítem b)
+
+$\vec v = v\hat k$. La parte $\hat k$ del campo (la del anillo) es paralela a $\vec v$ y no aporta:
+
+$$\vec F = q\ v\ B_h\ (\hat k\times\hat\jmath) = -qvB_h\ \hat\imath = -6\times10^{-6}\cdot5\times10^4\cdot5\times10^{-6}\ \text{N}\ \hat\imath = -1{,}5\ \mu\text{N}\ \hat\imath$$
+
+<details>
+<summary>Solución paso a paso desde 0</summary>
 
 **Qué piden, en palabras.**
 
@@ -970,6 +1349,8 @@ $$\vec F = q\ v\ B_h\ (\hat k\times\hat\jmath) = -qvB_h\ \hat\imath = -6\times10
 
 </details>
 
+</details>
+
 **Respuesta:** a) $\vec B(z_1) = (5\ \hat\jmath + 3{,}83\ \hat k)\ \mu\text{T}$; b) $\vec F = -1{,}5\ \mu\text{N}\ \hat\imath$.
 
 </details>
@@ -992,6 +1373,21 @@ Un hilo muy largo con corriente adopta la forma indicada en la figura. Determina
 
 <details>
 <summary>Solución paso a paso</summary>
+
+**Paso 1 — Tramo de entrada.** Está sobre una recta que pasa por P: $d\vec l\times\hat r = \vec0$, aporta 0.
+
+**Paso 2 — Arco.** Ángulo $\theta = \pi + \alpha = 7\pi/6$, sentido horario: **entrante**.
+
+$$B_{arco} = \frac{\mu_0 I\theta}{4\pi R} = \frac{7\mu_0 I}{24R} = \frac{7\cdot4\pi\times10^{-7}\cdot2}{24\cdot0{,}08}\ \text{T} = 9{,}16\ \mu\text{T}$$
+
+**Paso 3 — Tramo de salida.** Recto, a $d = R\ \mathrm{sen}\ \alpha = 4$ cm de P, desde $x = R\cos\alpha$ hasta $\infty$: **saliente**.
+
+$$B_{rec} = \frac{\mu_0 I}{4\pi R\ \mathrm{sen}\ \alpha}(1 - \cos\alpha) = \frac{10^{-7}\cdot2}{0{,}04}(1 - 0{,}866)\ \text{T} = 0{,}67\ \mu\text{T}$$
+
+**Paso 4 — Total.** Sentidos opuestos: $B_P = 9{,}16 - 0{,}67 = 8{,}49\ \mu\text{T}$, entrante.
+
+<details>
+<summary>Solución paso a paso desde 0</summary>
 
 **Qué piden, en palabras.**
 
@@ -1046,6 +1442,8 @@ $$B_P = 9{,}16 - 0{,}67 = 8{,}49\ \mu\text{T, entrante}$$
 
 </details>
 
+</details>
+
 **Respuesta:** $B_P = 8{,}49\ \mu\text{T}$, entrante.
 
 </details>
@@ -1065,6 +1463,21 @@ Una partícula cargada ingresa con una cierta velocidad en una zona de campo mag
 
 <details>
 <summary>Solución paso a paso</summary>
+
+**Paso 1 — Fórmulas de la hélice.**
+
+$$r = \frac{mv_\perp}{\lvert q\rvert B} \qquad T = \frac{2\pi m}{\lvert q\rvert B} \qquad p = v_\parallel T$$
+
+**Paso 2 — Del paso sale $mv/\lvert q\rvert$.** Con $v_\parallel = v\cos80^\circ$:
+
+$$p = v\cos80^\circ\cdot\frac{2\pi m}{\lvert q\rvert B_1} \quad\Rightarrow\quad \frac{mv}{\lvert q\rvert} = \frac{pB_1}{2\pi\cos80^\circ}$$
+
+**Paso 3 — Radio con el campo perpendicular** ($v_\perp = v$):
+
+$$r = \frac{mv}{\lvert q\rvert B_2} = \frac{pB_1}{2\pi B_2\cos80^\circ} = \frac{0{,}85\times10^{-3}\cdot0{,}24}{2\pi\cdot0{,}18\cdot0{,}1736}\ \text{m} = 1{,}04\ \text{mm}$$
+
+<details>
+<summary>Solución paso a paso desde 0</summary>
 
 **Qué piden, en palabras.**
 
@@ -1095,6 +1508,8 @@ $$p = v\cos80^\circ\cdot\frac{2\pi m}{\lvert q\rvert B_1} \quad\Rightarrow\quad 
 Con el campo perpendicular, toda la velocidad es $v_\perp$:
 
 $$r = \frac{mv}{\lvert q\rvert B_2} = \frac{pB_1}{2\pi B_2\cos80^\circ} = \frac{0{,}85\times10^{-3}\cdot0{,}24}{2\pi\cdot0{,}18\cdot0{,}1736}\ \text{m} = 1{,}04\ \text{mm}$$
+
+</details>
 
 </details>
 

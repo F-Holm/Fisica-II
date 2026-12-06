@@ -28,6 +28,25 @@ c) Si en vez de 12 V se usara una pila de 24 V, ¿cuánto valdrían la carga y l
 <details>
 <summary>Solución paso a paso</summary>
 
+#### Ítem a)
+
+**Paso 1 — Carga.**
+
+$$Q = CV = 10\ \mu\text{F}\cdot12\ \text{V} = 120\ \mu\text{C}$$
+
+#### Ítem b)
+
+**Paso 2 — Energía.** Con μF y V la energía sale en μJ:
+
+$$U = \tfrac12CV^2 = \tfrac12\cdot10\cdot12^2\ \mu\text{J} = 720\ \mu\text{J}$$
+
+#### Ítem c)
+
+**Paso 3 — Con 24 V.** La carga es proporcional a $V$: se duplica, $Q = 240\ \mu\text{C}$. La energía es proporcional a $V^2$: se multiplica por 4, $U = \tfrac12\cdot10\cdot24^2 = 2880\ \mu\text{J}$.
+
+<details>
+<summary>Solución paso a paso desde 0</summary>
+
 **Qué piden, en palabras.**
 
 - Un capacitor (capacidad $C = 10\ \mu\text{F}$) se conecta a una pila de 12 V.
@@ -66,6 +85,8 @@ $$U = \tfrac12CV^2 = \tfrac12\cdot10\cdot12^2\ \mu\text{J} = 720\ \mu\text{J}$$
 
 </details>
 
+</details>
+
 **Respuesta:** a) $Q = 120\ \mu\text{C}$; b) $U = 720\ \mu\text{J}$; c) $Q = 240\ \mu\text{C}$ (el doble) y $U = 2880\ \mu\text{J}$ (cuatro veces más).
 
 </details>
@@ -87,6 +108,27 @@ b) Se conectan **en serie** a la pila. Calcule la capacidad equivalente, la carg
 
 <details>
 <summary>Solución paso a paso</summary>
+
+#### Ítem a)
+
+**Paso 1 — Paralelo.**
+
+$$C_{eq} = 3 + 6 = 9\ \mu\text{F} \qquad Q_1 = 3\cdot12 = 36\ \mu\text{C} \qquad Q_2 = 6\cdot12 = 72\ \mu\text{C}$$
+
+$$Q_{tot} = 36 + 72 = 108\ \mu\text{C} = C_{eq}V = 9\cdot12\ ✓$$
+
+#### Ítem b)
+
+**Paso 2 — Serie.**
+
+$$C_{eq} = \frac{3\cdot6}{3 + 6} = 2\ \mu\text{F} \qquad Q = C_{eq}V = 2\cdot12 = 24\ \mu\text{C}\ \text{(la misma en los dos)}$$
+
+$$V_1 = \frac{24}{3} = 8\ \text{V} \qquad V_2 = \frac{24}{6} = 4\ \text{V} \qquad (8 + 4 = 12\ \text{V}\ ✓)$$
+
+En serie, el capacitor más chico se queda con la mayor tensión ($V = Q/C$ con la misma $Q$).
+
+<details>
+<summary>Solución paso a paso desde 0</summary>
 
 **Qué piden, en palabras.**
 
@@ -130,6 +172,8 @@ En serie, el capacitor más chico se queda con la mayor tensión ($V = Q/C$ con 
 
 </details>
 
+</details>
+
 **Respuesta:** a) $C_{eq} = 9\ \mu\text{F}$; $Q_1 = 36\ \mu\text{C}$, $Q_2 = 72\ \mu\text{C}$, total $108\ \mu\text{C}$. b) $C_{eq} = 2\ \mu\text{F}$; $Q_1 = Q_2 = 24\ \mu\text{C}$; $V_1 = 8$ V, $V_2 = 4$ V.
 
 </details>
@@ -153,6 +197,29 @@ c) ¿Cuánta energía se disipó en la resistencia? ¿Depende del valor de $R$?
 
 <details>
 <summary>Solución paso a paso</summary>
+
+#### Ítem a)
+
+**Paso 1 — Capacitor.** Al final su tensión es 20 V:
+
+$$Q = CV = 5\cdot20 = 100\ \mu\text{C} \qquad U = \tfrac12\cdot5\cdot20^2 = 1000\ \mu\text{J} = 1\ \text{mJ}$$
+
+#### Ítem b)
+
+**Paso 2 — Pila.**
+
+$$W = QV = 100\ \mu\text{C}\cdot20\ \text{V} = 2000\ \mu\text{J} = 2\ \text{mJ}$$
+
+#### Ítem c)
+
+**Paso 3 — Disipada.**
+
+$$E = W - U = 2 - 1 = 1\ \text{mJ}$$
+
+No depende de $R$: con una resistencia grande la corriente es chica pero dura más; con una chica es grande pero dura poco. El calor total es el mismo.
+
+<details>
+<summary>Solución paso a paso desde 0</summary>
 
 **Qué piden, en palabras.**
 
@@ -193,6 +260,8 @@ No depende de $R$: con una resistencia grande la corriente es chica pero dura m�
 
 </details>
 
+</details>
+
 **Respuesta:** a) $Q = 100\ \mu\text{C}$, $U = 1$ mJ; b) $W = 2$ mJ; c) se disipa 1 mJ, la mitad de lo entregado, sin importar el valor de $R$.
 
 </details>
@@ -220,6 +289,55 @@ d) la energía almacenada por cada capacitor y la del sistema
 
 <details>
 <summary>Solución paso a paso</summary>
+
+**Paso 1 — Leer el circuito.** $C_1$ y $C_2$ están uno detrás del otro, en serie. $C_3$ va de los mismos dos puntos que ese par, así que está en paralelo con él: eso forma el bloque izquierdo. $C_4$ y $C_5$ comparten sus dos extremos: están en paralelo y forman el bloque derecho. Los dos bloques están en serie con la pila.
+
+**Paso 2 — Reglas.** Paralelo: $C_{eq} = C_a + C_b$. Serie: $C_{eq} = \dfrac{C_aC_b}{C_a + C_b}$.
+
+#### Ítem a)
+
+**Paso 3 — Simplificar de adentro hacia afuera** (todo en μF).
+
+$$C_{12} = \frac{4\cdot6}{4 + 6} = 2{,}4 \qquad C_A = C_{12} + C_3 = 2{,}4 + 12{,}6 = 15 \qquad C_B = C_4 + C_5 = 10$$
+
+$$C_{eq} = \frac{C_AC_B}{C_A + C_B} = \frac{15\cdot10}{25} = 6\ \mu\text{F}$$
+
+#### Ítems b) y c)
+
+**Paso 4 — Carga que entrega la pila.** Todo el circuito equivale a un capacitor de 6 μF conectado a 50 V:
+
+$$Q = C_{eq}V = 6\cdot50 = 300\ \mu\text{C}$$
+
+**Paso 5 — Volver hacia atrás: los dos bloques.** Están en serie, así que los dos tienen 300 μC:
+
+$$V_A = \frac{300}{15} = 20\ \text{V} \qquad V_B = \frac{300}{10} = 30\ \text{V} \qquad (20 + 30 = 50\ \text{V}\ ✓)$$
+
+**Paso 6 — Abrir el bloque derecho.** $C_4$ y $C_5$ están en paralelo, así que los dos tienen 30 V:
+
+$$Q_4 = 2\cdot30 = 60\ \mu\text{C} \qquad Q_5 = 8\cdot30 = 240\ \mu\text{C} \qquad (60 + 240 = 300\ ✓)$$
+
+**Paso 7 — Abrir el bloque izquierdo.** $C_3$ y el par $C_{12}$ están en paralelo, así que los dos tienen 20 V:
+
+$$Q_3 = 12{,}6\cdot20 = 252\ \mu\text{C} \qquad Q_{12} = 2{,}4\cdot20 = 48\ \mu\text{C} \qquad (252 + 48 = 300\ ✓)$$
+
+**Paso 8 — Abrir el par $C_1$–$C_2$.** Están en serie, así que cada uno tiene 48 μC (no se suman):
+
+$$V_1 = \frac{48}{4} = 12\ \text{V} \qquad V_2 = \frac{48}{6} = 8\ \text{V} \qquad (12 + 8 = 20\ \text{V}\ ✓)$$
+
+Con la misma carga, el capacitor más chico de una serie se queda con la mayor tensión ($V = Q/C$).
+
+#### Ítem d)
+
+**Paso 9 — Energía.** $U = \tfrac12CV^2$ para cada uno (en μF y V, sale en μJ):
+
+$$U_1 = \tfrac12\cdot4\cdot12^2 = 288 \quad U_2 = \tfrac12\cdot6\cdot8^2 = 192 \quad U_3 = \tfrac12\cdot12{,}6\cdot20^2 = 2520 \quad U_4 = \tfrac12\cdot2\cdot30^2 = 900 \quad U_5 = \tfrac12\cdot8\cdot30^2 = 3600$$
+
+Total: 7500 μJ. Control: $\tfrac12C_{eq}V^2 = \tfrac12\cdot6\cdot50^2 = 7500\ \mu\text{J}$ ✓.
+
+**Resumen del método.** (1) Identificar serie y paralelo. (2) Simplificar hasta $C_{eq}$. (3) $Q = C_{eq}V$. (4) Volver hacia atrás: en serie se copia la carga y se reparte la tensión; en paralelo se copia la tensión y se reparte la carga. (5) $U = \tfrac12CV^2$ para cada uno, y verificar con $\tfrac12C_{eq}V^2$.
+
+<details>
+<summary>Solución paso a paso desde 0</summary>
 
 **Qué piden, en palabras.**
 
@@ -299,6 +417,8 @@ Total: 7500 μJ. Control: $\tfrac12C_{eq}V^2 = \tfrac12\cdot6\cdot50^2 = 7500\ \
 
 </details>
 
+</details>
+
 **Respuesta:**
 
 - a) $C_{eq} = 6\ \mu\text{F}$
@@ -327,6 +447,39 @@ b) la energía almacenada por el sistema *C<sub>1</sub> C<sub>2</sub>* antes de 
 
 <details>
 <summary>Solución paso a paso</summary>
+
+#### Ítem a)
+
+**Paso 1 — Posición (1).** La llave une $C_1$ con $C_2$: quedan **en serie** con la pila de 10 V. Con la fórmula de la serie:
+
+$$C_s = \frac{C_1C_2}{C_1 + C_2} = \frac{12\cdot6}{12 + 6} = 4\ \mu\text{F} \qquad Q_0 = C_sV = 4\cdot10 = 40\ \mu\text{C}$$
+
+En serie la carga es la misma: $C_1$ y $C_2$ quedan con 40 μC cada uno.
+
+**Paso 2 — Posición (2).** La llave pasa a unir el borne de $C_2$ con $C_3$. $C_1$ queda **desconectado** de un lado: conserva sus 40 μC. $C_2$ queda **en paralelo con $C_3$** (comparten los dos nodos) y le pasa parte de su carga. Conservación de la carga en ese par:
+
+$$Q_2' + Q_3' = Q_0 \qquad \frac{Q_2'}{C_2} = \frac{Q_3'}{C_3} = V' \quad\Rightarrow\quad V' = \frac{Q_0}{C_2 + C_3} \qquad Q_3' = C_3V'$$
+
+**Paso 3 — Cálculo.**
+
+$$V' = \frac{40}{6 + 2} = 5\ \text{V} \qquad Q_3' = 2\cdot5 = 10\ \mu\text{C} \qquad Q_2' = 6\cdot5 = 30\ \mu\text{C}$$
+
+#### Ítem b)
+
+**Paso 4 — Energía antes de mover la llave.** Es la del par en serie, como un único capacitor de 4 μF a 10 V:
+
+$$U_0 = \tfrac12C_sV^2 = \tfrac12\cdot4\cdot10^2 = 200\ \mu\text{J}$$
+
+Control sumando cada uno con $Q^2/2C$: $\dfrac{40^2}{2\cdot12} + \dfrac{40^2}{2\cdot6} = 66{,}67 + 133{,}33 = 200\ \mu\text{J}$ ✓.
+
+**Paso 5 — Energía después.** $C_1$ sigue con 40 μC, y $C_2$ y $C_3$ quedan a 5 V:
+
+$$U' = \frac{Q_0^2}{2C_1} + \tfrac12(C_2 + C_3)V'^2 = \frac{1600}{24} + \tfrac12\cdot8\cdot25 = 66{,}67 + 100 = 166{,}67\ \mu\text{J}$$
+
+La energía disminuye: la diferencia se disipa en los cables durante la redistribución de carga.
+
+<details>
+<summary>Solución paso a paso desde 0</summary>
 
 **Qué piden, en palabras.**
 
@@ -376,6 +529,8 @@ La energía disminuye: la diferencia se disipa en los cables durante la redistri
 
 </details>
 
+</details>
+
 **Respuesta:** a) $Q_3 = 10\ \mu\text{C}$; b) $U_0 = 200\ \mu\text{J}$ y $U' = 166{,}67\ \mu\text{J}$
 
 </details>
@@ -397,6 +552,23 @@ b) Si se lo conecta a 100 V, calcule la carga y el campo eléctrico justo afuera
 
 <details>
 <summary>Solución paso a paso</summary>
+
+#### Ítem a)
+
+**Paso 1 — Valor.** $\ln(5/1) = 1{,}609$:
+
+$$C = \frac{2\pi\cdot8{,}85\times10^{-12}\cdot2}{1{,}609}\ \text{F} = 6{,}91\times10^{-11}\ \text{F} = 69{,}1\ \text{pF}$$
+
+#### Ítem b)
+
+**Paso 2 — Carga.** $Q = CV = 6{,}91\times10^{-11}\cdot100 = 6{,}91\times10^{-9}$ C = 6,91 nC.
+
+**Paso 3 — Campo en $r = a$.** De la tensión, $\dfrac{\lambda}{2\pi\varepsilon_0} = \dfrac{V}{\ln(b/a)}$, y entonces
+
+$$E(a) = \frac{V}{a\ln(b/a)} = \frac{100}{10^{-3}\cdot1{,}609}\ \tfrac{\text{V}}{\text{m}} = 6{,}21\times10^4\ \tfrac{\text{V}}{\text{m}}$$
+
+<details>
+<summary>Solución paso a paso desde 0</summary>
 
 **Qué piden, en palabras.**
 
@@ -437,6 +609,8 @@ $$E(a) = \frac{V}{a\ln(b/a)} = \frac{100}{10^{-3}\cdot1{,}609}\ \tfrac{\text{V}}
 
 </details>
 
+</details>
+
 **Respuesta:** a) $C = \dfrac{2\pi\varepsilon_0\ell}{\ln(b/a)} = 69{,}1$ pF; b) $Q = 6{,}91$ nC y $E(a) = 6{,}21\times10^4$ V/m.
 
 </details>
@@ -459,6 +633,23 @@ En el circuito de la figura, inicialmente los capacitores se hallan descargados 
 
 <details>
 <summary>Solución paso a paso</summary>
+
+**Paso 1 — Etapa 1: carga de $C_1$.**
+
+$$Q_0 = C_1V = 20\cdot60\ \mu\text{C} = 1200\ \mu\text{C} \qquad U_0 = \tfrac12C_1V^2 = 36\ \text{mJ} \qquad W_{fuente} = Q_0V = 72\ \text{mJ}$$
+
+Disipado: $E_1 = 72 - 36 = 36$ mJ.
+
+**Paso 2 — Etapa 2: reparto.** Sin fuente, la carga se conserva y los dos quedan con la misma tensión:
+
+$$V_f = \frac{Q_0}{C_1 + C_2} = \frac{1200}{50}\ \text{V} = 24\ \text{V} \qquad U_f = \tfrac12(C_1 + C_2)V_f^2 = 14{,}4\ \text{mJ}$$
+
+Disipado: $E_2 = 36 - 14{,}4 = 21{,}6$ mJ. Cargas finales: $Q_1 = 20\cdot24 = 480\ \mu\text{C}$ y $Q_2 = 30\cdot24 = 720\ \mu\text{C}$.
+
+**Paso 3 — Total.** $E = E_1 + E_2 = 57{,}6$ mJ.
+
+<details>
+<summary>Solución paso a paso desde 0</summary>
 
 **Qué piden, en palabras.**
 
@@ -495,6 +686,8 @@ $$V_f = \frac{1200\ \mu\text{C}}{50\ \mu\text{F}} = 24\ \text{V} \qquad U_f = \t
 
 </details>
 
+</details>
+
 **Respuesta:** Energía disipada en total $E = 57{,}6$ mJ (36 mJ al cargar y 21,6 mJ en el reparto). Cargas finales $Q_1 = 480\ \mu\text{C}$ y $Q_2 = 720\ \mu\text{C}$.
 
 </details>
@@ -517,6 +710,41 @@ En el circuito de la figura, inicialmente los capacitores se encuentran descarga
 
 <details>
 <summary>Solución paso a paso</summary>
+
+**Paso 1 — Etapa 1 (L1 cerrada, L2 abierta).** La rama de C₂ ∥ C₃ está abierta, así que solo se carga C₁, hasta la tensión de la fuente:
+
+$$Q_0 = C_1V = 30\ \mu\text{F}\cdot50\ \text{V} = 1500\ \mu\text{C} \qquad U_0 = \tfrac12C_1V^2 = 37{,}5\ \text{mJ}$$
+
+**Paso 2 — Energía disipada al cargar.** La fuente entrega $W = Q_0V = C_1V^2 = 75$ mJ. En C₁ quedan 37,5 mJ, así que en las resistencias se disipan
+
+$$E_1 = W - U_0 = \tfrac12C_1V^2 = 37{,}5\ \text{mJ}$$
+
+(En la carga de un capacitor desde una fuente ideal se pierde siempre la mitad.)
+
+**Paso 3 — Etapa 2 (L1 abierta, L2 cerrada).** La fuente queda desconectada y C₁ queda en paralelo con C₂ ∥ C₃. La carga se conserva y se reparte hasta que todos tienen la misma tensión:
+
+$$C_{23} = C_2 + C_3 = 80\ \mu\text{F} \qquad V_f = \frac{Q_0}{C_1 + C_{23}} = \frac{1500\ \mu\text{C}}{110\ \mu\text{F}} = 13{,}64\ \text{V}$$
+
+**Paso 4 — Cargas finales.**
+
+$$Q_1 = C_1V_f = 409{,}1\ \mu\text{C} \qquad Q_2 = C_2V_f = 272{,}7\ \mu\text{C} \qquad Q_3 = C_3V_f = 818{,}2\ \mu\text{C}$$
+
+Verificación: $409{,}1 + 272{,}7 + 818{,}2 = 1500\ \mu\text{C}$ ✓.
+
+**Paso 5 — Energía disipada en el reparto.**
+
+$$U_f = \tfrac12(C_1 + C_{23})V_f^2 = \tfrac12\cdot110\ \mu\text{F}\cdot(13{,}64\ \text{V})^2 = 10{,}23\ \text{mJ}$$
+
+$$E_2 = U_0 - U_f = 37{,}5 - 10{,}23 = 27{,}27\ \text{mJ}$$
+
+Equivale a usar $E_2 = \tfrac12\dfrac{C_1C_{23}}{C_1 + C_{23}}V^2$.
+
+**Paso 6 — Total.**
+
+$$E = E_1 + E_2 = 37{,}5 + 27{,}27 = 64{,}77\ \text{mJ}$$
+
+<details>
+<summary>Solución paso a paso desde 0</summary>
 
 **Qué piden, en palabras.**
 
@@ -575,6 +803,8 @@ Equivale a usar $E_2 = \tfrac12\dfrac{C_1C_{23}}{C_1 + C_{23}}V^2$.
 **Paso 6 — Total.**
 
 $$E = E_1 + E_2 = 37{,}5 + 27{,}27 = 64{,}77\ \text{mJ}$$
+
+</details>
 
 </details>
 
