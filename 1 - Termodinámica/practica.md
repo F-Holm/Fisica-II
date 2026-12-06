@@ -2,7 +2,12 @@
 
 Ejercicios de la [Guía de ejercicios de Termodinámica](Aula%20Virtual/Gu%C3%ADa%20de%20ejercicios%20-%20Termodin%C3%A1mica.pdf). Los enunciados están copiados textualmente de la guía.
 
-Cada ejercicio tiene un botón **Solución**. Al abrirlo aparece la respuesta y, arriba, un segundo botón **Solución paso a paso** con el desarrollo completo. En el paso a paso primero se despeja la fórmula en forma simbólica y recién al final se reemplazan los números.
+Cada ejercicio tiene un botón **Solución** con la respuesta. Adentro hay dos niveles de explicación, uno dentro del otro:
+
+- **Solución paso a paso**: la resolución corta, con las fórmulas y las cuentas. Sirve para repasar o para controlar lo que hiciste.
+- **Solución paso a paso desde 0** (dentro del anterior): para alguien que no sabe nada del tema. Arranca con **Qué piden, en palabras** (el enunciado traducido) y **La idea, desde cero** (la teoría necesaria, explicada sobre ese ejercicio), y después resuelve explicando cada paso y deduciendo cada fórmula desde su integral o su ley.
+
+Los ejercicios 23 a 34 están en la [parte 2](practica-2.md): en una sola página GitHub no llega a mostrar todas las fórmulas.
 
 Teoría: [resumen del tema](teoria.md).
 
@@ -10,8 +15,8 @@ Teoría: [resumen del tema](teoria.md).
 |---|---|
 | Calorimetría | [1](#ejercicio-1) · [2](#ejercicio-2) · [3](#ejercicio-3) · [4](#ejercicio-4) · [5](#ejercicio-5) · [6](#ejercicio-6) · [7](#ejercicio-7) |
 | Conducción, convección y radiación | [8](#ejercicio-8) · [9](#ejercicio-9) · [10](#ejercicio-10) · [11](#ejercicio-11) · [12](#ejercicio-12) · [13](#ejercicio-13) · [14](#ejercicio-14) · [15](#ejercicio-15) · [16](#ejercicio-16) · [17](#ejercicio-17) · [18](#ejercicio-18) · [19](#ejercicio-19) |
-| Gases ideales y primer principio | [20](#ejercicio-20) · [21](#ejercicio-21) · [22](#ejercicio-22) · [23](#ejercicio-23) · [24](#ejercicio-24) · [25](#ejercicio-25) · [26](#ejercicio-26) · [27](#ejercicio-27) · [28](#ejercicio-28) · [29](#ejercicio-29) · [30](#ejercicio-30) |
-| Máquinas térmicas y Carnot | [31](#ejercicio-31) · [32](#ejercicio-32) · [33](#ejercicio-33) · [34](#ejercicio-34) |
+| Gases ideales y primer principio | [20](#ejercicio-20) · [21](#ejercicio-21) · [22](#ejercicio-22) · [23](practica-2.md#ejercicio-23) · [24](practica-2.md#ejercicio-24) · [25](practica-2.md#ejercicio-25) · [26](practica-2.md#ejercicio-26) · [27](practica-2.md#ejercicio-27) · [28](practica-2.md#ejercicio-28) · [29](practica-2.md#ejercicio-29) · [30](practica-2.md#ejercicio-30) |
+| Máquinas térmicas y Carnot | [31](practica-2.md#ejercicio-31) · [32](practica-2.md#ejercicio-32) · [33](practica-2.md#ejercicio-33) · [34](practica-2.md#ejercicio-34) |
 
 ---
 
@@ -65,6 +70,38 @@ $$m_{Fe} = \frac{\pi\ c_a}{c_{Fe}} = \frac{20\ \text{g}\cdot 1}{0{,}113} = 177\ 
 
 En el gráfico $T = f(Q)$, el agua y el calorímetro son rectas que suben de 20 °C a 24 °C (hasta 400 cal y 80 cal, respectivamente) y la sustancia X es una recta que baja de 90 °C a 24 °C a lo largo de 480 cal. No hay tramos horizontales porque nada cambia de fase. La guía usa $c_X = 0{,}145$ redondeado, por eso marca 78,5 y 478,5 cal en lugar de 80 y 480.
 
+<details>
+<summary>Solución paso a paso desde 0</summary>
+
+**Qué piden, en palabras.**
+
+- Un calorímetro (recipiente aislado) con 100 g de agua a 20 °C. Se agregan 50 g de una sustancia X a 90 °C, y todo termina a 24 °C. El recipiente "equivale" a 20 g de agua.
+- **a)** El calor específico de X. **b)** La masa del recipiente si es de zinc. **c)** Qué masa tendría que tener un recipiente de hierro para dar lo mismo. **d)** La curva de temperatura en función del calor.
+
+**La idea, desde cero.** El **calor** es energía que pasa de un cuerpo caliente a uno frío. Para calentar un cuerpo sin que cambie de estado hace falta un calor proporcional a su masa y a cuánto sube la temperatura: $Q = m\ c\ \Delta T$. El **calor específico** $c$ dice cuántas calorías hacen falta para subir 1 °C un gramo de esa sustancia (para el agua, 1 cal/(g °C)). Si $Q > 0$ el cuerpo recibe calor; si $Q < 0$, lo cede.
+
+Un **calorímetro** está aislado: no entra ni sale calor. Lo que cede uno lo reciben los otros, así que la suma de todos los calores es cero (conservación de la energía). El recipiente también se calienta; su **equivalente en agua** $\pi$ es la masa de agua que absorbería el mismo calor, o sea $m_{rec}c_{rec} = \pi\ c_a$.
+
+**Resolución explicada.**
+
+**Paso 1 — Balance (ítem a).** El calorímetro y el agua suben de 20 °C a 24 °C; X baja de 90 °C a 24 °C. La suma de los calores es cero:
+
+$$\pi c_a(24 - 20) + m_ac_a(24 - 20) + m_Xc_X(24 - 90) = 0$$
+
+Los dos primeros términos son positivos (reciben) y el tercero negativo (cede).
+
+**Paso 2 — Despejar.** Pasando el término de X al otro lado:
+
+$$c_X = \frac{(20 + 100)\cdot1\cdot4}{50\cdot66}\ \frac{\text{cal}}{\text{g}\ ^\circ\text{C}} = \frac{480}{3300}\ \frac{\text{cal}}{\text{g}\ ^\circ\text{C}} = 0{,}145\ \frac{\text{cal}}{\text{g}\ ^\circ\text{C}}$$
+
+**Paso 3 — Recipiente de zinc (ítem b).** Por la definición de equivalente en agua, $m_{Zn}\cdot0{,}1 = 20\cdot1$, así que $m_{Zn} = 200$ g. Hace falta mucha masa de zinc porque su calor específico es diez veces menor que el del agua.
+
+**Paso 4 — Recipiente de hierro (ítem c).** Para que el experimento no cambie, el recipiente tiene que absorber el mismo calor: mismo equivalente en agua. $m_{Fe}\cdot0{,}113 = 20$, $m_{Fe} = 177$ g.
+
+**Paso 5 — Curva de calor (ítem d).** Cada cuerpo intercambia $mc\Delta T$: calorímetro $20\cdot4 = 80$ cal, agua $100\cdot4 = 400$ cal, X $-480$ cal. En $T$ en función de $Q$, cada uno es una recta (la temperatura cambia proporcional al calor). No hay tramos horizontales porque nada cambia de estado.
+
+</details>
+
 </details>
 
 **Respuesta:**
@@ -112,6 +149,36 @@ $$M_a = \frac{m_X\ c_X\ (T_X - T_f)}{c_a\ (T_f - T_a)}$$
 
 $$m_X c_X = 11\ \text{cal/°C} \qquad M_a = \frac{11\ \tfrac{\text{cal}}{^\circ\text{C}}\cdot(227 - 35)\ ^\circ\text{C}}{1\ \tfrac{\text{cal}}{\text{g}\ ^\circ\text{C}}\cdot(35 - 25)\ ^\circ\text{C}} = \frac{2112}{10}\ \text{g} = 211{,}2\ \text{g}$$
 
+<details>
+<summary>Solución paso a paso desde 0</summary>
+
+**Qué piden, en palabras.**
+
+- Un gráfico muestra cuánto calor cede una sustancia al enfriarse. Esa sustancia, a 500 K, se pone en agua a 25 °C, y todo termina a 35 °C.
+- **Qué piden:** la masa de agua.
+
+**La idea, desde cero.** Para cambiar la temperatura de un cuerpo sin que cambie de estado hace falta $Q = m\ c\ \Delta T$. El producto $mc$ es la **capacidad calorífica**: el calor por cada grado. Un gráfico de calor contra temperatura de una sustancia es una recta, y su pendiente es justamente $mc$. En un recipiente aislado, la suma de los calores intercambiados es cero: lo que cede la sustancia caliente lo recibe el agua.
+
+**Resolución explicada.**
+
+**Paso 1 — Leer el gráfico.** Entre 450 K y 300 K la sustancia cede 1650 cal. Como $Q = mc\Delta T$:
+
+$$m_Xc_X = \frac{1650\ \text{cal}}{150\ \text{K}} = 11\ \frac{\text{cal}}{^\circ\text{C}}$$
+
+No hace falta conocer la masa y el calor específico por separado, solo su producto.
+
+**Paso 2 — Unidades.** $500\ \text{K} = 227\ ^\circ\text{C}$. Una diferencia de 1 K es igual a una de 1 °C, así que $mc$ vale lo mismo por kelvin o por grado.
+
+**Paso 3 — Balance.** La sustancia baja de 227 °C a 35 °C y el agua sube de 25 °C a 35 °C:
+
+$$11\cdot(35 - 227) + M_a\cdot1\cdot(35 - 25) = 0$$
+
+**Paso 4 — Despejar.**
+
+$$M_a = \frac{11\cdot192}{10}\ \text{g} = 211{,}2\ \text{g}$$
+
+</details>
+
 </details>
 
 **Respuesta:** $M_{agua} = 211{,}2\ \text{g}$
@@ -152,6 +219,35 @@ $$\frac{c_{sol}}{c_{liq}} = \frac{400\cdot100}{400\cdot200} = 0{,}5$$
 - Calentamiento del sólido (200 K → 400 K): $2\cdot 400 = 800\ \text{kcal}$.
 - Fusión: $2\cdot(600 - 400) = 400\ \text{kcal}$, así que termina en $800 + 400 = 1200\ \text{kcal}$.
 - Calentamiento del líquido (400 K → 500 K): $2\cdot 400 = 800\ \text{kcal}$, así que termina en $1200 + 800 = 2000\ \text{kcal}$.
+
+<details>
+<summary>Solución paso a paso desde 0</summary>
+
+**Qué piden, en palabras.**
+
+- Un gráfico de temperatura en función del calor recibido por una masa $M$ de una sustancia que pasa de sólido a líquido.
+- **a)** A qué temperatura funde. **b)** La relación entre sus calores específicos sólido y líquido. **c)** La curva para una masa $2M$.
+
+**La idea, desde cero.** Mientras un cuerpo se calienta sin cambiar de estado, su temperatura sube con el calor recibido: $Q = Mc\Delta T$, una recta en el gráfico. Mientras **cambia de estado** (por ejemplo, se funde), toda la energía se usa para romper la estructura del sólido y la temperatura **no cambia**: es un tramo horizontal. El calor de ese tramo es $Q = ML$, con $L$ el **calor latente**. Todos los calores son proporcionales a la masa.
+
+**Resolución explicada.**
+
+**Paso 1 — Fusión (ítem a).** El tramo horizontal está a 400 K: esa es la temperatura de fusión.
+
+**Paso 2 — Calor específico en cada tramo.** De $Q = Mc\Delta T$ sale $c = \frac{Q}{M\Delta T}$. Del gráfico:
+
+- sólido, de 200 K a 400 K: 400 kcal para 200 K;
+- líquido, de 400 K a 500 K: $1000 - 600 = 400$ kcal para 100 K.
+
+**Paso 3 — Cociente (ítem b).** La masa es la misma y se simplifica:
+
+$$\frac{c_{sol}}{c_{liq}} = \frac{400/200}{400/100} = 0{,}5$$
+
+El líquido necesita el doble de calor por grado.
+
+**Paso 4 — Masa doble (ítem c).** Con $2M$ las temperaturas (200, 400 y 500 K) no cambian, porque dependen del material. Cada calor se duplica: calentar el sólido 800 kcal, fundir $2\cdot200 = 400$ kcal (hasta 1200), calentar el líquido 800 kcal (hasta 2000).
+
+</details>
 
 </details>
 
@@ -197,6 +293,30 @@ $$P\ t = 20\ \text{W}\cdot180\ \text{s} = 3600\ \text{J} = \frac{3600}{4{,}18}\ 
 
 $$c = \frac{1}{200\ \text{g}}\left(\frac{861{,}2\ \text{cal}}{4{,}9\ ^\circ\text{C}} - 30\ \tfrac{\text{cal}}{^\circ\text{C}}\right) = \frac{175{,}8 - 30}{200}\ \frac{\text{cal}}{\text{g}\ ^\circ\text{C}} = 0{,}73\ \frac{\text{cal}}{\text{g}\ ^\circ\text{C}}$$
 
+<details>
+<summary>Solución paso a paso desde 0</summary>
+
+**Qué piden, en palabras.**
+
+- Un calorímetro (equivalente en agua 30 g) con 200 g de una sustancia. Un calentador de 20 W la lleva de 17,6 °C a 22,5 °C en 3 minutos.
+- **Qué piden:** el calor específico de la sustancia.
+
+**La idea, desde cero.** La **potencia** es energía por unidad de tiempo: un aparato de 20 W entrega 20 J cada segundo. Con potencia constante, la energía entregada es $Q = Pt$. Esa energía calienta la sustancia y también el recipiente, que se comporta como $\pi$ gramos de agua. Para calentar sin cambio de estado hace falta $Q = mc\Delta T$. Hay que cuidar las unidades: 1 cal = 4,18 J.
+
+**Resolución explicada.**
+
+**Paso 1 — Energía entregada.** $Q = 20\ \text{W}\cdot180\ \text{s} = 3600$ J, que en calorías es $3600/4{,}18 = 861{,}2$ cal.
+
+**Paso 2 — Quién la recibe.** La sustancia y el recipiente, los dos con el mismo aumento $\Delta T = 4{,}9$ °C:
+
+$$861{,}2 = (30\cdot1 + 200\ c)\cdot4{,}9$$
+
+**Paso 3 — Despejar.** Dividiendo por 4,9: $175{,}8 = 30 + 200c$, y
+
+$$c = \frac{175{,}8 - 30}{200}\ \frac{\text{cal}}{\text{g}\ ^\circ\text{C}} = 0{,}73\ \frac{\text{cal}}{\text{g}\ ^\circ\text{C}}$$
+
+</details>
+
 </details>
 
 **Respuesta:** $c = 0{,}73\ \text{cal/(g °C)}$
@@ -238,6 +358,32 @@ $$T_e = \frac{m_a\ c_a\cdot 80 - m_s\ c_s\cdot 10}{m_a\ c_a + m_s\ c_s}$$
 **Paso 5 — Cálculo.** $m_a c_a = 2000\ \text{cal/°C}$ y $m_s c_s = 1000\ \text{cal/°C}$:
 
 $$T_e = \frac{2000\cdot80 - 1000\cdot10}{2000 + 1000}\ ^\circ\text{C} = \frac{150000}{3000}\ ^\circ\text{C} = 50\ ^\circ\text{C}$$
+
+<details>
+<summary>Solución paso a paso desde 0</summary>
+
+**Qué piden, en palabras.**
+
+- En un calorímetro ideal se mezclan 2 kg de agua a 80 °C y 2,5 kg de un sólido a −10 °C. En cierto momento el agua está a 60 °C y el sólido a 30 °C.
+- **a)** El calor específico del sólido. **b)** La temperatura final de equilibrio.
+
+**La idea, desde cero.** El calor intercambiado al cambiar de temperatura es $Q = mc\Delta T$. En un recipiente ideal no se pierde calor, así que **en todo momento** lo que cedió el agua es lo que recibió el sólido, aunque todavía no estén a la misma temperatura. El equilibrio es cuando los dos llegan a la misma temperatura y dejan de intercambiar calor.
+
+**Resolución explicada.**
+
+**Paso 1 — Balance a mitad de camino (ítem a).** El agua bajó 20 °C y el sólido subió 40 °C:
+
+$$2000\cdot1\cdot(-20) + 2500\ c_s\cdot40 = 0 \quad\Rightarrow\quad c_s = \frac{40000}{100000} = 0{,}4\ \frac{\text{cal}}{\text{g}\ ^\circ\text{C}}$$
+
+**Paso 2 — Capacidades caloríficas.** Agua: $2000\cdot1 = 2000$ cal/°C. Sólido: $2500\cdot0{,}4 = 1000$ cal/°C.
+
+**Paso 3 — Equilibrio (ítem b).** Desde los estados iniciales hasta la temperatura común $T_e$:
+
+$$2000(T_e - 80) + 1000(T_e + 10) = 0 \quad\Rightarrow\quad 3000\ T_e = 150000,\ T_e = 50\ ^\circ\text{C}$$
+
+Es un promedio de 80 y −10 pesado por las capacidades caloríficas: queda más cerca del agua, que tiene el doble.
+
+</details>
 
 </details>
 
@@ -285,6 +431,32 @@ $$m_f = \frac{5000 - 500}{80}\ \text{g} = 56{,}25\ \text{g}$$
 
 - Hielo que queda: $100 - 56{,}25 = 43{,}75\ \text{g}$.
 - Agua líquida: $250 + 56{,}25 = 306{,}25\ \text{g}$.
+
+<details>
+<summary>Solución paso a paso desde 0</summary>
+
+**Qué piden, en palabras.**
+
+- 250 g de agua a 20 °C y se agregan 100 g de hielo a −10 °C, en un recipiente ideal.
+- **Qué piden:** cómo queda todo en el equilibrio (temperatura y cuánto hielo y agua hay).
+
+**La idea, desde cero.** Para calentar sin cambio de estado hace falta $Q = mc\Delta T$. Para **fundir** hielo hace falta además $Q = mL_f$ ($L_f = 80$ cal/g), y mientras se funde la temperatura se queda en 0 °C. Con hielo no se sabe de antemano si se funde todo, parte o nada: hay que comparar cuánto calor puede dar el agua hasta llegar a 0 °C con cuánto necesita el hielo.
+
+**Resolución explicada.**
+
+**Paso 1 — Lo que puede dar el agua** sin congelarse, bajando de 20 °C a 0 °C: $250\cdot1\cdot20 = 5000$ cal.
+
+**Paso 2 — Lo que necesita el hielo.** Subir de −10 °C a 0 °C: $100\cdot0{,}5\cdot10 = 500$ cal. Fundirse entero: $100\cdot80 = 8000$ cal.
+
+**Paso 3 — Comparar.** 5000 alcanza para los 500 del calentamiento, pero no para los 8500 del total. Entonces el hielo llega a 0 °C, se funde una parte, y todo queda a **0 °C**.
+
+**Paso 4 — Cuánto se funde.** Con las 5000 cal, después de gastar 500 en calentar el hielo, quedan 4500 para fundir:
+
+$$m_f = \frac{4500}{80}\ \text{g} = 56{,}25\ \text{g}$$
+
+**Paso 5 — Estado final.** Hielo: $100 - 56{,}25 = 43{,}75$ g. Agua: $250 + 56{,}25 = 306{,}25$ g. Todo a 0 °C.
+
+</details>
 
 </details>
 
@@ -348,6 +520,40 @@ $$t_{min} = \frac{\delta Q}{I_{max}} = \frac{m_Ac_a\ (90 - 17)\ L}{\lambda_{Cu}\
 
 $$t_{min} = \frac{400\cdot1\cdot73\ \text{cal}\cdot 2\ \text{cm}}{0{,}92\ \tfrac{\text{cal}}{^\circ\text{C cm s}}\cdot 5\ \text{cm}^2\cdot 92\ ^\circ\text{C}} = \frac{29200}{211{,}6}\ \text{s} \approx 140\ \text{s}$$
 
+<details>
+<summary>Solución paso a paso desde 0</summary>
+
+**Qué piden, en palabras.**
+
+- Recipiente A: 400 g de agua a 90 °C. Recipiente B: 300 g de hielo a −3 °C, al que se le agregan 10 g de hierro a 200 °C. A y B se conectan con una varilla de cobre (2 cm de largo, 5 cm² de sección).
+- **a)** Cómo queda B solo, después de agregar el hierro. **b)** La temperatura final de todo. **c)** Una cota mínima del tiempo que tarda en llegar al equilibrio.
+
+**La idea, desde cero.** Para calentar sin cambio de estado hace falta $Q = mc\Delta T$, y para fundir, $Q = mL_f$, a 0 °C fijos. Con hielo hay que comparar calores para saber si se funde. Por una varilla que une dos cuerpos a distinta temperatura pasa calor por **conducción**: la potencia es $\lambda\frac{S}{L}\Delta T$ (más rápido si es buen conductor, gruesa, corta y con mucha diferencia de temperatura).
+
+**Resolución explicada.**
+
+**Paso 1 — Ítem a: ¿alcanza el hierro para llevar el hielo a 0 °C?** El hierro, bajando de 200 °C a 0 °C, da $10\cdot0{,}113\cdot200 = 226$ cal. El hielo necesita $300\cdot0{,}5\cdot3 = 450$ cal para llegar a 0 °C. No alcanza: no se funde nada y todo queda bajo cero.
+
+**Paso 2 — Temperatura de B.** Balance hierro + hielo, con capacidades $1{,}13$ y $150$ cal/°C:
+
+$$1{,}13(T_B - 200) + 150(T_B + 3) = 0 \quad\Rightarrow\quad T_B = \frac{226 - 450}{151{,}13}\ ^\circ\text{C} = -1{,}48\ ^\circ\text{C}$$
+
+**Paso 3 — Ítem b: ¿se funde todo?** El agua de A puede dar 36000 cal bajando a 0 °C. Llevar el hielo a 0 °C y fundirlo cuesta unas $450 - 226 + 24000\approx24200$ cal. Sobra: se funde todo y el final queda arriba de 0 °C.
+
+**Paso 4 — Balance completo.** Agua de A baja a $T$; hierro baja a $T$; hielo sube a 0 °C, se funde y el agua resultante sube a $T$:
+
+$$400(T - 90) + 1{,}13(T - 200) + 450 + 24000 + 300(T - 0) = 0$$
+
+$$T = \frac{36000 + 226 - 450 - 24000}{701{,}13}\ ^\circ\text{C} = 16{,}8\ ^\circ\text{C}$$
+
+**Paso 5 — Ítem c: tiempo.** Por la varilla tiene que pasar, aproximadamente, lo que cede el agua de A: $400\cdot(90 - 17) = 29200$ cal. La potencia por la varilla es máxima al principio, con la mayor diferencia de temperatura (unos 92 °C). Usando esa potencia máxima se obtiene el menor tiempo posible:
+
+$$t_{min} = \frac{29200\cdot2}{0{,}92\cdot5\cdot92}\ \text{s}\approx140\ \text{s}$$
+
+En realidad la diferencia va bajando y tarda más: por eso es una cota mínima.
+
+</details>
+
 </details>
 
 **Respuesta:**
@@ -387,6 +593,34 @@ $$\phi_Q = \frac{\Delta T}{R_T} = \frac{20\ ^\circ\text{C}}{0{,}75\ ^\circ\text{
 **Paso 3 — Calor en un día (ítem b).** La potencia es constante, así que $Q = \phi_Q\ t$, con $t = 24\cdot3600\ \text{s} = 86400\ \text{s}$:
 
 $$Q = 26{,}67\ \text{W}\cdot86400\ \text{s} = 2{,}3\times10^6\ \text{J} = \frac{2{,}3\times10^6}{4{,}18}\ \text{cal} \approx 552\ \text{kcal}$$
+
+<details>
+<summary>Solución paso a paso desde 0</summary>
+
+**Qué piden, en palabras.**
+
+- Las paredes de un recinto (4 m²) están cubiertas por 3 cm de poliestireno expandido. De un lado hay 5 °C y del otro 25 °C.
+- **a)** La potencia de calor que atraviesa las paredes. **b)** El calor en un día. **c)** La resistencia térmica de la capa.
+
+**La idea, desde cero.** El calor pasa por **conducción** a través de un sólido desde la cara caliente a la fría. La **ley de Fourier** dice que la potencia (calor por segundo) es proporcional al área y a la diferencia de temperatura, e inversamente proporcional al espesor: $\phi = \lambda\frac{A}{e}\Delta T$, con $\lambda$ la conductividad del material. Se parece a la ley de Ohm: la diferencia de temperatura hace de tensión, la potencia de corriente, y $R_T = \frac{e}{\lambda A}$ es la **resistencia térmica**, con $\phi = \Delta T/R_T$.
+
+**Resolución explicada.**
+
+**Paso 1 — Resistencia (ítem c).**
+
+$$R_T = \frac{e}{\lambda A} = \frac{0{,}03}{0{,}01\cdot4}\ \frac{^\circ\text{C}}{\text{W}} = 0{,}75\ \frac{^\circ\text{C}}{\text{W}}$$
+
+Cada watt que pasa necesita 0,75 °C de diferencia.
+
+**Paso 2 — Potencia (ítem a).** $\phi = 20/0{,}75 = 26{,}7$ W.
+
+**Paso 3 — Calor en un día (ítem b).** Potencia constante por tiempo: un día son 86400 s.
+
+$$Q = 26{,}67\cdot86400\ \text{J} = 2{,}3\times10^6\ \text{J}\approx552\ \text{kcal}$$
+
+(pasando a calorías con 1 cal = 4,18 J).
+
+</details>
 
 </details>
 
@@ -428,6 +662,32 @@ $$Q = 1{,}26\ \tfrac{\text{kg}}{\text{m}^3}\cdot0{,}45\ \text{m}^3\cdot1012\ \tf
 
 $$\phi = \frac{14\ \text{K}}{0{,}75\ \text{K/W}} = 18{,}67\ \text{W} \qquad \Delta t = \frac{1147{,}6\ \text{J}}{18{,}67\ \text{W}} \approx 61\ \text{s}$$
 
+<details>
+<summary>Solución paso a paso desde 0</summary>
+
+**Qué piden, en palabras.**
+
+- El recinto del ejercicio 8 es ahora una heladera de 450 litros con aire a 5 °C; afuera hay 20 °C. Entra calor por las paredes y el aire se calienta.
+- **Qué piden:** cuánto tarda el aire en pasar de 5 °C a 7 °C.
+
+**La idea, desde cero.** Para calentar el aire hace falta $Q = mc\Delta T$, con la masa $m = \delta\mathcal V$ (densidad por volumen). El calor entra por las paredes con la potencia de conducción $\phi = \Delta T/R_T$. Como el aire se va calentando, la diferencia de temperatura con el exterior baja (de 15 °C a 13 °C) y la potencia también; como es un cambio chico, se usa la diferencia promedio. El tiempo es calor dividido potencia.
+
+**Resolución explicada.**
+
+**Paso 1 — Calor que necesita el aire.** $\mathcal V = 0{,}45$ m³:
+
+$$Q = 1{,}26\cdot0{,}45\cdot1012\cdot2\ \text{J} = 1147{,}6\ \text{J}$$
+
+**Paso 2 — Potencia promedio.** Diferencia promedio $\frac{15 + 13}{2} = 14$ °C, con $R_T = 0{,}75$ °C/W del ejercicio anterior: $\phi = 14/0{,}75 = 18{,}67$ W.
+
+**Paso 3 — Tiempo.**
+
+$$\Delta t = \frac{Q}{\phi} = \frac{1147{,}6}{18{,}67}\ \text{s}\approx61\ \text{s}$$
+
+El aire tiene muy poca capacidad calorífica: por eso una heladera abierta se calienta tan rápido.
+
+</details>
+
 </details>
 
 **Respuesta:** $\Delta t \approx 61\ \text{s}$ (aproximadamente un minuto).
@@ -459,6 +719,30 @@ $$\lambda_{Cu}\ (T_C - T_U) = \lambda_{Ag}\ (T_U - T_F)$$
 $$T_C - T_U > T_U - T_F \quad\Rightarrow\quad T_U < \frac{T_C + T_F}{2} = \frac{500 + 300}{2}\ \text{K} = 400\ \text{K}$$
 
 **Intuición:** el material que conduce peor (mayor resistencia térmica) es el que "se lleva" la mayor caída de temperatura, igual que una resistencia eléctrica mayor se lleva más caída de tensión.
+
+<details>
+<summary>Solución paso a paso desde 0</summary>
+
+**Qué piden, en palabras.**
+
+- Dos varillas iguales en forma, una de cobre y otra de plata, una a continuación de la otra entre una fuente a 500 K (del lado del cobre) y otra a 300 K. La plata conduce mejor.
+- **Qué piden:** si la temperatura de la unión es mayor, menor o igual que 400 K.
+
+**La idea, desde cero.** Por una varilla pasa calor por **conducción** con potencia $\lambda\frac{S}{L}\Delta T$ (ley de Fourier). En **régimen estacionario** las temperaturas ya no cambian, así que en la unión no se acumula calor: lo que llega por el cobre sale por la plata. Las dos varillas llevan la misma corriente de calor, como dos resistencias eléctricas en serie llevan la misma corriente.
+
+**Resolución explicada.**
+
+**Paso 1 — Misma potencia.** Con la unión a $T_U$:
+
+$$\lambda_{Cu}\frac SL(500 - T_U) = \lambda_{Ag}\frac SL(T_U - 300)$$
+
+$S$ y $L$ son iguales y se simplifican.
+
+**Paso 2 — Comparar.** El cobre tiene menor $\lambda$; para que los productos sean iguales, su diferencia de temperatura tiene que ser mayor: $500 - T_U > T_U - 300$, o sea $2T_U < 800$ y $T_U < 400$ K.
+
+**Paso 3 — Intuición.** El que conduce peor tiene más resistencia térmica y "se queda" con la mayor caída de temperatura, igual que en un divisor de tensión.
+
+</details>
 
 </details>
 
@@ -504,6 +788,30 @@ $$\phi_Q = \lambda_{ac}\ \frac{S}{L_2}\ (T_U - 0) \quad\Rightarrow\quad L_2 = \f
 
 $$L_2 = \frac{0{,}12\cdot0{,}5\cdot60}{0{,}184}\ \text{cm} = 19{,}6\ \text{cm}$$
 
+<details>
+<summary>Solución paso a paso desde 0</summary>
+
+**Qué piden, en palabras.**
+
+- Una varilla aislada de 0,5 cm² de sección: 1 m de cobre y un tramo $L_2$ de acero, entre fuentes a 100 °C (lado cobre) y 0 °C. La unión está a 60 °C.
+- **a)** El calor que pasa por segundo. **b)** La longitud del acero.
+
+**La idea, desde cero.** La **ley de Fourier** da la potencia de calor por conducción en una varilla: $\phi = \lambda\frac{S}{L}\Delta T$. En régimen estacionario y con la varilla aislada, el calor que entra por un extremo sale por el otro sin perderse: los dos tramos, en serie, llevan la misma potencia. Del tramo de cobre se conoce todo, y con esa potencia se despeja el largo del acero.
+
+**Resolución explicada.**
+
+**Paso 1 — Potencia por el cobre (ítem a).** Sus extremos están a 100 °C y 60 °C:
+
+$$\phi = 0{,}92\cdot\frac{0{,}5}{100}\cdot40\ \frac{\text{cal}}{\text{s}} = 0{,}184\ \frac{\text{cal}}{\text{s}} = 0{,}77\ \text{W}$$
+
+**Paso 2 — Misma potencia por el acero.** Sus extremos están a 60 °C y 0 °C:
+
+$$0{,}184 = 0{,}12\cdot\frac{0{,}5}{L_2}\cdot60$$
+
+**Paso 3 — Despejar (ítem b).** $L_2 = \frac{0{,}12\cdot0{,}5\cdot60}{0{,}184}$ cm $= 19{,}6$ cm. El acero conduce casi 8 veces peor, así que con un tramo mucho más corto produce una caída mayor (60 °C contra 40 °C).
+
+</details>
+
 </details>
 
 **Respuesta:** a) $\phi_Q = 0{,}184\ \text{cal/s} \equiv 0{,}77\ \text{W}$; b) $L_2 = 19{,}6\ \text{cm}$
@@ -537,6 +845,30 @@ c) escriba la expresión de la resistencia térmica equivalente con las tres var
 **Paso 4 — Ítem c.** Paralelo entre $(R_{Cu} + R_{ac})$ y $R_3$:
 
 $$\frac{1}{R_{eq}} = \frac{1}{R_{Cu} + R_{ac}} + \frac{1}{R_3} \quad\Rightarrow\quad R_{eq} = \frac{(R_{Cu} + R_{ac})\ R_3}{R_{Cu} + R_{ac} + R_3}$$
+
+<details>
+<summary>Solución paso a paso desde 0</summary>
+
+**Qué piden, en palabras.**
+
+- Las mismas fuentes del ejercicio 11 se conectan además con una tercera varilla de igual sección y largo $L_1 + L_2$.
+- **a)** Si cambia la potencia total. **b)** Si cambia la temperatura de la unión cobre-acero. **c)** La resistencia térmica equivalente.
+
+**La idea, desde cero.** La conducción se puede pensar como un circuito: la **resistencia térmica** de una varilla es $R = \frac{L}{\lambda S}$ y la potencia es $\phi = \Delta T/R$. Elementos uno detrás del otro están **en serie** (las resistencias se suman); elementos que conectan los mismos dos extremos están **en paralelo** (se suman las inversas). Agregar un camino en paralelo deja pasar más calor.
+
+**Resolución explicada.**
+
+**Paso 1 — Esquema.** La serie cobre-acero y la varilla nueva unen las mismas dos fuentes: están en paralelo, las dos con $\Delta T = 100$ °C.
+
+**Paso 2 — Ítem a.** Cada rama lleva $\Delta T/R_{rama}$. La serie sigue llevando lo mismo que antes, y la nueva agrega su propia potencia: el total aumenta. Equivalentemente, $R_{eq}$ baja.
+
+**Paso 3 — Ítem b.** La serie sigue entre 100 °C y 0 °C con la misma resistencia, así que su potencia no cambia, y la caída en el cobre ($R_{Cu}\phi_{serie}$) tampoco: la unión sigue a 60 °C.
+
+**Paso 4 — Ítem c.** Paralelo entre $R_{Cu} + R_{ac}$ y $R_3$:
+
+$$\frac{1}{R_{eq}} = \frac{1}{R_{Cu} + R_{ac}} + \frac{1}{R_3} \quad\Rightarrow\quad R_{eq} = \frac{(R_{Cu} + R_{ac})R_3}{R_{Cu} + R_{ac} + R_3}$$
+
+</details>
 
 </details>
 
@@ -594,6 +926,37 @@ $$\phi = \frac{\Delta T}{R_{eq}} = \frac{(20 - 4)\ \text{K}}{1{,}78\times10^{-3}
 
 Se ve que casi todo el calor se va por la **ventana**, que tiene la menor resistencia.
 
+<details>
+<summary>Solución paso a paso desde 0</summary>
+
+**Qué piden, en palabras.**
+
+- Una pared con tres partes: ladrillo (26 m², 15 cm) cubierto con revoque (3 cm), una puerta de madera (1,6 m², 7 cm) y una ventana de vidrio (2,4 m², 0,5 cm).
+- **a)** La resistencia térmica de cada parte. **b)** La equivalente. **c)** El calor por segundo que tiene que dar un calefactor para mantener 20 °C adentro con 4 °C afuera.
+
+**La idea, desde cero.** Por una placa plana pasa calor con potencia $\phi = \lambda\frac{A}{e}\Delta T$ (Fourier). Con la resistencia térmica $R = \frac{e}{\lambda A}$ queda $\phi = \Delta T/R$, como la ley de Ohm. Capas una detrás de otra (ladrillo y revoque) están en **serie**: el calor atraviesa las dos y las resistencias se suman. Partes una al lado de la otra entre el interior y el exterior (pared, puerta, ventana) están en **paralelo**: cada una deja pasar su parte, y se suman las inversas.
+
+**Resolución explicada.**
+
+**Paso 1 — Cada resistencia (ítem a).** Con $R = e/(\lambda A)$, en K/W:
+
+- ladrillo: $\frac{0{,}15}{0{,}81\cdot26} = 7{,}12\times10^{-3}$;
+- revoque (cubre el ladrillo, 26 m²): $\frac{0{,}03}{1{,}5\cdot26} = 7{,}69\times10^{-4}$;
+- puerta: $\frac{0{,}07}{0{,}17\cdot1{,}6} = 0{,}257$;
+- ventana: $\frac{0{,}005}{0{,}9\cdot2{,}4} = 2{,}31\times10^{-3}$.
+
+**Paso 2 — Equivalente (ítem b).** Ladrillo + revoque en serie: $7{,}89\times10^{-3}$ K/W. En paralelo con puerta y ventana:
+
+$$\frac{1}{R_{eq}} = 126{,}7 + 3{,}9 + 432{,}0 = 562{,}6\ \frac{\text{W}}{\text{K}} \quad\Rightarrow\quad R_{eq} = 1{,}78\times10^{-3}\ \frac{\text{K}}{\text{W}}$$
+
+**Paso 3 — Calefactor (ítem c).** Para que la temperatura de adentro no cambie, tiene que reponer exactamente lo que se pierde:
+
+$$\phi = \frac{16}{1{,}78\times10^{-3}}\ \text{W} = 9000\ \text{W}\approx2150\ \frac{\text{cal}}{\text{s}}$$
+
+La ventana, finita y de vidrio, es por donde se va la mayor parte (432 de los 563 W/K).
+
+</details>
+
 </details>
 
 **Respuesta:**
@@ -632,6 +995,30 @@ $$\frac{e_c}{\lambda_C\ A} = 1{,}5\ \frac{e_P}{\lambda_P\ A} \quad\Rightarrow\qu
 
 $$e_c = 1{,}5\cdot30\ \text{cm}\cdot\frac{0{,}04}{0{,}6} = 3\ \text{cm}$$
 
+<details>
+<summary>Solución paso a paso desde 0</summary>
+
+**Qué piden, en palabras.**
+
+- Paredes de 30 cm ($\lambda = 0{,}6$ W/(m K)). Se quiere reducir al 40 % el calor que se pierde, recubriéndolas con corcho ($\lambda = 0{,}04$ W/(m K)).
+- **Qué piden:** el espesor de corcho.
+
+**La idea, desde cero.** Por una placa pasa la potencia $\phi = \Delta T/R$, con la resistencia térmica $R = \frac{e}{\lambda A}$. Con las mismas temperaturas adentro y afuera, para que pase menos calor hay que aumentar la resistencia. El corcho va pegado a la pared, uno detrás del otro: en **serie**, y las resistencias se suman.
+
+**Resolución explicada.**
+
+**Paso 1 — Cuánta resistencia hace falta.** $\phi' = 0{,}4\ \phi$ con el mismo $\Delta T$ implica $R' = R_P/0{,}4 = 2{,}5\ R_P$.
+
+**Paso 2 — Cuánta aporta el corcho.** $R' = R_P + R_C$, así que $R_C = 1{,}5\ R_P$.
+
+**Paso 3 — Espesor.** Con la misma área $A$ para las dos capas:
+
+$$\frac{e_c}{0{,}04\ A} = 1{,}5\cdot\frac{0{,}30}{0{,}6\ A} \quad\Rightarrow\quad e_c = 1{,}5\cdot0{,}30\cdot\frac{0{,}04}{0{,}6}\ \text{m} = 3\ \text{cm}$$
+
+El corcho aísla 15 veces mejor que la pared: 3 cm de corcho equivalen a 45 cm de pared.
+
+</details>
+
 </details>
 
 **Respuesta:** $e_c = 3\ \text{cm}$
@@ -667,6 +1054,34 @@ $$\frac{\phi_Q}{L} = \frac{2\pi\cdot50{,}16\ \tfrac{\text{W}}{\text{m K}}\cdot20
 El calor entra **desde el exterior hacia el fluido** (el exterior está más caliente).
 
 **Paso 4 — Ítem b.** Si se invierten las temperaturas, $|T_{EXT} - T_{INT}|$ sigue valiendo 20 °C, así que **el módulo no cambia**. Solo cambia el **sentido**: ahora el fluido cede calor hacia el exterior.
+
+<details>
+<summary>Solución paso a paso desde 0</summary>
+
+**Qué piden, en palabras.**
+
+- Un caño de acero de radio externo 10 cm y 1 cm de espesor lleva un fluido a 10 °C; afuera hay 30 °C.
+- **a)** El calor por segundo que intercambian el fluido y el exterior. **b)** Qué cambia si se invierten las temperaturas.
+
+**La idea, desde cero.** La **ley de Fourier** dice que la potencia de calor que atraviesa una superficie es $\phi = -\lambda A\frac{dT}{dr}$: proporcional al área y a lo rápido que cambia la temperatura. En una placa el área es fija; en un caño el calor va radialmente y atraviesa cilindros cada vez más grandes, de área $2\pi rL$. Por eso no sirve $e/(\lambda A)$ y hay que integrar.
+
+**Resolución explicada.**
+
+**Deducción de la resistencia del caño** (atajo: $R = \frac{\ln(R_{ext}/R_{int})}{2\pi\lambda L}$). En estacionario la misma potencia $\phi$ atraviesa todos los cilindros. Fourier en el de radio $r$: $\phi = -\lambda\ 2\pi rL\frac{dT}{dr}$. Separando, $dT = -\frac{\phi}{2\pi\lambda L}\frac{dr}{r}$, e integrando de $R_{int}$ a $R_{ext}$:
+
+$$T_{int} - T_{ext} = \frac{\phi}{2\pi\lambda L}\ln\frac{R_{ext}}{R_{int}} \quad\Rightarrow\quad \phi = \frac{2\pi\lambda L\ \Delta T}{\ln(R_{ext}/R_{int})}$$
+
+**Paso 1 — Datos.** $R_{ext} = 10$ cm y $R_{int} = 9$ cm. No dan el largo: se calcula por metro.
+
+**Paso 2 — Cálculo (ítem a).**
+
+$$\frac{\phi}{L} = \frac{2\pi\cdot50{,}16\cdot20}{\ln(10/9)}\ \frac{\text{W}}{\text{m}} = 5{,}98\times10^4\ \frac{\text{W}}{\text{m}}$$
+
+El calor va de afuera (más caliente) hacia el fluido.
+
+**Paso 3 — Ítem b.** Con las temperaturas invertidas, la diferencia sigue siendo 20 °C: mismo valor, sentido opuesto (el fluido cede calor).
+
+</details>
 
 </details>
 
@@ -705,6 +1120,26 @@ $$T_1 = T_2 + \frac{\delta\phi_0\ e}{\lambda}$$
 
 $$T_2 = 50\ ^\circ\text{C} + \frac{10^5}{500}\ ^\circ\text{C} = 250\ ^\circ\text{C} \qquad T_1 = 250\ ^\circ\text{C} + \frac{10^5\cdot0{,}02}{20}\ ^\circ\text{C} = 350\ ^\circ\text{C}$$
 
+<details>
+<summary>Solución paso a paso desde 0</summary>
+
+**Qué piden, en palabras.**
+
+- A una cara de una plancha de acero de 2 cm se le aplican $10^5$ W por m². La otra cara entrega ese calor por convección a un fluido a 50 °C ($h = 500$ W/(m² K)).
+- **Qué piden:** las temperaturas de las dos caras.
+
+**La idea, desde cero.** El calor atraviesa la plancha por **conducción** (Fourier: por unidad de área, $\lambda\frac{\Delta T}{e}$) y después pasa al fluido por **convección** (ley de Newton del enfriamiento: por unidad de área, $h\ \Delta T$ entre la superficie y el fluido). En régimen estacionario no se acumula calor: el mismo flujo atraviesa los dos tramos, en serie.
+
+**Resolución explicada.**
+
+**Paso 1 — Convección (cara 2).** $10^5 = 500\ (T_2 - 50)$, así que $T_2 - 50 = 200$ y $T_2 = 250$ °C.
+
+**Paso 2 — Conducción (de la cara 1 a la 2).** $10^5 = 20\cdot\frac{T_1 - T_2}{0{,}02}$, así que $T_1 - T_2 = 100$ °C y $T_1 = 350$ °C.
+
+**Paso 3 — Lectura.** La convección es la que más "frena" el calor (200 °C de caída contra 100 °C en el acero).
+
+</details>
+
 </details>
 
 **Respuesta:** $T_1 = 350\ ^\circ\text{C}$; $T_2 = 250\ ^\circ\text{C}$
@@ -736,6 +1171,28 @@ $$e_P = \frac{\lambda\ (T_{cal} - T_s)}{h\ (T_s - T_\infty)}$$
 **Paso 4 — Cálculo.**
 
 $$e_P = \frac{0{,}034\cdot(288 - 49)}{14\cdot(49 - 32)}\ \text{m} = \frac{8{,}126}{238}\ \text{m} = 0{,}034\ \text{m} = 3{,}4\ \text{cm}$$
+
+<details>
+<summary>Solución paso a paso desde 0</summary>
+
+**Qué piden, en palabras.**
+
+- Una caldera a 288 °C se cubre con fibra de vidrio. Afuera el aire está a 32 °C y la convección tiene $h = 14$ W/(m² K). La superficie exterior no debe superar 49 °C.
+- **Qué piden:** el espesor de la fibra.
+
+**La idea, desde cero.** El calor sale de la caldera, atraviesa la fibra por **conducción** (por unidad de área, $\lambda\frac{\Delta T}{e}$) y pasa al aire por **convección** (por unidad de área, $h\ \Delta T$). En estacionario el flujo es el mismo en los dos tramos. Un aislante más grueso deja pasar menos calor, y entonces la superficie queda más fría.
+
+**Resolución explicada.**
+
+**Paso 1 — Flujo que se lleva el aire.** Con la superficie a 49 °C: $14\cdot(49 - 32) = 238$ W/m².
+
+**Paso 2 — Mismo flujo por la fibra.**
+
+$$0{,}034\cdot\frac{288 - 49}{e_P} = 238$$
+
+**Paso 3 — Despejar.** $e_P = \frac{0{,}034\cdot239}{238}$ m $= 0{,}034$ m $= 3{,}4$ cm. Con más espesor la superficie quedaría todavía más fría.
+
+</details>
 
 </details>
 
@@ -775,6 +1232,30 @@ $$P_{RAD} = 0{,}8\cdot5{,}67\times10^{-8}\cdot1{,}5\cdot(307{,}15^4 - 283{,}15^4
 
 $$P_{CONV} = 14\cdot1{,}5\cdot24\ \text{W} = 504\ \text{W}$$
 
+<details>
+<summary>Solución paso a paso desde 0</summary>
+
+**Qué piden, en palabras.**
+
+- Un cubo de 0,5 m de lado a 34 °C en un recinto a 10 °C. Emisividad 0,8 y coeficiente de convección 14 W/(m² K).
+- **Qué piden:** la potencia que pierde por radiación y por convección.
+
+**La idea, desde cero.** Todo cuerpo emite radiación térmica. La **ley de Stefan-Boltzmann** dice que la potencia emitida es $\varepsilon\sigma AT^4$, con $T$ en kelvin ($\varepsilon = 1$ es un cuerpo negro ideal). El cuerpo también absorbe lo que emite el entorno, así que la potencia neta es $\varepsilon\sigma A(T^4 - T_{amb}^4)$. Por **convección**, el aire que toca la superficie se lleva $hA\Delta T$.
+
+**Resolución explicada.**
+
+**Paso 1 — Área.** Seis caras: $A = 6\cdot0{,}5^2 = 1{,}5$ m².
+
+**Paso 2 — Temperaturas absolutas.** Para la radiación hace falta kelvin: $307{,}15$ K y $283{,}15$ K. (Con °C la cuarta potencia daría cualquier cosa.)
+
+**Paso 3 — Radiación.**
+
+$$P_{rad} = 0{,}8\cdot5{,}67\times10^{-8}\cdot1{,}5\cdot(307{,}15^4 - 283{,}15^4)\ \text{W} = 168\ \text{W}$$
+
+**Paso 4 — Convección.** La diferencia vale 24 en °C o en K: $P_{conv} = 14\cdot1{,}5\cdot24 = 504$ W.
+
+</details>
+
 </details>
 
 **Respuesta:** $|P_{RAD}| = 168\ \text{W}$; $|P_{CONV}| = 504\ \text{W}$
@@ -812,6 +1293,30 @@ $$L_\odot = 4\pi\ (7\times10^8)^2\cdot5{,}67\times10^{-8}\cdot5770^4\ \text{W} =
 $$S = \frac{3{,}87\times10^{26}}{4\pi\ (1{,}496\times10^{11})^2}\ \frac{\text{W}}{\text{m}^2} \approx 1376\ \frac{\text{W}}{\text{m}^2}$$
 
 > La guía da $3{,}826\times10^{26}\ \text{W}$ y $1360\ \text{W/m}^2$. Esos valores salen de usar el radio real del Sol, $6{,}96\times10^8\ \text{m}$, en lugar de los 700.000 km del enunciado. La diferencia es solo de redondeo.
+
+<details>
+<summary>Solución paso a paso desde 0</summary>
+
+**Qué piden, en palabras.**
+
+- El Sol emite como un cuerpo negro a 5770 K y tiene radio 700000 km.
+- **a)** La potencia total que emite (luminosidad). **b)** La potencia por m² que llega a la distancia de la Tierra (constante solar).
+
+**La idea, desde cero.** Un **cuerpo negro** emite por radiación, por cada m² de superficie, $\sigma T^4$ (ley de Stefan-Boltzmann, con $T$ en kelvin). La potencia total es eso por el área de la superficie. Lejos de la fuente, esa potencia se reparte sobre esferas cada vez más grandes: a distancia $d$, cada m² recibe la potencia total dividida por $4\pi d^2$.
+
+**Resolución explicada.**
+
+**Paso 1 — Luminosidad (ítem a).** Superficie de una esfera de radio $R_\odot = 7\times10^8$ m: $4\pi R_\odot^2 = 6{,}16\times10^{18}$ m². Por m² emite $\sigma T^4 = 5{,}67\times10^{-8}\cdot5770^4 = 6{,}28\times10^7$ W/m²:
+
+$$L_\odot = 6{,}16\times10^{18}\cdot6{,}28\times10^7\ \text{W} = 3{,}87\times10^{26}\ \text{W}$$
+
+**Paso 2 — Constante solar (ítem b).** La esfera de radio Tierra-Sol tiene área $4\pi(1{,}496\times10^{11})^2 = 2{,}81\times10^{23}$ m²:
+
+$$S = \frac{3{,}87\times10^{26}}{2{,}81\times10^{23}}\ \frac{\text{W}}{\text{m}^2}\approx1376\ \frac{\text{W}}{\text{m}^2}$$
+
+Con el radio solar exacto ($6{,}96\times10^8$ m) sale 1360 W/m², el valor de la guía.
+
+</details>
 
 </details>
 
@@ -873,6 +1378,34 @@ $$T_A = \frac{10^6\cdot0{,}01}{33{,}256}\ \text{K} = 300{,}7\ \text{K} \qquad T_
 - **Isocóricas** (B→C y D→A): $P \propto T$, así que en el plano $PT$ son rectas que pasan por el origen; en el plano $VT$ son horizontales.
 - **Isoterma** A→C: es vertical en ambos planos ($T$ constante).
 
+<details>
+<summary>Solución paso a paso desde 0</summary>
+
+**Qué piden, en palabras.**
+
+- 4 mol de gas ideal recorren un rectángulo en el plano presión-volumen (A, B arriba; C, D abajo), y A y C están sobre una misma isoterma. Datos: $P_D = 4\times10^5$ Pa, $P_A = 10^6$ Pa, $V_A = 10$ litros.
+- **a)** Las temperaturas de A, B y D. **b)** $V_B$. **c)** El signo del trabajo del ciclo. **d)** El ciclo dibujado en los planos $PT$ y $VT$.
+
+**La idea, desde cero.** Un **gas ideal** cumple la ecuación de estado $PV = nRT$: conocidos dos de $P$, $V$, $T$, sale el tercero. Una **isoterma** es una transformación a temperatura constante, así que en ella $PV$ no cambia. Isobárica es a presión constante (horizontal en $PV$) e isocórica a volumen constante (vertical). El **trabajo** que hace el gas es $W = \int P\ dV$, el área bajo la curva en el plano $PV$; en un ciclo es el área encerrada, positiva si se recorre en sentido horario.
+
+**Resolución explicada.**
+
+**Paso 1 — Leer el gráfico.** $P_B = P_A$, $P_C = P_D$, $V_D = V_A$, $V_C = V_B$, y $T_C = T_A$ (isoterma).
+
+**Paso 2 — $V_B$ (ítem b).** En la isoterma, $P_AV_A = P_CV_C$, con $P_C = P_D$ y $V_C = V_B$:
+
+$$V_B = \frac{P_AV_A}{P_D} = \frac{10^6\cdot10}{4\times10^5}\ \ell = 25\ \ell$$
+
+**Paso 3 — Temperaturas (ítem a).** De $T = \frac{PV}{nR}$, con $nR = 4\cdot8{,}314 = 33{,}256$ J/K y los volúmenes en m³:
+
+$$T_A = \frac{10^6\cdot0{,}01}{33{,}256}\ \text{K} = 300{,}7\ \text{K} \qquad T_B = \frac{10^6\cdot0{,}025}{33{,}256}\ \text{K} = 751{,}7\ \text{K} \qquad T_D = \frac{4\times10^5\cdot0{,}01}{33{,}256}\ \text{K} = 120{,}3\ \text{K}$$
+
+**Paso 4 — Signo del trabajo (ítem c).** A→B→C→D→A es derecha, abajo, izquierda, arriba: sentido horario. En la ida (arriba, a mayor presión) el gas hace más trabajo del que recibe en la vuelta (abajo): $W > 0$.
+
+**Paso 5 — Otros planos (ítem d).** Por $PV = nRT$: a presión constante $V\propto T$ (recta por el origen en $VT$, horizontal en $PT$); a volumen constante $P\propto T$ (recta por el origen en $PT$, horizontal en $VT$); la isoterma es vertical en los dos.
+
+</details>
+
 </details>
 
 **Respuesta:**
@@ -931,6 +1464,36 @@ $$Q_{BCD} = n\ (T_C - T_B)\ (c_V - c_P) = -n\ R\ (T_C - T_B)$$
 
 $$Q_{BCD} = -25\ \tfrac{\text{J}}{\text{K}}\cdot(1350 - 900)\ \text{K} = -11250\ \text{J}$$
 
+<details>
+<summary>Solución paso a paso desde 0</summary>
+
+**Qué piden, en palabras.**
+
+- Un gas ideal diatómico recorre un ciclo dibujado en el plano volumen-temperatura, con $P_A = 200$ kPa.
+- **a)** Si en cada ciclo el gas recibe o entrega trabajo. **b)** El calor en el tramo BCD.
+
+**La idea, desde cero.** Por $PV = nRT$, si la presión es constante el volumen es proporcional a la temperatura: en el plano $VT$, una isobárica es una recta que pasa por el origen. Si el volumen es constante, es horizontal. El calor que recibe un gas ideal al cambiar de temperatura es $Q = nc\Delta T$, con $c_V$ si el volumen es constante y $c_P$ si la presión es constante (para un diatómico, $\frac52R$ y $\frac72R$). El signo del trabajo de un ciclo se ve en el plano $PV$: horario es positivo (entrega), antihorario negativo (recibe).
+
+**Resolución explicada.**
+
+**Paso 1 — Identificar los tramos.** AB y DC son rectas por el origen: isobáricas. BC y DA son horizontales: isocóricas. Del gráfico, $V_A = V_D = 75$ ℓ, $T_A = 600$ K, $T_B = T_D = 900$ K.
+
+**Paso 2 — Completar.** A→B a presión constante: $V_B = 75\cdot\frac{900}{600} = 112{,}5$ ℓ. D→A a volumen constante: $P_D = 200\cdot\frac{900}{600} = 300$ kPa. C está a $V_B$ y $P_D$: $T_C = 900\cdot\frac{112{,}5}{75} = 1350$ K.
+
+**Paso 3 — Ítem a.** En $PV$: A (75; 200) → B (112,5; 200) → C (112,5; 300) → D (75; 300) → A. Derecha, arriba, izquierda, abajo: antihorario. $W < 0$: el gas recibe trabajo.
+
+**Paso 4 — Calor en BCD (ítem b).** B→C a volumen constante sube de 900 a 1350 K; C→D a presión constante baja de 1350 a 900 K:
+
+$$Q_{BCD} = nc_V(450) + nc_P(-450) = -450\ n(c_P - c_V) = -450\ nR$$
+
+(usando $c_P - c_V = R$).
+
+**Paso 5 — Números.** $nR = \frac{P_AV_A}{T_A} = \frac{200\cdot75}{600} = 25$ J/K (kPa por litro da joule):
+
+$$Q_{BCD} = -450\cdot25\ \text{J} = -11250\ \text{J}$$
+
+</details>
+
 </details>
 
 **Respuesta:**
@@ -984,6 +1547,32 @@ $$Q_{DB} = \Delta U_{DB} + 0 = (\Delta U_{AB} - \Delta U_{AD}) = 50\ \text{J} - 
 
 Verificación: $Q_{AD} + Q_{DB} = 60\ \text{J} = Q_{ADB}$ ✓
 
+<details>
+<summary>Solución paso a paso desde 0</summary>
+
+**Qué piden, en palabras.**
+
+- Un sistema va de A a B por distintos caminos. Por ACB recibe 80 J de calor y entrega 30 J de trabajo.
+- **a)** El calor por ADB si hace 10 J de trabajo. **b)** El calor de vuelta por BA si recibe 20 J de trabajo. **c)** El calor en AD y en DB, sabiendo que $U_D - U_A = 40$ J.
+
+**La idea, desde cero.** El **primer principio** es la conservación de la energía: el calor que recibe un sistema se usa en aumentar su energía interna y en hacer trabajo, $Q = \Delta U + W$. Convención: $Q > 0$ si recibe calor, $W > 0$ si el sistema hace trabajo. La **energía interna** $U$ es una **función de estado**: depende solo del estado, no de cómo se llegó. Por eso $\Delta U_{AB}$ es la misma por cualquier camino, mientras que $Q$ y $W$ dependen del camino.
+
+**Resolución explicada.**
+
+**Paso 1 — $\Delta U_{AB}$.** Por ACB: $\Delta U = 80 - 30 = 50$ J. Vale para cualquier camino de A a B.
+
+**Paso 2 — Ítem a.** Por ADB con $W = 10$ J: $Q = 50 + 10 = 60$ J.
+
+**Paso 3 — Ítem b.** De B a A, $\Delta U = -50$ J. Recibe trabajo, así que $W = -20$ J: $Q = -50 - 20 = -70$ J (cede 70 J).
+
+**Paso 4 — Ítem c.** D→B es vertical en el gráfico (volumen constante): no hay trabajo. Todo el trabajo de ADB está en AD, $W_{AD} = 10$ J.
+
+$$Q_{AD} = 40 + 10 = 50\ \text{J} \qquad Q_{DB} = (50 - 40) + 0 = 10\ \text{J}$$
+
+Control: $50 + 10 = 60$ J, igual que el ítem a.
+
+</details>
+
 </details>
 
 **Respuesta:** a) $Q_{ADB} = 60\ \text{J}$; b) $Q_{BA} = -70\ \text{J}$; c) $Q_{AD} = 50\ \text{J}$, $Q_{DB} = 10\ \text{J}$
@@ -992,663 +1581,4 @@ Verificación: $Q_{AD} + Q_{DB} = 60\ \text{J} = Q_{ADB}$ ✓
 
 ---
 
-### Ejercicio 23
-
-Un gas ideal a presión P<sub>A</sub>=101kPa ocupa un volumen V<sub>A</sub>=15 ℓ. Se lo calienta isocóricamente hasta duplicar su presión (estado B), luego se lo expande isotérmicamente hasta alcanzar la presión original (estado C), y finalmente se lo lleva isobáricamente al estado inicial.
-
-a) represente el ciclo en los planos *PV*, *VT* y *PT*;
-
-b) calcule el trabajo realizado por el gas en el ciclo ACBA;
-
-c) diagrame un ciclo diferente en el cual el gas intercambie la misma cantidad de trabajo;
-
-d) suponga que el gas es monoatómico. Calcule el calor intercambiado en la transformación CBA.
-
-(*c<sub>P</sub>*=5R/2; *c<sub>V</sub>*=3R/2; *R*=8,314 J/mol K).
-
-<details>
-<summary><b>Solución</b></summary>
-
-<details>
-<summary>Solución paso a paso</summary>
-
-**Paso 1 — Los tres estados.**
-
-- A: $P_A = 101\ \text{kPa}$, $V_A = 15\ \ell$.
-- B (isocórica, se duplica la presión): $V_B = 15\ \ell$, $P_B = 202\ \text{kPa}$, $T_B = 2T_A$.
-- C (isoterma desde B hasta $P_A$): $P_CV_C = P_BV_B$, así que $V_C = 30\ \ell$ y $T_C = T_B$.
-
-Producto $PV$ (en J, porque kPa·ℓ = J): $P_AV_A = 1515\ \text{J}$ y $P_BV_B = P_CV_C = 3030\ \text{J}$.
-
-**Paso 2 — Trabajo del ciclo ABCA.** A→B es isocórica ($W = 0$), B→C es isoterma y C→A es isobárica:
-
-$$W_{ABCA} = \underbrace{P_BV_B\ln\frac{V_C}{V_B}}_{W_{BC}} + \underbrace{P_A(V_A - V_C)}_{W_{CA}}$$
-
-**Paso 3 — El ciclo pedido es el inverso.** ACBA recorre los mismos tramos al revés, así que:
-
-$$W_{ACBA} = -W_{ABCA} = -\left[P_BV_B\ln 2 - P_A(V_C - V_A)\right]$$
-
-**Paso 4 — Cálculo.**
-
-$$W_{ACBA} = -\left[3030\cdot0{,}6931 - 101\cdot15\right]\ \text{J} = -\left[2100{,}2 - 1515\right]\ \text{J} = -585{,}2\ \text{J}$$
-
-**Paso 5 — Ítem c.** El trabajo de un ciclo es el área encerrada en el plano $PV$, con signo según el sentido. Cualquier ciclo recorrido en sentido **antihorario** (inverso) que encierre 585,2 J de área sirve. Por ejemplo, un rectángulo de 101 kPa × 5,794 ℓ recorrido en sentido antihorario.
-
-**Paso 6 — Ítem d: calor en CBA.** C→B es la isoterma recorrida al revés (compresión) y B→A es isocórica:
-
-$$Q_{CB} = W_{CB} = -P_BV_B\ln\frac{V_C}{V_B} \qquad Q_{BA} = n\ c_V\ (T_A - T_B) = \tfrac32\ (P_AV_A - P_BV_B)$$
-
-$$Q_{CBA} = -P_BV_B\ln2 + \tfrac32\ (P_AV_A - P_BV_B)$$
-
-**Paso 7 — Cálculo.**
-
-$$Q_{CBA} = -2100{,}2\ \text{J} + 1{,}5\cdot(1515 - 3030)\ \text{J} = -2100{,}2\ \text{J} - 2272{,}5\ \text{J} = -4372{,}7\ \text{J}$$
-
-> ⚠️ La guía da $Q = -2857{,}7\ \text{J}$. Ese número es $W_{ACBA} + Q_{BA} = -585{,}2 - 2272{,}5$, que no es el calor de CBA. Planteando el primer principio en cada tramo, el resultado es $-4372{,}7\ \text{J}$.
-
-</details>
-
-**Respuesta:**
-
-- a) Gráficos de la guía:
-
-![Planos PV, PT y VT del ejercicio 23](img/ej-23-respuesta.png)
-
-- b) $W_{ACBA} = -585{,}2\ \text{J}$
-- c) Cualquier ciclo inverso que en el plano $PV$ tenga un área igual a 585,2 J.
-- d) $Q_{CBA} = -4372{,}7\ \text{J}$ (la guía da −2857,7 J; ver la nota del paso a paso).
-
-</details>
-
----
-
-### Ejercicio 24
-
-El gráfico muestra dos evoluciones de un de un gas ideal (ABCDA y ABDA). El estado C está a mayor temperatura que el estado A, y la diferencia de energía *U<sub>CA</sub>* es de 1875 J. Calcule:
-
-a) el calor intercambiado por el sistema en la evolución ABC;
-
-b) el calor intercambiado en el ciclo ABDA.
-
-![Figura del ejercicio 24](img/ej-24.png)
-
-<details>
-<summary><b>Solución</b></summary>
-
-<details>
-<summary>Solución paso a paso</summary>
-
-**Paso 1 — Estados.** A (5 ℓ; 200 kPa), B (5 ℓ; 150 kPa), C (15 ℓ; 150 kPa), D (15 ℓ; 200 kPa).
-
-**Paso 2 — Ítem a.** Por el primer principio entre A y C por el camino ABC:
-
-$$Q_{ABC} = \Delta U_{AC} + W_{AB} + W_{BC}$$
-
-- A→B es isocórica: $W_{AB} = 0$.
-- B→C es isobárica: $W_{BC} = P_B\ (V_C - V_B)$.
-- $\Delta U_{AC} = U_C - U_A = 1875\ \text{J}$ (positiva, porque C está más caliente).
-
-$$Q_{ABC} = \Delta U_{AC} + P_B\ (V_C - V_B)$$
-
-**Paso 3 — Cálculo.**
-
-$$Q_{ABC} = 1875\ \text{J} + 150\ \text{kPa}\cdot10\ \ell = 1875\ \text{J} + 1500\ \text{J} = 3375\ \text{J} = \frac{3375}{4{,}18}\ \text{cal} = 807{,}4\ \text{cal}$$
-
-**Paso 4 — Ítem b.** En un ciclo, $\Delta U = 0$, así que $Q_{ciclo} = W_{ciclo}$. Se calcula el trabajo de cada tramo:
-
-- A→B: isocórica, $W = 0$.
-- B→D: recta de (5; 150) a (15; 200). El área bajo una recta es la de un trapecio: $W_{BD} = \dfrac{P_B + P_D}{2}\ (V_D - V_B)$.
-- D→A: isobárica a 200 kPa, compresión: $W_{DA} = P_A\ (V_A - V_D)$.
-
-$$Q_{ABDA} = \frac{P_B + P_D}{2}\ (V_D - V_B) - P_A\ (V_D - V_A)$$
-
-**Paso 5 — Cálculo.**
-
-$$Q_{ABDA} = \frac{150 + 200}{2}\cdot10\ \text{J} - 200\cdot10\ \text{J} = 1750\ \text{J} - 2000\ \text{J} = -250\ \text{J} = -59{,}8\ \text{cal}$$
-
-Es negativo porque el ciclo ABDA se recorre en sentido antihorario.
-
-</details>
-
-**Respuesta:** a) $Q_{ABC} = 3375\ \text{J} \equiv 807{,}4\ \text{cal}$; b) $Q_{ciclo} = -250\ \text{J} \equiv -59{,}8\ \text{cal}$
-
-</details>
-
----
-
-### Ejercicio 25
-
-La figura muestran dos evoluciones, ACB (isobara AC + isocora CB) y la isotérmica AB. Justifique en cuál de las dos evoluciones, ACB o AB, se intercambia mayor cantidad de calor.
-
-![Figura del ejercicio 25](img/ej-25.png)
-
-<details>
-<summary><b>Solución</b></summary>
-
-<details>
-<summary>Solución paso a paso</summary>
-
-**Paso 1 — Comparar los trabajos.** El trabajo es el área bajo la curva en el plano $PV$. El camino ACB va por arriba (la isobara AC está a la presión más alta), mientras que la isoterma AB va por debajo. Ambos caminos son expansiones, así que los dos trabajos son positivos y:
-
-$$W_{ACB} > W_{AB}$$
-
-**Paso 2 — Comparar las energías internas.** Los dos caminos van de A a B, y como $U$ es variable de estado:
-
-$$\Delta U_{ACB} = \Delta U_{AB}$$
-
-(De hecho, AB es una isoterma, así que ambos valen 0.)
-
-**Paso 3 — Primer principio.** $Q = \Delta U + W$. Con el mismo $\Delta U$ y más trabajo en ACB:
-
-$$Q_{ACB} = \Delta U + W_{ACB} > \Delta U + W_{AB} = Q_{AB}$$
-
-</details>
-
-**Respuesta:** $Q_{ACB} > Q_{AB}$
-
-</details>
-
----
-
-### Ejercicio 26
-
-Tres moles de gas ideal diatómico (*c<sub>P</sub>*=3,5R; *c<sub>V</sub>*=2,5R) realizan el ciclo ABCA de la figura. La diferencia de energía entre los estados C y A es U<sub>AC</sub>= 4562,5J. (U<sub>AC</sub> = U<sub>C</sub>−U<sub>A</sub>)
-
-a) calcule el calor intercambiado por el gas en todo el ciclo;
-
-b) indique cuáles son las tres aseveraciones correctas
-
-| | | | | |
-|---|---|---|---|---|
-| Q<sub>BC</sub> < 0 | U<sub>ABC</sub> = U<sub>AC</sub> | W<sub>AC</sub> < 0 | \|U<sub>BC</sub>\| > \|U<sub>CB</sub>\| | Q<sub>CICLO</sub>=U<sub>AB</sub>+Q<sub>CA</sub>+Q<sub>BC</sub> |
-| U<sub>CICLO</sub> = 0 | W<sub>AC</sub> = Q<sub>AC</sub> | U<sub>AB</sub> = 0 | U<sub>CICLO</sub> > 0 | Q<sub>AC</sub>=Q<sub>ABC</sub> |
-
-![Figura del ejercicio 26](img/ej-26.png)
-
-<details>
-<summary><b>Solución</b></summary>
-
-<details>
-<summary>Solución paso a paso</summary>
-
-**Paso 1 — Estados.** A (55 ℓ; 150 kPa), B (55 ℓ; 120 kPa), C ($V_C$; 120 kPa). Falta $V_C$.
-
-**Paso 2 — Obtener $V_C$ con el dato de energía.** Para un gas ideal, $\Delta U = n\ c_V\ \Delta T = \dfrac{c_V}{R}\ \Delta(PV)$:
-
-$$U_C - U_A = 2{,}5\ (P_CV_C - P_AV_A) \quad\Rightarrow\quad V_C = \frac{\dfrac{U_C - U_A}{2{,}5} + P_AV_A}{P_C}$$
-
-$$V_C = \frac{1825 + 150\cdot55}{120}\ \ell = \frac{10075}{120}\ \ell = 83{,}96\ \ell$$
-
-**Paso 3 — Calor del ciclo (ítem a).** $Q_{ciclo} = W_{ciclo}$, que es el área del triángulo. El recorrido A→B (abajo) → C (derecha) → A (arriba a la izquierda) es **antihorario**, así que el trabajo es negativo:
-
-$$Q_{ciclo} = -\frac12\ (V_C - V_A)\ (P_A - P_B)$$
-
-$$Q_{ciclo} = -\frac12\cdot28{,}96\ \ell\cdot30\ \text{kPa} = -434{,}4\ \text{J}$$
-
-**Paso 4 — Aseveraciones (ítem b).** Acá "U" en la tabla representa la variación de energía interna.
-
-- $Q_{BC} < 0$: **falso**. B→C es una expansión isobárica, así que $T$ aumenta y $Q_{BC} = nc_P\Delta T > 0$.
-- $U_{ABC} = U_{AC}$: **verdadero**. $U$ es variable de estado y no depende del camino.
-- $W_{AC} < 0$: **falso**. De A a C el volumen aumenta (55 → 84 ℓ), así que $W_{AC} > 0$.
-- $|U_{BC}| > |U_{CB}|$: **falso**. Son iguales en módulo.
-- $Q_{CICLO} = U_{AB} + Q_{CA} + Q_{BC}$: **verdadero**. A→B es isocórica, así que $Q_{AB} = \Delta U_{AB}$.
-- $U_{CICLO} = 0$: **verdadero**.
-- $W_{AC} = Q_{AC}$: **falso**. Eso valdría solo si $\Delta U_{AC} = 0$, pero vale 4562,5 J.
-- $U_{AB} = 0$: **falso**. A→B baja la presión a volumen constante, así que $T$ baja.
-- $U_{CICLO} > 0$: **falso**.
-- $Q_{AC} = Q_{ABC}$: **falso**. $Q$ depende del camino.
-
-</details>
-
-**Respuesta:**
-
-- a) $Q_{CICLO} = -434{,}37\ \text{J}$
-- b) $U_{CICLO} = 0$; $U_{ABC} = U_{AC}$; $Q_{CICLO} = U_{AB} + Q_{CA} + Q_{BC}$
-
-</details>
-
----
-
-### Ejercicio 27
-
-El gráfico muestra la evolución ABCDA de 3 moles de un gas ideal monoatómico (*c<sub>p</sub>*= 5R/2; *c<sub>v</sub>* = 3R/2; *R*=8,314 J/mol K). Calcule:
-
-a) el trabajo realizado por el sistema en cada transformación y en todo el ciclo;
-
-b) la variación de energía interna en cada transformación y en todo el ciclo. Compare esos valores con los del calor intercambiado;
-
-c) la eficiencia de la máquina;
-
-d) indique las afirmaciones verdaderas.
-
-| | | | |
-|---|---|---|---|
-| W<sub>DAB</sub> = W<sub>ABC</sub> | W<sub>CICLO</sub> > 0 | \|U<sub>CD</sub>\| > \|U<sub>BA</sub>\| | En el ciclo el gas cede calor. |
-| Q<sub>CD</sub> < 0 | U<sub>DC</sub> > 0 | Q<sub>AB</sub> =Q<sub>B</sub>−Q<sub>A</sub> | Si el gas fuera diatómico U<sub>CD</sub> valdría el doble. |
-
-![Figura del ejercicio 27](img/ej-27.png)
-
-<details>
-<summary><b>Solución</b></summary>
-
-<details>
-<summary>Solución paso a paso</summary>
-
-**Paso 1 — Leer el diagrama V-T.**
-
-- AB y CD son rectas que, prolongadas, pasan por el origen ($V \propto T$): son **isobáricas**.
-- BC (a 75 ℓ) y DA (a 50 ℓ) son horizontales: son **isocóricas**.
-
-Datos: $V_A = 50\ \ell$, $T_A = 300\ \text{K}$; $V_C = 75\ \ell$, $T_C = 500\ \text{K}$.
-
-- A→B isobárica: $T_B = T_A\ \dfrac{V_B}{V_A} = 300\cdot\dfrac{75}{50} = 450\ \text{K}$.
-- C→D isobárica: $T_D = T_C\ \dfrac{V_D}{V_C} = 500\cdot\dfrac{50}{75} = 333{,}3\ \text{K}$.
-
-**Paso 2 — Fórmulas de cada tramo.** En una isobárica, $W = P\Delta V = nR\ \Delta T$. En una isocórica, $W = 0$. Siempre $\Delta U = n c_V \Delta T = \tfrac32 nR\ \Delta T$, y $Q = \Delta U + W$ (en una isobárica, $Q = \tfrac52 nR\ \Delta T$).
-
-**Paso 3 — Trabajos (ítem a).** $nR = 3\cdot8{,}314 = 24{,}94\ \text{J/K}$.
-
-$$W_{AB} = nR\ (T_B - T_A) = 24{,}94\cdot150\ \text{J} = 3741\ \text{J} \qquad W_{BC} = 0$$
-
-$$W_{CD} = nR\ (T_D - T_C) = 24{,}94\cdot(-166{,}7)\ \text{J} = -4157\ \text{J} \qquad W_{DA} = 0$$
-
-$$W_{ciclo} = 3741 - 4157 = -416\ \text{J}$$
-
-**Paso 4 — Energías internas y calores (ítem b).**
-
-| Tramo | $\Delta T$ [K] | $\Delta U = \tfrac32 nR\Delta T$ [J] | $W$ [J] | $Q$ [J] |
-|---|---|---|---|---|
-| AB | +150 | +5612 | +3741 | +9353 |
-| BC | +50 | +1871 | 0 | +1871 |
-| CD | −166,7 | −6236 | −4157 | −10393 |
-| DA | −33,3 | −1247 | 0 | −1247 |
-| **Ciclo** | 0 | **0** | **−416** | **−416** |
-
-En los tramos isocóricos, $Q = \Delta U$; en los isobáricos, $Q > \Delta U$ en módulo (porque además hay trabajo). En el ciclo, $\Delta U = 0$ y $Q = W$.
-
-**Paso 5 — Eficiencia (ítem c).** En el plano $PV$, el ciclo va A→B (expansión a $P$ baja), B→C (sube la presión), C→D (compresión a $P$ alta) y D→A (baja la presión): es **antihorario**, con $W < 0$. Funciona como **máquina frigorífica**:
-
-$$\eta = -\frac{Q_{abs}}{W_{ciclo}} = \frac{Q_{AB} + Q_{BC}}{|W_{ciclo}|}$$
-
-$$\eta = \frac{9353 + 1871}{416} = \frac{11224}{416} \approx 27$$
-
-**Paso 6 — Afirmaciones (ítem d).**
-
-- $W_{DAB} = W_{ABC}$: **verdadero**. DA y BC son isocóricas, así que ambos valen $W_{AB}$.
-- $W_{CICLO} > 0$: **falso**. Es −416 J.
-- $|U_{CD}| > |U_{BA}|$: **verdadero**. 6236 J > 5612 J.
-- "En el ciclo el gas cede calor": el calor **neto** del ciclo es $Q_{ciclo} = W_{ciclo} = -416\ \text{J} < 0$, así que en el balance el gas cede calor. La guía no la marca como verdadera, pero con este cálculo lo es.
-- $Q_{CD} < 0$: **verdadero**.
-- $U_{DC} > 0$: **verdadero**. $U_C - U_D > 0$ porque $T_C > T_D$.
-- $Q_{AB} = Q_B - Q_A$: **falso**. El calor no es variable de estado: no existen "$Q_A$" ni "$Q_B$".
-- "Si el gas fuera diatómico $U_{CD}$ valdría el doble": **falso**. $c_V$ pasaría de $\tfrac32R$ a $\tfrac52R$, es decir, se multiplicaría por $5/3$, no por 2.
-
-</details>
-
-**Respuesta:**
-
-- a) $W_{BC} = W_{DA} = 0$ (son isocóricas); $W_{AB} = 3741\ \text{J}$; $W_{CD} = -4157\ \text{J}$; $W_{CICLO} = -416\ \text{J}$. La guía, con $nR \approx 25$, da 3750, −4166,67 y −416,67 J.
-- b) $T_B = 450\ \text{K}$; $T_D = 333{,}3\ \text{K}$; $\Delta U_{AB} = 5612\ \text{J}$; $\Delta U_{BC} = 1871\ \text{J}$; $\Delta U_{CD} = -6236\ \text{J}$; $\Delta U_{DA} = -1247\ \text{J}$; $\Delta U_{CICLO} = 0$.
-- c) $e = Q_{ABS}/(Q_{CED} - Q_{ABS}) \approx 27$ (funciona como frigorífica).
-- d) $W_{DAB} = W_{ABC}$; $U_{DC} > 0$; $|U_{CD}| > |U_{BA}|$; $Q_{CD} < 0$.
-
-</details>
-
----
-
-### Ejercicio 28
-
-Un mol de gas ideal diatómico (*c<sub>p</sub>* = 7R/2; *c<sub>v</sub>* = 5R/2) realiza el ciclo ABCA de la figura.
-
-a) discuta si en el ciclo el gas entrega o recibe trabajo;
-
-b) calcule el calor intercambiado por el gas en la transformación AB;
-
-c) calcule el calor intercambiado por el gas en todo el ciclo;
-
-d) indique cuáles son las dos aseveraciones correctas
-
-| | | |
-|---|---|---|
-| W<sub>AB</sub> > 0 | El proceso ABCA es irreversible | \|Q<sub>ABCA</sub>\| = \|Q<sub>ACBA</sub>\| |
-| Q<sub>AB</sub> = 0 | W<sub>AB</sub> = Q<sub>AB</sub> | U<sub>CICLO</sub> > 0 |
-
-![Figura del ejercicio 28](img/ej-28.png)
-
-<details>
-<summary><b>Solución</b></summary>
-
-<details>
-<summary>Solución paso a paso</summary>
-
-**Paso 1 — Leer el diagrama V-T.**
-
-- A→B es vertical ($T = 450\ \text{K}$ constante): **isoterma**, de 15 ℓ a 12 ℓ (compresión).
-- B→C es una recta que, prolongada, pasa por el origen ($V \propto T$): **isobárica**. $T_C = T_B\ \dfrac{V_C}{V_B} = 450\cdot\dfrac{15}{12} = 562{,}5\ \text{K}$.
-- C→A es horizontal (15 ℓ): **isocórica**.
-
-**Paso 2 — Ítem a.** En el plano $PV$: A (15 ℓ, $P$ baja) → B (12 ℓ, $P$ alta) sube a la izquierda; B → C (15 ℓ, misma $P$ alta) va a la derecha; C → A baja. Es un recorrido **horario**, así que $W_{ciclo} > 0$: el gas **entrega** trabajo.
-
-**Paso 3 — Ítem b: calor en la isoterma.** $\Delta U_{AB} = 0$, entonces
-
-$$Q_{AB} = W_{AB} = nRT\ln\frac{V_B}{V_A}$$
-
-$$Q_{AB} = 1\cdot8{,}314\cdot450\cdot\ln\frac{12}{15}\ \text{J} = 3741{,}3\cdot(-0{,}2231)\ \text{J} = -834{,}85\ \text{J}$$
-
-**Paso 4 — Ítem c: calor en todo el ciclo.**
-
-$$Q_{ciclo} = Q_{AB} + \underbrace{n\ c_P\ (T_C - T_B)}_{Q_{BC}} + \underbrace{n\ c_V\ (T_A - T_C)}_{Q_{CA}} = Q_{AB} + nR\ (T_C - T_B)\left(\tfrac72 - \tfrac52\right)$$
-
-(se usó $T_A = T_B$, así que $T_A - T_C = -(T_C - T_B)$).
-
-$$Q_{ciclo} = -834{,}85\ \text{J} + 8{,}314\cdot112{,}5\ \text{J} = -834{,}85\ \text{J} + 935{,}3\ \text{J} = 100{,}47\ \text{J}$$
-
-**Paso 5 — Aseveraciones (ítem d).**
-
-- $W_{AB} > 0$: **falso**. A→B es una compresión.
-- "El proceso ABCA es irreversible": **falso**. Se dibuja con línea llena: es reversible.
-- $|Q_{ABCA}| = |Q_{ACBA}|$: **verdadero**. El ciclo inverso intercambia el mismo calor con signo opuesto.
-- $Q_{AB} = 0$: **falso**. Vale −834,85 J.
-- $W_{AB} = Q_{AB}$: **verdadero**. Es una isoterma, así que $\Delta U_{AB} = 0$.
-- $U_{CICLO} > 0$: **falso**. Siempre es 0.
-
-</details>
-
-**Respuesta:**
-
-- a) Entrega trabajo porque en el plano $PV$ el ciclo es horario.
-- b) $Q_{AB} = -834{,}85\ \text{J}$
-- c) $Q_{CICLO} = 100{,}47\ \text{J}$
-- d) $|Q_{ABCA}| = |Q_{ACBA}|$ y $W_{AB} = Q_{AB}$
-
-</details>
-
----
-
-### Ejercicio 29
-
-El pistón de la figura tiene masa *M*=0,8 kg y su superficie es *S*=0,04m<sup>2</sup>. Cierra un recipiente que contiene 3 moles de un gas ideal monoatómico (*c<sub>P</sub>*=5R/2; *c<sub>V</sub>*=3R/2) en equilibrio con el medio externo, que se halla a presión P<sub>EXT</sub>=101.000Pa. Se entrega calor al gas (se supone que el recipiente es adiabático y el proceso ideal) y el pistón se eleva 5cm. Calcule:
-
-a) la diferencia de temperaturas entre los estados inicial y final;
-
-b) la cantidad de calor entregada al sistema.
-
-![Figura del ejercicio 29](img/ej-29.png)
-
-<details>
-<summary><b>Solución</b></summary>
-
-<details>
-<summary>Solución paso a paso</summary>
-
-**Paso 1 — Presión del gas.** El pistón está en equilibrio: la fuerza del gas hacia arriba equilibra la presión externa y el peso del pistón.
-
-$$P\ S = P_{EXT}\ S + M\ g \quad\Rightarrow\quad P = P_{EXT} + \frac{Mg}{S}$$
-
-Como el pistón sube lentamente, $P$ se mantiene constante: es un proceso **isobárico**.
-
-**Paso 2 — Diferencia de temperatura (ítem a).** Con $PV = nRT$ a $P$ constante: $P\ \Delta V = nR\ \Delta T$, y $\Delta V = S\ h$:
-
-$$\Delta T = \frac{P\ S\ h}{nR} = \frac{(P_{EXT}S + Mg)\ h}{nR}$$
-
-**Paso 3 — Calor (ítem b).** En una isobárica:
-
-$$Q = n\ c_P\ \Delta T = \tfrac52\ nR\ \Delta T = \tfrac52\ P\ S\ h$$
-
-**Paso 4 — Cálculo.** $P = 101000 + \dfrac{0{,}8\cdot9{,}8}{0{,}04} = 101196\ \text{Pa}$ y $\Delta V = 0{,}04\cdot0{,}05 = 0{,}002\ \text{m}^3$:
-
-$$P\ \Delta V = 101196\cdot0{,}002\ \text{J} = 202{,}4\ \text{J}$$
-
-$$\Delta T = \frac{202{,}4}{3\cdot8{,}314}\ \text{K} = 8{,}1\ \text{K} \qquad Q = 2{,}5\cdot202{,}4\ \text{J} = 506\ \text{J}$$
-
-</details>
-
-**Respuesta:** a) $\Delta T = 8{,}1\ \text{K}$; b) $Q = 506\ \text{J}$ (la guía, con $g = 10$: 506,25 J)
-
-</details>
-
----
-
-### Ejercicio 30
-
-El recipiente de la figura es adiabático salvo en su tapa inferior, de 2cm de espesor, por la que recibe calor del medio externo. La superficie de esta tapa es igual a la del émbolo superior y vale 0,5m<sup>2</sup>. Durante 30 seg se entrega calor a los 3 moles de gas monoatómico que contiene el recipiente a 700K y el émbolo asciende 1cm a presión constante (*c<sub>P</sub>*=5R/2; *cv*=3R/2). La masa del émbolo es de 2kg y la presión atmosférica vale P<sub>ATM</sub>=101300Pa. Calcule el coeficiente de conductividad térmica de la placa inferior.
-
-![Figura del ejercicio 30](img/ej-30.png)
-
-<details>
-<summary><b>Solución</b></summary>
-
-<details>
-<summary>Solución paso a paso</summary>
-
-**Paso 1 — Presión y trabajo.** Igual que en el ejercicio 29:
-
-$$P = P_{ATM} + \frac{m\ g}{S} \qquad W = P\ S\ h$$
-
-**Paso 2 — Calor y variación de temperatura del gas.** Proceso isobárico:
-
-$$\Delta T_{gas} = \frac{W}{nR} \qquad Q = n\ c_P\ \Delta T_{gas} = \tfrac52\ W$$
-
-**Paso 3 — Ley de Fourier en la placa.** El calor entra por conducción durante $t = 30\ \text{s}$:
-
-$$\frac{Q}{t} = \lambda\ \frac{S}{e}\ \Delta T_{placa} \quad\Rightarrow\quad \lambda = \frac{Q\ e}{t\ S\ \Delta T_{placa}}$$
-
-El enunciado no da la temperatura del medio externo. Para llegar al resultado de la guía hay que tomar como diferencia de temperatura a través de la placa la variación de temperatura del gas: $\Delta T_{placa} = \Delta T_{gas}$. Con esa hipótesis:
-
-$$\lambda = \frac{n\ c_P\ \Delta T_{gas}\ e}{t\ S\ \Delta T_{gas}} = \frac{n\ c_P\ e}{t\ S}$$
-
-**Paso 4 — Cálculo.** Los datos intermedios ($P = 101339\ \text{Pa}$, $W = 506{,}7\ \text{J}$, $\Delta T_{gas} = 20{,}3\ \text{K}$, $Q = 1266{,}7\ \text{J}$) se simplifican:
-
-$$\lambda = \frac{3\cdot\tfrac52\cdot8{,}314\ \tfrac{\text{J}}{\text{K}}\cdot0{,}02\ \text{m}}{30\ \text{s}\cdot0{,}5\ \text{m}^2} = \frac{1{,}247}{15}\ \frac{\text{W}}{\text{m K}} = 0{,}083\ \frac{\text{W}}{\text{m K}}$$
-
-</details>
-
-**Respuesta:** $\lambda = 0{,}083\ \text{W/(m K)}$
-
-</details>
-
----
-
-### Ejercicio 31
-
-Una máquina de Carnot opera entre dos fuentes, la caliente a 100°C y la fría a 0°C. Si por ciclo absorbe 100J del foco caliente, calcule:
-
-a) el rendimiento de la máquina;
-
-b) la cantidad de calor que cede por ciclo al foco frío;
-
-c) el trabajo que realiza;
-
-<details>
-<summary><b>Solución</b></summary>
-
-<details>
-<summary>Solución paso a paso</summary>
-
-**Paso 1 — Temperaturas absolutas.** $T_1 = 373\ \text{K}$ y $T_2 = 273\ \text{K}$.
-
-**Paso 2 — Rendimiento de Carnot (ítem a).**
-
-$$\eta = 1 - \frac{T_2}{T_1} = 1 - \frac{273}{373} = 0{,}268$$
-
-**Paso 3 — Calor cedido (ítem b).** En Carnot, $\dfrac{Q_C}{Q_A} = -\dfrac{T_2}{T_1}$:
-
-$$Q_C = -Q_A\ \frac{T_2}{T_1} = -100\ \text{J}\cdot\frac{273}{373} = -73{,}2\ \text{J}$$
-
-**Paso 4 — Trabajo (ítem c).** En el ciclo, $\Delta U = 0$, así que $W = Q_A + Q_C$:
-
-$$W = 100\ \text{J} - 73{,}2\ \text{J} = 26{,}8\ \text{J}$$
-
-(o también $W = \eta\ Q_A = 0{,}268\cdot100\ \text{J}$).
-
-</details>
-
-**Respuesta:** a) $\eta = 0{,}268$; b) $|Q_F| = 73{,}2\ \text{J}$; c) $W_{CICLO} = 26{,}8\ \text{J}$
-
-</details>
-
----
-
-### Ejercicio 32
-
-Dos máquinas térmicas cíclicas trabajan entre las mismas fuentes, la caliente a 800K y la fría a 400K. Una es ideal y realiza un ciclo Carnot. La otra es real, y tiene el 80% de rendimiento de la anterior (la ideal). Si el trabajo que entrega por ciclo la máquina real es de 5000J calcule el calor *que cede* por ciclo la máquina real.
-
-<details>
-<summary><b>Solución</b></summary>
-
-<details>
-<summary>Solución paso a paso</summary>
-
-**Paso 1 — Rendimiento de la máquina real.**
-
-$$\varepsilon_R = 0{,}8\ \varepsilon_{C} = 0{,}8\left(1 - \frac{T_2}{T_1}\right)$$
-
-**Paso 2 — Calor absorbido.** De la definición, $\varepsilon_R = \dfrac{W}{Q_A}$, así que $Q_A = \dfrac{W}{\varepsilon_R}$.
-
-**Paso 3 — Calor cedido.** Como $W = Q_A + Q_C$:
-
-$$Q_C = W - Q_A = W\left(1 - \frac{1}{\varepsilon_R}\right)$$
-
-**Paso 4 — Cálculo.**
-
-$$\varepsilon_C = 1 - \frac{400}{800} = 0{,}5 \qquad \varepsilon_R = 0{,}8\cdot0{,}5 = 0{,}4$$
-
-$$Q_C = 5000\ \text{J}\left(1 - \frac{1}{0{,}4}\right) = 5000\ \text{J}\cdot(-1{,}5) = -7500\ \text{J}$$
-
-</details>
-
-**Respuesta:** $|Q_F| = 7500\ \text{J}$
-
-</details>
-
----
-
-### Ejercicio 33
-
-La máquina cíclica de la figura realiza el ciclo ACBA, en el que la transformación BA es adiabática. Indique cuáles son las aseveraciones verdaderas
-
-| | |
-|---|---|
-| La máquina recibe trabajo y es frigorífica | |
-| La temperatura en la transformación BA es constante | |
-| η<sub>MAQUINA</sub>= η<sub>CARNOT</sub> porque es reversible | |
-| Si BA fuera una isoterma U<sub>CICLO</sub> sería mayor | U<sub>CB</sub> > 0 y W<sub>CB</sub> > 0 |
-| Si el ciclo fuera inverso disminuiría la energía interna | U<sub>BA</sub> = 0 y Q<sub>BA</sub> < 0 |
-| Si BA fuera una isoterma Q<sub>CEDIDO, CICLO</sub> sería mayor | Q<sub>AC</sub> > W<sub>AC</sub> |
-
-![Figura del ejercicio 33](img/ej-33.png)
-
-<details>
-<summary><b>Solución</b></summary>
-
-<details>
-<summary>Solución paso a paso</summary>
-
-**Paso 1 — Leer el ciclo.** A→C es vertical (isocórica, baja la presión); C→B es horizontal (isobárica, expansión); B→A es la adiabática (compresión, sube hasta A). Recorrido: abajo, derecha, arriba a la izquierda, es decir **antihorario**, así que $W_{ciclo} < 0$.
-
-**Paso 2 — Analizar cada aseveración.**
-
-- "La máquina recibe trabajo y es frigorífica": **verdadero**. $W_{ciclo} < 0$.
-- "La temperatura en BA es constante": **falso**. BA es adiabática, no isoterma: en la compresión adiabática $T$ aumenta.
-- "η = η Carnot porque es reversible": **falso**. Carnot requiere dos isotermas y dos adiabáticas, operando solo entre dos focos. Este ciclo intercambia calor a temperaturas variables.
-- "Si BA fuera una isoterma, U ciclo sería mayor": **falso**. En cualquier ciclo $\Delta U = 0$.
-- "Si el ciclo fuera inverso disminuiría la energía interna": **falso**. También daría $\Delta U = 0$.
-- "Si BA fuera una isoterma, Q cedido sería mayor": **verdadero**. Desde A, la isoterma es menos empinada que la adiabática, así que llega a la presión de C en un volumen mayor: el ciclo encierra más área. Además, la compresión isotérmica **cede** calor ($Q = W < 0$), mientras que la adiabática no cede nada. Así aumenta el calor cedido total.
-- "$U_{CB} > 0$ y $W_{CB} > 0$": **verdadero**. C→B es una expansión isobárica: $W > 0$ y, como $T$ aumenta, $\Delta U > 0$.
-- "$U_{BA} = 0$ y $Q_{BA} < 0$": **falso**. En la adiabática $Q_{BA} = 0$, y $\Delta U_{BA} = -W_{BA} > 0$ (compresión).
-- "$Q_{AC} > W_{AC}$": **falso**. $W_{AC} = 0$ (isocórica) y $Q_{AC} = \Delta U_{AC} < 0$ (se enfría), así que $Q_{AC} < W_{AC}$.
-
-</details>
-
-**Respuesta:**
-
-- La máquina recibe trabajo y es frigorífica.
-- Si BA fuera una isoterma, $Q_{CEDIDO,\ CICLO}$ sería mayor.
-- $U_{CB} > 0$ y $W_{CB} > 0$.
-
-</details>
-
----
-
-### Ejercicio 34
-
-Un gas ideal monoatómico (*c<sub>p</sub>* = 5R/2; *c<sub>v</sub>* = 3R/2) se dilata a temperatura constante desde el estado A (*T<sub>A</sub>*=600K, *V<sub>A</sub>*= 2ℓ, *P<sub>A</sub>*= 500 kPa) hasta duplicar el volumen en el estado B. Desde el estado B se lo dilata adiabáticamente hasta el estado C, en el que el volumen es de 6 litros. Luego se comprime el gas a presión constante hasta volver al volumen inicial (estado D), y por último se lo calienta a volumen constante hasta alcanzar el estado inicial. Suponiendo que el proceso se llevó a cabo de manera reversible
-
-a) construya el gráfico *P-V* de la transformación;
-
-b) calcule el calor intercambiado por el gas en la etapa de dilatación;
-
-c) suponiendo que el ciclo fuera el de una máquina térmica calorífica, calcule su rendimiento;
-
-d) respecto del ciclo ABCDA, marque las aseveraciones correctas
-
-| | | |
-|---|---|---|
-| U<sub>CD</sub> > U<sub>DA</sub> porque c<sub>P</sub>>c<sub>V</sub> | Q<sub>AB</sub> = 0 | Q<sub>CD</sub> < 0 y Q<sub>BC</sub> = 0 |
-| W<sub>CICLO</sub>>0 ⇒ Q<sub>CICLO</sub><0 | W<sub>AB</sub> = Q<sub>AB</sub> | U<sub>AB</sub> > \| U<sub>BC</sub> \| |
-| η<sub>CARNOT</sub>= 1-(T<sub>C</sub>/T<sub>A</sub>) | U<sub>CICLO</sub>=0⇒Q<sub>CICLO</sub>=0 | W<sub>ADCBA</sub> < 0 |
-
-<details>
-<summary><b>Solución</b></summary>
-
-<details>
-<summary>Solución paso a paso</summary>
-
-Este ejercicio está resuelto en el [apunte de Termodinámica](Aula%20Virtual/Teor%C3%ADa%204%20-%20Termodin%C3%A1mica.pdf) (págs. 40–50). Conviene trabajar con $nR$ en lugar de $n$, porque con kPa y litros los productos $PV$ quedan en joules.
-
-**Paso 1 — $nR$.**
-
-$$nR = \frac{P_AV_A}{T_A} = \frac{500\cdot2}{600}\ \frac{\text{J}}{\text{K}} = \frac53\ \frac{\text{J}}{\text{K}} \qquad \left(n = \frac{5/3}{8{,}314} = 0{,}2\ \text{mol}\right)$$
-
-**Paso 2 — Estado B** (isoterma, $V_B = 2V_A = 4\ \ell$): $T_B = 600\ \text{K}$ y $P_B = P_A\ \dfrac{V_A}{V_B} = 250\ \text{kPa}$.
-
-**Paso 3 — Estado C** (adiabática hasta 6 ℓ, $\gamma = 5/3$): de $P_BV_B^\gamma = P_CV_C^\gamma$,
-
-$$P_C = P_B\left(\frac{V_B}{V_C}\right)^{\gamma} = 250\left(\frac46\right)^{5/3}\ \text{kPa} = 127{,}19\ \text{kPa} \qquad T_C = \frac{P_CV_C}{nR} = 457{,}9\ \text{K}$$
-
-**Paso 4 — Estado D** (isobárica hasta $V_D = 2\ \ell$): $P_D = 127{,}19\ \text{kPa}$ y $T_D = \dfrac{P_DV_D}{nR} = 152{,}6\ \text{K}$.
-
-**Paso 5 — Tramo por tramo** (con $\Delta U = \tfrac32 nR\ \Delta T$):
-
-| Tramo | Tipo | $\Delta U$ [J] | $W$ [J] | $Q$ [J] |
-|---|---|---|---|---|
-| AB | isoterma | 0 | $nRT_A\ln2 = 693{,}15$ | 693,15 |
-| BC | adiabática | $\tfrac32 nR(T_C - T_B) = -355{,}3$ | $+355{,}3$ | 0 |
-| CD | isobárica | $\tfrac32 nR(T_D - T_C) = -763{,}1$ | $P_C(V_D - V_C) = -508{,}8$ | −1271,9 |
-| DA | isocórica | $\tfrac32 nR(T_A - T_D) = 1118{,}4$ | 0 | 1118,4 |
-
-**Paso 6 — Ítem b: calor en la dilatación.** La dilatación son los tramos AB y BC, y como $Q_{BC} = 0$:
-
-$$Q_{dilat} = Q_{AB} = nRT_A\ln2 = \frac53\cdot600\cdot0{,}6931\ \text{J} = 693{,}15\ \text{J}$$
-
-**Paso 7 — Ítem c: rendimiento.** El calor se absorbe en AB y DA, y se cede en CD:
-
-$$\eta = 1 + \frac{Q_C}{Q_A} = 1 + \frac{Q_{CD}}{Q_{AB} + Q_{DA}} = 1 - \frac{1271{,}9}{693{,}15 + 1118{,}4} = 1 - \frac{1271{,}9}{1811{,}6} = 0{,}3$$
-
-**Paso 8 — Ítem d: aseveraciones.**
-
-- "$U_{CD} > U_{DA}$ porque $c_P > c_V$": **falso**. $\Delta U_{CD} = -763\ \text{J}$ y $\Delta U_{DA} = 1118\ \text{J}$.
-- "$Q_{AB} = 0$": **falso**. Es una isoterma con $Q = W \ne 0$.
-- "$Q_{CD} < 0$ y $Q_{BC} = 0$": **verdadero**. CD es una compresión isobárica (se enfría y se le hace trabajo) y BC es adiabática.
-- "$W_{CICLO} > 0 \Rightarrow Q_{CICLO} < 0$": **falso**. En un ciclo $Q = W$, así que $Q_{CICLO} > 0$.
-- "$W_{AB} = Q_{AB}$": **verdadero**. Isoterma, $\Delta U = 0$.
-- "$U_{AB} > |U_{BC}|$": **falso**. $\Delta U_{AB} = 0 < 355\ \text{J}$.
-- "$\eta_{CARNOT} = 1 - (T_C/T_A)$": **falso**. Este ciclo no es de Carnot (tiene una sola isoterma).
-- "$U_{CICLO} = 0 \Rightarrow Q_{CICLO} = 0$": **falso**. $Q_{CICLO} = W_{CICLO} \ne 0$.
-- "$W_{ADCBA} < 0$": **verdadero**. ABCDA es horario ($W > 0$), así que el ciclo inverso tiene $W < 0$.
-
-</details>
-
-**Respuesta:**
-
-- a) Gráfico P-V de la guía:
-
-![Gráfico P-V del ejercicio 34](img/ej-34-respuesta.png)
-
-- b) $Q = 693{,}15\ \text{J}$ (la guía, redondeando $n = 0{,}2$ mol: 691,54 J)
-- c) $\eta = 0{,}3$
-- d) $Q_{CD} < 0$ y $Q_{BC} = 0$; $W_{AB} = Q_{AB}$; $W_{ADCBA} < 0$
-
-Datos intermedios: $n = 0{,}2$ mol; $T_C = 458\ \text{K}$; $T_D = 152{,}6\ \text{K}$; $P_C = 127\ \text{kPa}$; $Q_{DA} = 1118{,}5\ \text{J}$; $W_{BC} = 355\ \text{J}$; $W_{CD} = -508{,}8\ \text{J}$.
-
-</details>
+Continúa en la [parte 2](practica-2.md) (ejercicios 23 a 34).
