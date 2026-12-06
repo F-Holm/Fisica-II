@@ -2,7 +2,10 @@
 
 Ejercicios de la [Guía de ejercicios de Electrodinámica](Aula%20Virtual/Gu%C3%ADa%20de%20ejercicios%20-%20Electrodin%C3%A1mica.pdf). Los enunciados están copiados textualmente de la guía.
 
-Cada ejercicio tiene un botón **Solución**. Al abrirlo aparece la respuesta y, arriba, un segundo botón **Solución paso a paso** con el desarrollo completo. En el paso a paso primero se obtiene la fórmula en forma simbólica y recién al final se reemplazan los números. En los circuitos con varias mallas a veces conviene ir calculando valores intermedios; cuando se hace, se aclara.
+Cada ejercicio tiene un botón **Solución** con la respuesta. Adentro hay dos niveles de explicación, uno dentro del otro:
+
+- **Solución paso a paso**: la resolución corta, con las fórmulas y las cuentas. Sirve para repasar o para controlar lo que hiciste. En los circuitos con varias mallas a veces conviene ir calculando valores intermedios; cuando se hace, se aclara.
+- **Solución paso a paso desde 0** (dentro del anterior): para alguien que no sabe nada del tema. Arranca con **Qué piden, en palabras** (el enunciado traducido) y **La idea, desde cero** (la teoría necesaria, explicada sobre ese ejercicio), y después resuelve explicando cada paso y deduciendo cada fórmula desde su ley.
 
 Teoría: [resumen del tema](teoria.md). En las figuras, la placa **larga** de cada pila es el borne **positivo**.
 
@@ -39,6 +42,26 @@ $$R' = \rho\ \frac{L'}{A'} = \rho\ \frac{3L}{A/3} = 9\ \rho\ \frac LA = 9R$$
 
 $$R' = 9\cdot6\ \Omega = 54\ \Omega$$
 
+<details>
+<summary>Solución paso a paso desde 0</summary>
+
+**Qué piden, en palabras.**
+
+- Un alambre de largo $L$ y 6 Ω se estira hasta $3L$ sin cambiar su masa.
+- **Qué piden:** su nueva resistencia.
+
+**La idea, desde cero.** La **resistencia** de un cable mide cuánto se opone al paso de la corriente. Crece con el largo (los electrones recorren más camino chocando) y baja con la sección (hay más lugar por donde pasar): $R = \rho\frac{L}{A}$, donde la resistividad $\rho$ depende solo del material. Si se estira sin cambiar la masa, el volumen $LA$ queda igual: al alargarse, se adelgaza.
+
+**Resolución explicada.**
+
+**Paso 1 — Nueva sección.** $LA = 3L\cdot A'$, entonces $A' = \frac A3$.
+
+**Paso 2 — Nueva resistencia.** $R' = \rho\frac{3L}{A/3} = 9\rho\frac LA = 9R$. El largo triplica la resistencia y la sección, tres veces más chica, la vuelve a triplicar.
+
+**Paso 3 — Valor.** $R' = 9\cdot6\ \Omega = 54\ \Omega$.
+
+</details>
+
 </details>
 
 **Respuesta:** $R' = 54\ \Omega$
@@ -70,6 +93,26 @@ $$\Delta T = \frac{1}{\alpha}\left(\frac{R}{R_0} - 1\right)$$
 $$R_0 = 1{,}7\times10^{-8}\cdot\frac{500}{10^{-6}}\ \Omega = 8{,}5\ \Omega$$
 
 $$\Delta T = \frac{1}{3{,}9\times10^{-3}}\left(\frac{10{,}2}{8{,}5} - 1\right)\ ^\circ\text{C} = \frac{0{,}2}{3{,}9\times10^{-3}}\ ^\circ\text{C} \approx 51\ ^\circ\text{C}$$
+
+<details>
+<summary>Solución paso a paso desde 0</summary>
+
+**Qué piden, en palabras.**
+
+- Un bobinado de cobre de 1 mm² de sección, 5000 vueltas de 10 cm cada una. A 20 °C, $\rho = 1{,}7\times10^{-8}$ Ω m. Después de funcionar, su resistencia sube a 10,2 Ω.
+- **Qué piden:** cuánto subió la temperatura, con $\alpha = 3{,}9\times10^{-3}$ /°C.
+
+**La idea, desde cero.** La resistencia de un cable es $R = \rho\frac{L}{A}$. En los metales, al calentarse los átomos vibran más y los electrones chocan más: la resistencia sube, aproximadamente en forma lineal, $R = R_0(1 + \alpha\Delta T)$. El coeficiente $\alpha$ dice qué fracción aumenta por cada grado.
+
+**Resolución explicada.**
+
+**Paso 1 — Largo del alambre.** Desenrollado, mide $5000\cdot0{,}1 = 500$ m.
+
+**Paso 2 — Resistencia a 20 °C.** $R_0 = 1{,}7\times10^{-8}\cdot\frac{500}{10^{-6}}\ \Omega = 8{,}5\ \Omega$.
+
+**Paso 3 — Aumento.** $\frac{R}{R_0} = \frac{10{,}2}{8{,}5} = 1{,}2$: subió un 20 %. Entonces $\alpha\Delta T = 0{,}2$ y $\Delta T = \frac{0{,}2}{3{,}9\times10^{-3}}\ °\text{C} \approx 51\ °\text{C}$.
+
+</details>
 
 </details>
 
@@ -116,6 +159,30 @@ $$V_{R1} = 8\ \text{V} \qquad V_{R2} = 20\ \text{V} \qquad V_{R3} = 30\ \text{V}
 $$P_{R1} = 4\cdot4 = 16\ \text{W} \qquad P_{R2} = 10\cdot4 = 40\ \text{W} \qquad P_{R3} = 15\cdot4 = 60\ \text{W}$$
 
 $$P_{fuente} = 58\ \text{V}\cdot2\ \text{A} = 116\ \text{W} = P_{R1} + P_{R2} + P_{R3} = R_{eq}\ i^2$$
+
+<details>
+<summary>Solución paso a paso desde 0</summary>
+
+**Qué piden, en palabras.**
+
+- Tres resistencias (4, 10 y 15 Ω) conectadas una detrás de otra a 58 V.
+- **Qué piden:** la resistencia equivalente, la corriente y la tensión de cada una, su potencia, y comparar la potencia de la fuente con la disipada.
+
+**La idea, desde cero.** La **ley de Ohm** dice que la tensión sobre una resistencia es proporcional a la corriente que la atraviesa: $V = RI$. Si hay un solo camino (**serie**), la carga no se acumula en ningún lado y la misma corriente pasa por todas; las tensiones se suman, así que $R_{eq} = R_1 + R_2 + R_3$. La **potencia** que disipa una resistencia es la energía por segundo que pierden las cargas al atravesarla: $P = VI = RI^2$.
+
+**Resolución explicada.**
+
+**Paso 1 — Equivalente (ítem a).** $R_{eq} = 4 + 10 + 15 = 29\ \Omega$.
+
+**Paso 2 — Corriente (ítem b).** $I = \frac{58}{29} = 2$ A, la misma en las tres.
+
+**Paso 3 — Tensiones (ítem c).** $V = RI$: 8, 20 y 30 V. Suman 58 V: toda la tensión de la fuente se reparte entre ellas.
+
+**Paso 4 — Potencias (ítem d).** $P = RI^2$: 16, 40 y 60 W.
+
+**Paso 5 — Balance (ítem e).** La fuente entrega $VI = 116$ W, que es la suma de las tres: la energía se conserva.
+
+</details>
 
 </details>
 
@@ -173,6 +240,30 @@ $$R_1 = \frac{133 - 50}{0{,}2667}\ \Omega - 100\ \Omega = 311{,}25\ \Omega - 100
 
 $$P = 133\cdot0{,}2667\ \text{W} = 35{,}5\ \text{W} \qquad V_A - V_B = 50 + 0{,}2667\cdot100 = 76{,}67\ \text{V}$$
 
+<details>
+<summary>Solución paso a paso desde 0</summary>
+
+**Qué piden, en palabras.**
+
+- Un circuito con una pila de 133 V, $R_1$ (desconocida), $R_2 = 750$ Ω y $R_3 = 250$ Ω en paralelo, y $R_4 = 100$ Ω. $R_3$ disipa 10 W.
+- **a)** $R_1$. **b)** La potencia total. **c)** $V_A - V_B$.
+
+**La idea, desde cero.** Dos resistencias en **paralelo** comparten los dos extremos: tienen la misma tensión, y la corriente se reparte entre ellas. Su equivalente es $\frac{1}{R_{eq}} = \frac{1}{R_2} + \frac{1}{R_3}$ (las corrientes $\frac{V}{R}$ se suman). La potencia de una resistencia se puede escribir $P = \frac{V^2}{R}$. La **ley de mallas** (Kirchhoff) dice que, recorriendo un camino cerrado, lo que sube la tensión en las pilas es lo que cae en las resistencias.
+
+**Resolución explicada.**
+
+**Paso 1 — Tensión del paralelo.** Con la potencia de $R_3$: $V_{23} = \sqrt{P_3R_3} = \sqrt{2500} = 50$ V.
+
+**Paso 2 — Corriente.** $R_{23} = \frac{750\cdot250}{1000} = 187{,}5$ Ω, así que $I = \frac{50}{187{,}5} = 0{,}267$ A. Es la corriente de todo el circuito.
+
+**Paso 3 — $R_1$ (ítem a).** Malla: $133 = IR_1 + 50 + IR_4$. Entonces $R_1 = \frac{133 - 50}{0{,}267} - 100 = 211$ Ω.
+
+**Paso 4 — Potencia (ítem b).** $P = VI = 133\cdot0{,}267 = 35{,}5$ W.
+
+**Paso 5 — Ítem c.** Entre A y B están $R_4$ y el paralelo: $V_A - V_B = 50 + 0{,}267\cdot100 = 76{,}7$ V.
+
+</details>
+
 </details>
 
 **Respuesta:** a) $R_1 = 211\ \Omega$; b) 35,5 W; c) $V_A - V_B = 76{,}67$ V
@@ -220,6 +311,30 @@ $$P_R = I_R^2R = 0{,}01\cdot25 = 0{,}25\ \text{W} \qquad P_{total} = 2\cdot0{,}4
 **Paso 6 — Tensión de la fuente.** La fuente entrega $P = V\ I_{20}$:
 
 $$V = \frac{1{,}65\ \text{W}}{0{,}15\ \text{A}} = 11\ \text{V}$$
+
+<details>
+<summary>Solución paso a paso desde 0</summary>
+
+**Qué piden, en palabras.**
+
+- Un circuito con dos resistencias de 20 Ω (cada una disipa 0,45 W), una de 100 Ω (0,25 W) y dos resistencias $R$ iguales.
+- **Qué piden:** $R$, la potencia de cada $R$, la potencia de la fuente y su tensión.
+
+**La idea, desde cero.** Sabiendo la potencia de una resistencia se obtiene su corriente, con $P = RI^2$. La **ley de nodos** (Kirchhoff) dice que la corriente que entra a un nodo es la que sale, porque la carga no se acumula. Dos caminos entre los mismos dos nodos tienen la misma tensión. La fuente entrega toda la potencia que disipan las resistencias.
+
+**Resolución explicada.**
+
+**Paso 1 — Corrientes conocidas.** Por cada 20 Ω, $I = \sqrt{\frac{0{,}45}{20}} = 0{,}15$ A. Por la de 100 Ω, $I = \sqrt{\frac{0{,}25}{100}} = 0{,}05$ A, y su tensión es 5 V.
+
+**Paso 2 — Nodos.** Al nodo de arriba llegan 0,15 A; se van 0,05 por la de 100 Ω y quedan 0,10 A para las $R$.
+
+**Paso 3 — Mismos extremos.** Las dos $R$ en serie y la de 100 Ω unen los mismos dos nodos: $2R\cdot0{,}10 = 5$, así que $R = 25$ Ω.
+
+**Paso 4 — Potencias.** Cada $R$: $25\cdot0{,}01 = 0{,}25$ W. Total: $0{,}9 + 0{,}25 + 0{,}5 = 1{,}65$ W, que es lo que entrega la fuente.
+
+**Paso 5 — Tensión de la fuente.** Por ella pasan 0,15 A: $V = \frac{P}{I} = \frac{1{,}65}{0{,}15} = 11$ V.
+
+</details>
 
 </details>
 
@@ -281,6 +396,30 @@ $$P_1 = 0{,}271\ \text{W} \quad P_2 = 0{,}813\ \text{W} \quad P_3 = 2{,}08\ \tex
 
 $$P_{pila} = V\ i = 50\cdot0{,}380\ \text{W} = 19\ \text{W}\quad(\text{igual a la suma de las disipadas})$$
 
+<details>
+<summary>Solución paso a paso desde 0</summary>
+
+**Qué piden, en palabras.**
+
+- Un circuito de 50 V con $R_1 = 30$ Ω y $R_2 = 10$ Ω en paralelo, después $R_3 = 40$ Ω y $R_4 = 60$ Ω en paralelo, y después $R_5 = 100$ Ω.
+- **Qué piden:** resistencia equivalente, corriente total, corriente, tensión y potencia de cada resistencia, y potencia de la batería.
+
+**La idea, desde cero.** Se reduce el circuito por partes. En **serie** (un solo camino) las resistencias se suman. En **paralelo** (mismos extremos) tienen la misma tensión y $\frac{1}{R_{eq}} = \sum\frac{1}{R_i}$; para dos, $R_{eq} = \frac{R_aR_b}{R_a + R_b}$. Con la corriente total se vuelve hacia atrás: la tensión de cada bloque es $IR_{bloque}$, y la corriente en cada rama de un paralelo es $\frac{V}{R}$.
+
+**Resolución explicada.**
+
+**Paso 1 — Reducir (ítem a).** $R_{12} = \frac{30\cdot10}{40} = 7{,}5$ Ω, $R_{34} = \frac{40\cdot60}{100} = 24$ Ω, $R_{eq} = 7{,}5 + 24 + 100 = 131{,}5$ Ω.
+
+**Paso 2 — Corriente (ítem b).** $I = \frac{50}{131{,}5} = 0{,}38$ A.
+
+**Paso 3 — Tensiones (ítem d).** $V_{12} = 0{,}38\cdot7{,}5 = 2{,}85$ V, $V_{34} = 9{,}13$ V, $V_5 = 38$ V.
+
+**Paso 4 — Corrientes (ítem c).** En cada paralelo, $\frac{V}{R}$: 0,095 y 0,285 A; 0,228 y 0,152 A. Cada par suma 0,38 A.
+
+**Paso 5 — Potencias (ítems e y f).** $P = VI$ en cada una; la batería entrega $50\cdot0{,}38 = 19$ W, la suma de todas.
+
+</details>
+
 </details>
 
 **Respuesta:**
@@ -327,6 +466,28 @@ $$R_{PS} = \frac{R\cdot R}{R + R} = \frac R2$$
 **Paso 4 — Total.** A → P ($R$), P → S ($R/2$), S → B ($R$), todo en serie:
 
 $$R_{eq} = R + \frac R2 + R = 2{,}5\ R$$
+
+<details>
+<summary>Solución paso a paso desde 0</summary>
+
+**Qué piden, en palabras.**
+
+- Una red de resistencias, todas iguales a $R$, entre A y B.
+- **Qué piden:** la resistencia equivalente.
+
+**La idea, desde cero.** Para reducir una red se marcan los **nodos**: puntos unidos por cable sin resistencia están al mismo potencial y son un solo nodo. Después se mira qué resistencias unen cada par de nodos: si dos unen los mismos dos nodos, están en **paralelo** ($\frac{R}{2}$ para dos iguales); si una sigue a otra sin desvío, están en **serie** (se suman).
+
+**Resolución explicada.**
+
+**Paso 1 — Nodos.** P, después de la primera $R$; Q, la esquina superior derecha; S, toda la línea inferior (sus esquinas están unidas por un cable).
+
+**Paso 2 — Pares.** Entre P y Q hay dos $R$: $\frac R2$. Entre Q y S, otras dos: $\frac R2$. Entre P y S, una $R$.
+
+**Paso 3 — Reducir.** P → Q → S vale $R$ y está en paralelo con la $R$ directa P → S: $\frac R2$.
+
+**Paso 4 — Total.** $R + \frac R2 + R = 2{,}5R$.
+
+</details>
 
 </details>
 
@@ -377,6 +538,30 @@ $$V_B - V_A = X - 0 = \frac45\cdot10\ \text{V} = 8\ \text{V}$$
 
 **Paso 5 — Cortocircuito (ítem b).** B está 8 V por encima de A. Si se los une con un cable, la corriente circula por el cable desde el punto de **mayor** potencial (B) hacia el de **menor** (A).
 
+<details>
+<summary>Solución paso a paso desde 0</summary>
+
+**Qué piden, en palabras.**
+
+- Un circuito con dos pilas de 10 V y resistencias de 2 Ω.
+- **a)** La diferencia de potencial entre A y B. **b)** Hacia dónde iría la corriente si se unen A y B con un cable.
+
+**La idea, desde cero.** El **método de nodos**: se elige un nodo como referencia ($V = 0$) y se escribe el potencial de los otros. Una pila hace que el potencial suba su tensión al ir de su borne negativo al positivo. La corriente por una resistencia va del potencial alto al bajo y vale $\frac{\Delta V}{R}$. En cada nodo, lo que entra es igual a lo que sale (**ley de nodos**). Eso da tantas ecuaciones como potenciales desconocidos.
+
+**Resolución explicada.**
+
+**Paso 1 — Potenciales.** $V_A = 0$. Arriba de la pila izquierda, $V$. El nodo superior central es $X$ (unido a B). El inferior central es $Y$, y arriba de la pila derecha hay $Y + V$.
+
+**Paso 2 — Nodos.** Como todas las $R$ son iguales, se simplifican y quedan las diferencias de potencial. En $X$: $(V - X) + (Y + V - X) = X - Y$. En $Y$: $X - Y = (Y + V - X) + Y$.
+
+**Paso 3 — Resolver.** Sale $Y = \frac V5$ y $X = \frac{4V}{5}$.
+
+**Paso 4 — Ítem a.** $V_B - V_A = \frac45\cdot10 = 8$ V.
+
+**Paso 5 — Ítem b.** Por el cable la corriente va del potencial alto al bajo: de B a A.
+
+</details>
+
 </details>
 
 **Respuesta:** a) $V_{AB} = V_B - V_A = 8$ V; b) circularía desde B hacia A.
@@ -422,6 +607,26 @@ $$V_{R1} = 24\cdot0{,}2 = 4{,}8\ \text{V} \qquad V_{23} = 6\cdot0{,}2 = 1{,}2\ \
 $$R_p = \frac{16\cdot9{,}90}{16 + 9{,}90} = 6{,}116\ \Omega \qquad i_1 = \frac{6}{25 + 6{,}116}\ \text{A} = 0{,}193\ \text{A}$$
 
 $$V_p = 0{,}193\cdot6{,}116 = 1{,}18\ \text{V} \qquad i_2 = \frac{1{,}18}{16} = 0{,}0737\ \text{A}$$
+
+<details>
+<summary>Solución paso a paso desde 0</summary>
+
+**Qué piden, en palabras.**
+
+- Un circuito de 6 V con $R_1 = 24$ Ω en serie con $R_2 = 15$ Ω y $R_3 = 10$ Ω en paralelo. Se miden con dos amperímetros (1 Ω cada uno) y un voltímetro (1 kΩ).
+- **a)** y **b)** Por qué el amperímetro va en serie y el voltímetro en paralelo. **c)** Corrientes y tensiones sin instrumentos. **d)** Lo que marcan los instrumentos.
+
+**La idea, desde cero.** Un **amperímetro** mide la corriente que lo atraviesa, así que tiene que estar en el mismo camino que la resistencia (serie). Un **voltímetro** mide la diferencia de potencial entre sus puntas, así que tiene que tocar los dos extremos de la resistencia (paralelo). Los instrumentos reales tienen resistencia propia y cambian un poco el circuito: el amperímetro agrega una resistencia chica en serie, y el voltímetro una grande en paralelo.
+
+**Resolución explicada.**
+
+**Paso 1 — Ítems a y b.** En serie, la corriente del amperímetro es la de la resistencia. En paralelo, la tensión del voltímetro es la de la resistencia.
+
+**Paso 2 — Sin instrumentos (ítem c).** $R_{23} = \frac{15\cdot10}{25} = 6$ Ω, $I_1 = \frac{6}{30} = 0{,}2$ A. $V_1 = 4{,}8$ V, $V_{23} = 1{,}2$ V, $I_2 = 0{,}08$ A, $I_3 = 0{,}12$ A.
+
+**Paso 3 — Con instrumentos (ítem d).** Se reemplaza cada instrumento por su resistencia: $R_1 + 1 = 25$ Ω, $R_2 + 1 = 16$ Ω, y $R_3$ en paralelo con 1000 Ω da 9,90 Ω. El paralelo vale 6,12 Ω, la corriente 0,193 A, la tensión del paralelo 1,18 V y la corriente de la rama de $R_2$ 0,0737 A. Los instrumentos marcan un poco menos que los valores reales.
+
+</details>
 
 </details>
 
@@ -489,6 +694,37 @@ Por la rama izquierda circulan 667 mA **de A hacia B**, y vuelven 333 mA por cad
 
 $$W = 10^{-6}\ \text{C}\cdot1{,}67\ \text{V} = 1{,}67\ \mu\text{J}$$
 
+<details>
+<summary>Solución paso a paso desde 0</summary>
+
+**Qué piden, en palabras.**
+
+- Un circuito con dos nodos, A y B, unidos por tres ramas. Cada rama tiene resistencias que suman 20 Ω y pilas.
+- **a)** y **b)** Cuántas ecuaciones de mallas y de nodos hacen falta. **c)** La corriente de cada resistencia. **d)** El trabajo para llevar 1 μC de A a B.
+
+**La idea, desde cero.** Las **leyes de Kirchhoff**:
+
+- **nodos**: lo que entra a un nodo sale, porque la carga se conserva;
+- **mallas**: en un camino cerrado lo que suben las pilas cae en las resistencias, porque la energía se conserva.
+
+Con $N$ nodos y $B$ ramas hay $N - 1$ ecuaciones de nodos independientes y $B - N + 1$ de mallas. Cuando solo hay dos nodos conviene el **método del nodo**: se escribe la corriente de cada rama en función de $V_A - V_B$ y se suman.
+
+**Resolución explicada.**
+
+**Paso 1 — Contar (ítems a y b).** 2 nodos y 3 ramas: 1 ecuación de nodos y 2 de mallas.
+
+**Paso 2 — fem de cada rama, yendo de B a A.** Izquierda: $-15$ V (cruza $V_1$ del + al −). Central: $+10 - 5 = +5$ V. Derecha: $+5$ V.
+
+**Paso 3 — Corriente de cada rama.** Yendo de B a A el potencial sube $\mathcal E_k$ y baja $R_ki_k$: $i_k = \frac{\mathcal E_k - V_{AB}}{R_k}$.
+
+**Paso 4 — Nodo A.** La suma de las tres es cero. Como las tres $R$ son iguales, $V_{AB}$ es el promedio de las fem: $\frac{-15 + 5 + 5}{3} = -1{,}67$ V.
+
+**Paso 5 — Corrientes (ítem c).** Izquierda: $\frac{-15 + 1{,}67}{20} = -0{,}667$ A (va de A a B). Las otras dos: $\frac{5 + 1{,}67}{20} = 0{,}333$ A cada una.
+
+**Paso 6 — Trabajo (ítem d).** $W = q(V_B - V_A) = 10^{-6}\cdot1{,}67$ J $= 1{,}67$ μJ.
+
+</details>
+
 </details>
 
 **Respuesta:**
@@ -554,6 +790,34 @@ $$Q = C\ (V_A - V_B) = 3\ \mu\text{F}\cdot9{,}5\ \text{V} = 28{,}5\ \mu\text{C}$
 
 $$\tau = RC \approx 40\times10^3\cdot3\times10^{-6}\ \text{s} = 0{,}12\ \text{s} \qquad t \approx 5\tau \approx 0{,}6\ \text{s}$$
 
+<details>
+<summary>Solución paso a paso desde 0</summary>
+
+**Qué piden, en palabras.**
+
+- Un circuito con pilas de 20 V, $V_2$ y 10 V, varias resistencias, y una rama con un capacitor de 3 μF y 40 kΩ. La de 5 Ω disipa 0,05 W cuando todo se estabiliza.
+- **Qué piden:** $V_2$, la potencia de la de 120 Ω, $V_A - V_B$, la carga del capacitor y cuánto tarda en estabilizarse.
+
+**La idea, desde cero.** Un **capacitor** son dos placas separadas por un aislante: al principio deja pasar corriente mientras se carga, pero cuando termina de cargarse (**régimen estacionario**) la corriente por su rama es cero, como un cable cortado. Su carga es $Q = CV$, con $V$ la tensión entre sus placas. La carga y descarga sigue una exponencial con **constante de tiempo** $\tau = RC$; después de unos $5\tau$ se considera terminada.
+
+**Resolución explicada.**
+
+**Paso 1 — Sacar la rama del capacitor.** Sin corriente ahí, quedan dos mallas: la izquierda (20 V, 10 Ω, $V_2$, 120 Ω) y la derecha ($V_2$, 170 Ω, 5 Ω, 10 V).
+
+**Paso 2 — Corriente de la derecha.** $I = \sqrt{\frac{0{,}05}{5}} = 0{,}1$ A.
+
+**Paso 3 — $V_2$ (ítem a).** Ley de mallas: las pilas suman lo que caen las resistencias, $V_2 + 10 = 0{,}1\cdot175$, así que $V_2 = 7{,}5$ V.
+
+**Paso 4 — Malla izquierda (ítem b).** $I = \frac{20 + 7{,}5}{130} = 0{,}2115$ A, y $P_{120} = 120\cdot0{,}2115^2 = 5{,}37$ W.
+
+**Paso 5 — $V_A - V_B$ (ítem c).** Yendo de B a A por la pila de 10 V y la de 5 Ω: sube 10 y baja 0,5. Queda 9,5 V.
+
+**Paso 6 — Carga (ítem d).** Por la de 40 kΩ no pasa corriente, así que no tiene caída: el capacitor ve 9,5 V. $Q = 3\ \mu\text{F}\cdot9{,}5\ \text{V} = 28{,}5\ \mu\text{C}$.
+
+**Paso 7 — Tiempo (ítem e).** El capacitor se carga a través de unos 40 kΩ: $\tau \approx 0{,}12$ s y $5\tau \approx 0{,}6$ s.
+
+</details>
+
 </details>
 
 **Respuesta:** a) $V_2 = 7{,}5$ V; b) $P_{120} = 5{,}37$ W; c) $V_A - V_B = 9{,}5$ V; d) $Q_C = 28{,}5\ \mu\text{C}$; e) $t \sim 0{,}6$ s
@@ -593,6 +857,26 @@ La pila entrega $0{,}5 + 0{,}5 = 1$ A por su borne superior (esquina derecha).
 
 $$i_{CC} = 1 - 0{,}25 = 0{,}5 + 0{,}25 = 0{,}75\ \text{A}$$
 
+<details>
+<summary>Solución paso a paso desde 0</summary>
+
+**Qué piden, en palabras.**
+
+- Un circuito con una pila de 15 V, una resistencia de 30 Ω, tres de 20 Ω y un cable (cortocircuito) que une dos esquinas.
+- **Qué piden:** la corriente por ese cable.
+
+**La idea, desde cero.** Un cable sin resistencia hace que sus dos extremos tengan el mismo potencial: son **un solo nodo**. Juntando los nodos se ve qué resistencias quedan en paralelo y cuáles en serie. Después, con la **ley de nodos** (lo que entra sale) se averigua cuánta corriente tiene que pasar por el cable para que cierre la cuenta en cada esquina.
+
+**Resolución explicada.**
+
+**Paso 1 — Nodos.** Las dos esquinas unidas por el cable son el nodo T. La línea inferior es F; el centro, M. La pila, la 30 Ω y la 20 Ω vertical (con las otras dos) van entre T y F.
+
+**Paso 2 — Corrientes.** La 30 Ω tiene 15 V: 0,5 A. Las dos 20 Ω horizontales unen T con M (paralelo, 10 Ω) y siguen por la 20 Ω vertical: $\frac{15}{30} = 0{,}5$ A, repartidos en 0,25 A por cada horizontal.
+
+**Paso 3 — Esquina derecha.** Ahí la pila entrega 1 A. La 20 Ω de la derecha toma 0,25 A; los otros 0,75 A tienen que ir por el cable hacia la izquierda, para alimentar la 30 Ω y la otra 20 Ω.
+
+</details>
+
 </details>
 
 **Respuesta:** $i_{CC} = 0{,}75$ A
@@ -620,6 +904,24 @@ $$i_T = i_1 - i_2 = 5 - 4 = 1\ \text{A}$$
 **Paso 2 — Potencial de A.** Tierra está a 0 V. Se recorre la rama de tierra hasta A, en sentido opuesto a $i_T$. Al atravesar $R_3$ en contra de la corriente, la tensión sube $R_3\ i_T$; la pila $V_3$, con la polaridad de la figura, también suma:
 
 $$V_A = R_3\ i_T + V_3 = 40\cdot1 + 10 = 50\ \text{V}$$
+
+<details>
+<summary>Solución paso a paso desde 0</summary>
+
+**Qué piden, en palabras.**
+
+- Un nodo A al que llega una corriente de 5 A y del que sale otra de 4 A; además, una rama con $R_3 = 40$ Ω y una pila de 10 V que va a tierra.
+- **Qué piden:** la corriente hacia tierra y el potencial de A.
+
+**La idea, desde cero.** La **ley de nodos** dice que la corriente que entra a un nodo es la que sale: la carga no se acumula. **Tierra** es el punto que se toma como potencial cero. Para saber el potencial de A se recorre un camino desde tierra hasta A: al pasar una resistencia en contra de la corriente el potencial sube $RI$, y al pasar una pila del − al + sube su tensión.
+
+**Resolución explicada.**
+
+**Paso 1 — Nodo A.** Entran 5 A y salen 4 A por la otra rama: el que falta, 1 A, va a tierra.
+
+**Paso 2 — Potencial.** Desde tierra hasta A, contra la corriente: $R_3$ suma $40\cdot1 = 40$ V y la pila suma 10 V. $V_A = 50$ V.
+
+</details>
 
 </details>
 
@@ -650,6 +952,28 @@ $$I = \frac{110\ \text{V}}{10 + 12\ \Omega} = 5\ \text{A}$$
 **Paso 3 — Tensión del capacitor.** Es la de la 10 Ω: $V_C = 10\ \Omega\cdot I$.
 
 $$Q = \varepsilon_R C_0\ V_C = 20\cdot25\ \mu\text{F}\cdot50\ \text{V} = 25000\ \mu\text{C}$$
+
+<details>
+<summary>Solución paso a paso desde 0</summary>
+
+**Qué piden, en palabras.**
+
+- Un capacitor de 25 μF al que se le pone un dieléctrico con $\varepsilon_R = 20$, conectado a un circuito con 110 V y resistencias de 10, 30 y 20 Ω.
+- **Qué piden:** su carga cuando todo se estabiliza.
+
+**La idea, desde cero.** Un **dieléctrico** entre las placas de un capacitor se polariza y debilita el campo, así que con la misma tensión entra más carga: la capacidad se multiplica por $\varepsilon_R$. En **régimen estacionario** el capacitor no deja pasar corriente; su tensión es la del tramo del circuito al que está conectado en paralelo. La carga es $Q = CV$.
+
+**Resolución explicada.**
+
+**Paso 1 — Capacidad.** $C = 20\cdot25\ \mu\text{F} = 500\ \mu\text{F}$.
+
+**Paso 2 — Circuito sin el capacitor.** Queda la 10 Ω en serie con el paralelo de 30 y 20 Ω ($\frac{600}{50} = 12$ Ω): $I = \frac{110}{22} = 5$ A.
+
+**Paso 3 — Tensión.** El capacitor está en paralelo con la 10 Ω: $V = 10\cdot5 = 50$ V.
+
+**Paso 4 — Carga.** $Q = 500\ \mu\text{F}\cdot50\ \text{V} = 25000\ \mu\text{C}$.
+
+</details>
 
 </details>
 
@@ -702,6 +1026,30 @@ $$V_C = R_3'\ I_{23}' = V_{par} - R_2\ I_{23}' = 8 - 15\cdot0{,}15 = 5{,}75\ \te
 
 $$Q = C\ V_C = 20\ \mu\text{F}\cdot5{,}75\ \text{V} = 115\ \mu\text{C}$$
 
+<details>
+<summary>Solución paso a paso desde 0</summary>
+
+**Qué piden, en palabras.**
+
+- Un circuito con una pila, $R_1 = 16$ Ω, y dos ramas en paralelo: una con $R_2 = 15$ Ω y $R_3 = 65$ Ω, la otra con $R_4 = 40$ Ω y un amperímetro que marca 0,2 A. Un capacitor de 20 μF une los puntos medios de las dos ramas.
+- **a)** La potencia de $R_1$. **b)** Después de cambiar la pila y $R_3$ (el amperímetro sigue en 0,2 A y por $R_1$ pasan 0,35 A), la carga del capacitor.
+
+**La idea, desde cero.** En estado estacionario el capacitor no lleva corriente: el circuito se resuelve como si no estuviera. Dos ramas en **paralelo** tienen la misma tensión. La corriente que llega a un nodo se reparte entre las ramas (**ley de nodos**). La tensión del capacitor es la diferencia de potencial entre los dos puntos que une, y su carga es $Q = CV$.
+
+**Resolución explicada.**
+
+**Paso 1 — Tensión del paralelo.** La rama derecha lleva 0,2 A por 40 Ω: 8 V. La izquierda tiene la misma tensión.
+
+**Paso 2 — Ítem a.** Por la izquierda pasan $\frac{8}{80} = 0{,}1$ A. Por $R_1$ pasa la suma, 0,3 A: $P = 16\cdot0{,}09 = 1{,}44$ W.
+
+**Paso 3 — Ítem b, nueva corriente.** El paralelo sigue en 8 V (lo dice el amperímetro). Por la izquierda pasan ahora $0{,}35 - 0{,}2 = 0{,}15$ A.
+
+**Paso 4 — Tensión del capacitor.** Un extremo está abajo de $R_4$, al potencial de la línea inferior (el amperímetro no tiene caída). El otro está entre $R_2$ y $R_3$: $8 - 15\cdot0{,}15 = 5{,}75$ V por encima.
+
+**Paso 5 — Carga.** $Q = 20\ \mu\text{F}\cdot5{,}75\ \text{V} = 115\ \mu\text{C}$.
+
+</details>
+
 </details>
 
 **Respuesta:** a) $P_{R1} = 1{,}44$ W; b) $Q = 115\ \mu\text{C}$
@@ -739,6 +1087,28 @@ $$t = \frac{m\ c\ \Delta T}{P_5}$$
 **Paso 5 — Cálculo.**
 
 $$Q = 7\cdot0{,}4\cdot35\ \text{cal} = 98\ \text{cal} = 98\cdot4{,}18\ \text{J} = 409{,}6\ \text{J} \qquad t = \frac{409{,}6}{20}\ \text{s} = 20{,}5\ \text{s}$$
+
+<details>
+<summary>Solución paso a paso desde 0</summary>
+
+**Qué piden, en palabras.**
+
+- Una resistencia de 5 Ω, metida en un recipiente aislado con 7 g de aceite a 25 °C ($c = 0{,}4$ cal/(g °C)), forma parte de un circuito con pilas de 15 y 25 V.
+- **Qué piden:** cuánto tarda en calentar el aceite hasta 60 °C.
+
+**La idea, desde cero.** Una resistencia convierte energía eléctrica en calor (**efecto Joule**) a razón de $P = RI^2$ por segundo. El calor necesario para calentar algo sin que cambie de estado es $Q = mc\Delta T$. Si el recipiente es adiabático, todo el calor va al aceite: $Pt = Q$.
+
+**Resolución explicada.**
+
+**Paso 1 — Desacople.** La pila de 15 V del medio está sola en su rama: fija la tensión entre los dos nodos que une. La malla derecha queda independiente de la izquierda.
+
+**Paso 2 — Corriente.** Malla derecha: $15 + 25 = (15 + 5)I$, así que $I = 2$ A y $P = 5\cdot4 = 20$ W.
+
+**Paso 3 — Calor.** 60 °C está entre la fusión y la ebullición: no hay cambio de estado. $Q = 7\cdot0{,}4\cdot35 = 98$ cal $= 409{,}6$ J.
+
+**Paso 4 — Tiempo.** $t = \frac{409{,}6}{20} = 20{,}5$ s.
+
+</details>
 
 </details>
 
@@ -797,6 +1167,32 @@ $$V_C = 10 - 13\ i_1 = 10 - 6{,}93 = 3{,}07\ \text{V} \qquad U = \tfrac12\ C\ V_
 
 **Paso 7 — Tiempo (ítem d).** Los capacitores se cargan a través de la 40 Ω (más unos pocos ohms del resto): $\tau \approx 40\cdot5\times10^{-6} = 0{,}2$ ms, y $t \approx 5\tau \approx 1$ ms.
 
+<details>
+<summary>Solución paso a paso desde 0</summary>
+
+**Qué piden, en palabras.**
+
+- Un circuito de dos mallas (pilas de 10, 15 y 5 V; resistencias de 12, 13, 25, 20 y 5 Ω) y una rama con 40 Ω y dos capacitores, descargados al principio.
+- **Qué piden:** la corriente de cada resistencia, la potencia de la de 5 Ω, la energía de los capacitores y cuánto tarda en estabilizarse.
+
+**La idea, desde cero.** En **régimen estacionario** los capacitores están cargados y su rama no lleva corriente. Lo que queda se resuelve con **corrientes de malla**: se le asigna una corriente a cada malla; por una rama compartida pasa la diferencia. En cada malla, lo que suben las pilas cae en las resistencias. La energía de un capacitor es $U = \frac12CV^2$, el trabajo hecho para cargarlo.
+
+**Resolución explicada.**
+
+**Paso 1 — Mallas.** $i_1$ horaria en la izquierda, $i_2$ horaria en la derecha. La 25 Ω está en las dos: lleva $i_1 - i_2$.
+
+**Paso 2 — Ecuaciones.** Izquierda: $25 = 50i_1 - 25i_2$. Derecha: $-10 = -25i_1 + 50i_2$.
+
+**Paso 3 — Resolver (ítem a).** $i_2 = \frac{1}{15}$ A $= 66{,}7$ mA, $i_1 = 533$ mA, y por la 25 Ω, 467 mA.
+
+**Paso 4 — Potencia (ítem b).** $P_5 = 5\cdot\left(\frac{1}{15}\right)^2 = 22{,}2$ mW.
+
+**Paso 5 — Capacitores (ítem c).** Los dos van a los mismos puntos: están en paralelo, $C = 5$ μF. La 40 Ω no tiene caída, así que su tensión es la de B respecto de la línea inferior: $10 - 13\cdot0{,}533 = 3{,}07$ V. $U = \frac12\cdot5\ \mu\text{F}\cdot3{,}07^2 = 23{,}5$ μJ.
+
+**Paso 6 — Tiempo (ítem d).** Se cargan a través de unos 40 Ω: $\tau = 40\cdot5\ \mu\text{F} = 0{,}2$ ms, y $5\tau \approx 1$ ms.
+
+</details>
+
 </details>
 
 **Respuesta:**
@@ -831,6 +1227,25 @@ c) En su casa usted tiene conectados al mismo tiempo diversos aparatos eléctric
 $$\frac LS = \frac{R}{\rho} = \frac{V^2}{P\ \rho} = \frac{144}{60\cdot5{,}25\times10^{-8}}\ \text{m}^{-1} = 4{,}57\times10^7\ \text{m}^{-1}$$
 
 **Paso 3 — Ítem c.** Todos los aparatos de una casa reciben la misma tensión (220 V) y funcionan independientemente: están **en paralelo**. "Consumir más" significa más potencia $P = V\ I$; con la misma $V$, la plancha toma **más corriente** (tiene menor resistencia).
+
+<details>
+<summary>Solución paso a paso desde 0</summary>
+
+**Qué piden, en palabras.**
+
+- **a)** Qué le pasa a una lámpara de 12 V conectada a 220 V. **b)** La relación largo/sección del filamento de tungsteno de una lámpara de 12 V y 60 W. **c)** Si los aparatos de una casa están en serie o en paralelo, y si la plancha consume más corriente o más tensión.
+
+**La idea, desde cero.** La potencia de una resistencia es $P = VI = \frac{V^2}{R}$. La resistencia de un filamento es $R = \rho\frac{L}{S}$. En **paralelo** todos los aparatos tienen la misma tensión y funcionan sin depender de los otros; en serie, si uno se apaga, se cortan todos.
+
+**Resolución explicada.**
+
+**Paso 1 — Ítem a.** Con la misma resistencia, la potencia va con $V^2$: $\left(\frac{220}{12}\right)^2 \approx 336$ veces más. El filamento se funde.
+
+**Paso 2 — Ítem b.** $R = \frac{V^2}{P} = \frac{144}{60} = 2{,}4$ Ω. Entonces $\frac LS = \frac{R}{\rho} = \frac{2{,}4}{5{,}25\times10^{-8}} = 4{,}57\times10^7$ m⁻¹.
+
+**Paso 3 — Ítem c.** Todos reciben 220 V y se prenden por separado: paralelo. Con la misma tensión, más potencia es más corriente: la plancha toma más corriente porque tiene menos resistencia.
+
+</details>
 
 </details>
 
@@ -870,6 +1285,30 @@ Es decir, en **paralelo** disipan cuatro veces lo que en serie.
 - "$R$ se duplica si se duplica $I$": **falso**. $R$ depende del material y la geometría.
 - "La corriente mide el número de electrones": **falso** tal como está. Mide la carga que atraviesa una sección **por unidad de tiempo**.
 
+<details>
+<summary>Solución paso a paso desde 0</summary>
+
+**Qué piden, en palabras.**
+
+- Una lista de afirmaciones sobre resistencias, potencia y corriente. La guía marca una como verdadera.
+- **Qué piden:** cuál.
+
+**La idea, desde cero.** Las ideas que se ponen a prueba:
+
+- **Potencia con tensión fija**: $P = \frac{V^2}{R}$. Menos resistencia, más potencia.
+- **Serie**: $R_{eq} = R_1 + R_2$. **Paralelo**: $\frac{1}{R_{eq}} = \frac{1}{R_1} + \frac{1}{R_2}$.
+- **Resistencia**: $R = \rho\frac{L}{A}$, depende del material y la forma, no de la corriente. El área de un círculo va con el radio al cuadrado.
+- **Corriente**: carga por unidad de tiempo, $I = \frac{dq}{dt}$.
+- **Dieléctricos**: siempre $\varepsilon_R \ge 1$.
+
+**Resolución explicada.**
+
+**Paso 1 — Serie contra paralelo.** Dos $R$ en serie: $2R$ y $P = \frac{V^2}{2R}$. En paralelo: $\frac R2$ y $P = \frac{2V^2}{R}$. La relación es 4 a 1, pero el que disipa más es el paralelo.
+
+**Paso 2 — La que marca la guía.** "En serie disipan cuatro veces lo que en paralelo": tiene la relación 4 a 1, pero al revés. Las demás son claramente falsas: el radio a la mitad cuadruplica $R$, $R$ no depende de $I$, y la corriente mide carga por segundo, no cantidad de electrones.
+
+</details>
+
 </details>
 
 **Respuesta (según la guía):** "Dos resistencias iguales en serie con una pila disipan cuatro veces la potencia que disipan conectadas en paralelo a esa pila." Ojo: la relación correcta es al revés: **en paralelo** disipan cuatro veces más que en serie.
@@ -901,6 +1340,30 @@ Del siguiente conjunto de afirmaciones sólo una es verdadera. Indique cuál es
 - "Tres iguales: 3R en serie y R/3 en paralelo": **verdadero**.
 - "Dos pilas en serie entregan más que una de $V_1 + V_2$": **falso**. Son equivalentes.
 - "Nodo con cuatro o más corrientes": **falso**. Basta con tres ramas.
+
+<details>
+<summary>Solución paso a paso desde 0</summary>
+
+**Qué piden, en palabras.**
+
+- Una lista de afirmaciones sobre circuitos. Solo una es verdadera.
+- **Qué piden:** cuál.
+
+**La idea, desde cero.** Las ideas que se ponen a prueba:
+
+- **Serie**: misma corriente, las tensiones se reparten ($V = RI$ en cada una), $R_{eq}$ es la suma.
+- **Paralelo**: misma tensión, $\frac{1}{R_{eq}} = \sum\frac{1}{R_i}$, así que $R_{eq}$ es menor que la menor.
+- **Conductividad**: $\sigma = \frac{1}{\rho}$, y $R = \frac{L}{\sigma A}$.
+- **Pilas en serie**: se suman sus tensiones.
+- **Nodo**: un punto donde se juntan tres o más ramas.
+
+**Resolución explicada.**
+
+**Paso 1 — La verdadera.** Tres $R$ iguales en serie: $R + R + R = 3R$. En paralelo: $\frac{1}{R_{eq}} = \frac3R$, así que $\frac R3$.
+
+**Paso 2 — Las demás.** En serie lo común es la corriente, no la tensión. Doble conductividad da la mitad de resistencia. El paralelo da menos que cada una. Dos pilas en serie equivalen a una de la suma. Para un nodo alcanzan tres ramas.
+
+</details>
 
 </details>
 
