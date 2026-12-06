@@ -2,7 +2,7 @@
 
 [Enunciado original (PDF)](Aula%20Virtual/2021-02-12%20-%202do%20Recuperatorio%201er%20Parcial.pdf) · [Resolución del profesor (PDF)](Aula%20Virtual/2021-02-12%20-%202do%20Recuperatorio%201er%20Parcial%20-%20Resoluci%C3%B3n.pdf) · Temas: circuitos de continua, Gauss y potencial, hilos cargados, conducción del calor.
 
-Cada ejercicio tiene un botón **Solución** con la respuesta y, adentro, un botón **Solución paso a paso**. Los resultados coinciden con la resolución del profesor.
+Cada ejercicio tiene un botón **Solución** con la respuesta y, adentro, un botón **Solución paso a paso** con la resolución corta (fórmulas y cuentas). Dentro de ese está **Solución paso a paso desde 0**, que traduce el enunciado, explica la teoría desde cero y deduce cada fórmula. No hay resolución oficial de este examen en el aula virtual: las soluciones son propias.
 
 Volver al [índice de parciales](README.md).
 
@@ -31,6 +31,28 @@ $$15\ \text{V} = R_1\cdot5\ \text{A} + 2R_1\cdot1\ \text{A} = 7R_1\ \text{A} \qu
 (Equivalentemente: $R_{eq} = R_1 + (1/R_1 + 1/R_1 + 1/2R_1)^{-1} = \tfrac75R_1 = V/I$.)
 
 **Paso 4 — Potencia (ítem b).** $P = VI = 15\cdot5 = 75$ W.
+
+<details>
+<summary>Solución paso a paso desde 0</summary>
+
+**Qué piden, en palabras.**
+
+- Un circuito de 15 V con una $R_1$ en serie con la fuente y, después, tres resistencias ($R_1$, $R_1$ y $R_2 = 2R_1$) entre los mismos dos nodos. Por $R_2$ pasa 1 A (lo marca el amperímetro).
+- **a)** $R_1$. **b)** La potencia de la fuente.
+
+**La idea, desde cero.** Resistencias conectadas entre los mismos dos nodos están en **paralelo**: tienen la misma tensión, y por cada una pasa $\frac{V}{R}$ (**ley de Ohm**). La corriente total es la suma (**ley de nodos**). La **ley de mallas** dice que la tensión de la fuente es la suma de lo que cae en serie. La potencia de la fuente es $P = VI$.
+
+**Resolución explicada.**
+
+**Paso 1 — Tensión del paralelo.** Por $R_2$ pasa 1 A: $V_p = 2R_1\cdot1$.
+
+**Paso 2 — Corrientes.** Cada $R_1$ del paralelo tiene la misma tensión y la mitad de resistencia: lleva el doble, 2 A. Total: $2 + 2 + 1 = 5$ A.
+
+**Paso 3 — Malla (ítem a).** $15 = R_1\cdot5 + 2R_1 = 7R_1$, así que $R_1 = \frac{15}{7} = 2{,}14$ Ω.
+
+**Paso 4 — Potencia (ítem b).** $P = 15\cdot5 = 75$ W.
+
+</details>
 
 </details>
 
@@ -70,6 +92,30 @@ $$V(4R) - V(3R) = -\frac{\rho R^3}{3\varepsilon_0}\left(\frac{1}{3R} - \frac{1}{
 
 $$W = \frac{q\ \rho R^2}{36\varepsilon_0} = 5\times10^{-6}\cdot\frac{48\cdot0{,}375}{36}\ \text{J} = 2{,}5\times10^{-6}\ \text{J}$$
 
+<details>
+<summary>Solución paso a paso desde 0</summary>
+
+**Qué piden, en palabras.**
+
+- Una esfera de radio $R$ con carga uniforme en volumen. A $R/2$ del centro el campo vale 8 V/m.
+- **a)** El campo a $2R$. **b)** El radio, sabiendo que entre $2R$ y $3R$ hay 1 V de diferencia. **c)** El trabajo del campo al llevar 5 μC de $3R$ a $4R$.
+
+**La idea, desde cero.** La **ley de Gauss**: el flujo por una superficie cerrada es $\frac{Q_{enc}}{\varepsilon_0}$. Por simetría el campo es radial, y sobre una esfera concéntrica el flujo es $E\cdot4\pi r^2$. Adentro se encierra solo una parte de la carga (la del volumen $\frac43\pi r^3$); afuera, toda. La diferencia de potencial es $\Delta V = -\int E\ dr$ y el trabajo del campo $W = -q\Delta V$.
+
+**Resolución explicada.**
+
+**Paso 1 — Campo adentro.** $Q_{enc} = \rho\frac43\pi r^3$: $E\cdot4\pi r^2 = \frac{\rho\frac43\pi r^3}{\varepsilon_0}$, de donde $E = \frac{\rho r}{3\varepsilon_0}$. Crece con $r$.
+
+**Paso 2 — Campo afuera.** Se encierra toda: $E = \frac{\rho R^3}{3\varepsilon_0r^2}$. Cae como $\frac{1}{r^2}$.
+
+**Paso 3 — Ítem a.** En $R/2$: $\frac{\rho R}{6\varepsilon_0} = 8$, así que $\frac{\rho R}{\varepsilon_0} = 48$ V/m. En $2R$: $\frac{\rho R}{12\varepsilon_0} = 4$ V/m.
+
+**Paso 4 — Ítem b.** Integrando el campo de afuera entre $2R$ y $3R$: $\frac{\rho R^3}{3\varepsilon_0}\left(\frac{1}{2R} - \frac{1}{3R}\right) = \frac{\rho R}{\varepsilon_0}\cdot\frac{R}{18}$. Igualando a 1 V: $R = \frac{18}{48} = 0{,}375$ m.
+
+**Paso 5 — Ítem c.** Entre $3R$ y $4R$ el potencial baja $\frac{\rho R^2}{36\varepsilon_0} = \frac{48\cdot0{,}375}{36} = 0{,}5$ V. $W = -q\Delta V = 5\times10^{-6}\cdot0{,}5 = 2{,}5$ μJ.
+
+</details>
+
 </details>
 
 **Respuesta:** a) $E(2R) = 4$ V/m; b) $R = 37{,}5$ cm; c) $W = 2{,}5\ \mu\text{J}$
@@ -104,6 +150,30 @@ $$\vec E_2 = k\lambda_2\left[\frac{1}{x_3 - x_5} - \frac{1}{x_4 - x_5}\right]\ (
 **Paso 4 — Total y fuerza.**
 
 $$\vec E = 12{,}62\times10^5\ \tfrac{\text{N}}{\text{C}}\ \hat\imath \qquad \vec F = q\vec E = -6\times10^{-6}\cdot12{,}62\times10^5\ \text{N}\ \hat\imath = -7{,}57\ \text{N}\ \hat\imath$$
+
+<details>
+<summary>Solución paso a paso desde 0</summary>
+
+**Qué piden, en palabras.**
+
+- Dos hilos sobre el eje $x$: uno de 2 a 6 cm con $\lambda_1 = 5$ μC/m y otro de 13 a 19 cm con $\lambda_2 = -3$ μC/m.
+- **a)** El campo en $x = 9$ cm, entre los dos. **b)** La fuerza sobre una carga de $-6$ μC ahí.
+
+**La idea, desde cero.** Se parte cada hilo en pedacitos $dq = \lambda\ dx'$, y cada uno da un campo $\frac{k\ dq}{(x - x')^2}$ sobre el eje. Un hilo positivo empuja alejándose; uno negativo atrae hacia él. Por **superposición**, se suman los dos. La fuerza es $q\vec E$.
+
+**Resolución explicada.**
+
+**Paso 1 — Campo de un hilo en su eje.** Integrando, $E = k\lambda\left[\frac{1}{d_{cerca}} - \frac{1}{d_{lejos}}\right]$, donde $d$ son las distancias a los extremos.
+
+**Paso 2 — Hilo 1.** Extremos a 3 y 7 cm: $45000\left(\frac{1}{0{,}03} - \frac{1}{0{,}07}\right) = 8{,}57\times10^5$ N/C. Es positivo y está a la izquierda: empuja hacia $+x$.
+
+**Paso 3 — Hilo 2.** Extremos a 4 y 10 cm: $27000\left(\frac{1}{0{,}04} - \frac{1}{0{,}10}\right) = 4{,}05\times10^5$ N/C. Es negativo y está a la derecha: atrae hacia $+x$.
+
+**Paso 4 — Total (ítem a).** Los dos van hacia $+x$: $12{,}62\times10^5$ N/C.
+
+**Paso 5 — Fuerza (ítem b).** $F = -6\times10^{-6}\cdot12{,}62\times10^5 = -7{,}57$ N: la carga negativa va contra el campo.
+
+</details>
 
 </details>
 
@@ -142,6 +212,30 @@ $$R_1 = \frac{0{,}33}{320\cdot6{,}158\times10^{-4}} = 1{,}6748\ \tfrac{^\circ\te
 $$R_{eq} = 4{,}9653\ \tfrac{^\circ\text{C}}{\text{W}} \qquad I = \frac{82}{4{,}9653}\ \text{W} = 16{,}51\ \text{W} \qquad T = 85 - 16{,}51\cdot1{,}6239 = 58{,}18\ ^\circ\text{C}$$
 
 $$R'_3 = \frac{4{,}9653}{0{,}9} - 3{,}3414 = 2{,}1756\ \tfrac{^\circ\text{C}}{\text{W}} \qquad k'_3 = \frac{0{,}51}{2{,}1756\cdot6{,}158\times10^{-4}} = 380{,}7\ \tfrac{\text{W}}{\text{m}\ ^\circ\text{C}}$$
+
+<details>
+<summary>Solución paso a paso desde 0</summary>
+
+**Qué piden, en palabras.**
+
+- Tres barras de 1,4 cm de radio (33, 39 y 51 cm; conductividades 320, 380 y 510 W/(m °C)) una tras otra entre 3 °C y 85 °C, aisladas por los costados.
+- **a)** La temperatura de la unión entre las barras 2 y 3. **b)** La conductividad de la barra 3 para que el calor baje al 90 %.
+
+**La idea, desde cero.** Por **conducción**, el calor por segundo que atraviesa una barra es $I = \frac{kA\Delta T}{L}$ (**ley de Fourier**). Se parece a la ley de Ohm, con **resistencia térmica** $R = \frac{L}{kA}$. Barras en **serie** llevan el mismo calor y sus resistencias se suman. La caída de temperatura en cada barra es $RI$, como una caída de tensión.
+
+**Resolución explicada.**
+
+**Paso 1 — Resistencias.** $A = \pi\cdot0{,}014^2 = 6{,}158\times10^{-4}$ m². $R_1 = 1{,}675$, $R_2 = 1{,}667$ y $R_3 = 1{,}624$ °C/W; total 4,965 °C/W.
+
+**Paso 2 — Calor.** $I = \frac{82}{4{,}965} = 16{,}51$ W.
+
+**Paso 3 — Unión 2-3 (ítem a).** Del foco caliente a esa unión solo está la barra 3: la temperatura baja $16{,}51\cdot1{,}624 = 26{,}8$ °C. $T = 58{,}2$ °C.
+
+**Paso 4 — Ítem b.** Con el mismo salto, el 90 % del calor pide una resistencia total $\frac{4{,}965}{0{,}9} = 5{,}517$ °C/W. La barra 3 tiene que valer $5{,}517 - 3{,}341 = 2{,}176$ °C/W.
+
+**Paso 5 — Conductividad.** $k_3 = \frac{L_3}{R_3A} = \frac{0{,}51}{2{,}176\cdot6{,}158\times10^{-4}} = 380{,}7$ W/(m °C). Es posible porque la resistencia pedida da positiva.
+
+</details>
 
 </details>
 

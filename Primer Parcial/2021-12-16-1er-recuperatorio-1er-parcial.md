@@ -2,7 +2,7 @@
 
 [Enunciado original (PDF)](Aula%20Virtual/2021-12-16%20-%201er%20Recuperatorio%201er%20Parcial.pdf) · [Resolución del profesor (PDF)](Aula%20Virtual/2021-12-16%20-%201er%20Recuperatorio%201er%20Parcial%20-%20Resoluci%C3%B3n.pdf) · Temas: circuitos con capacitores y efecto Joule, Carnot, anillo cargado, Gauss en cilindros, hilo cargado.
 
-Cada ejercicio tiene un botón **Solución** con la respuesta y, adentro, un botón **Solución paso a paso**. Los resultados coinciden con la resolución del profesor.
+Cada ejercicio tiene un botón **Solución** con la respuesta y, adentro, un botón **Solución paso a paso** con la resolución corta (fórmulas y cuentas). Dentro de ese está **Solución paso a paso desde 0**, que traduce el enunciado, explica la teoría desde cero y deduce cada fórmula. No hay resolución oficial de este examen en el aula virtual: las soluciones son propias.
 
 Volver al [índice de parciales](README.md).
 
@@ -52,6 +52,30 @@ $$R = \frac{V_p}{I_3} = \frac{1\ \text{V}}{1/3\ \text{A}} = 3\ \Omega$$
 
 $$Q = P\ t = 1875{,}6\ \text{cal} = m\ c\ \Delta T \quad\Rightarrow\quad \Delta T = \frac{1875{,}6}{50\cdot1}\ ^\circ\text{C} = 37{,}5\ ^\circ\text{C}$$
 
+<details>
+<summary>Solución paso a paso desde 0</summary>
+
+**Qué piden, en palabras.**
+
+- El circuito de 15 V con una 6 Ω, un grupo de tres resistencias en paralelo (1 Ω con amperímetro, 2 Ω y 1 Ω) y una rama con $R$, todo en estado estacionario.
+- **a)** La carga de un capacitor de 200 μF puesto en serie con $R$. **b)** Con el capacitor en serie con la 2 Ω y el amperímetro marcando 1 A, el valor de $R$. **c)** Cuánto se calientan 50 g de agua en 4 minutos con la 6 Ω sumergida.
+
+**La idea, desde cero.** En **régimen estacionario** un capacitor está cargado y no deja pasar corriente: su rama es como un cable cortado. Su carga es $Q = CV$. En **paralelo**, todas las ramas tienen la misma tensión. Una resistencia convierte energía en calor a razón de $P = RI^2$ (**efecto Joule**), y el calor que sube la temperatura del agua es $Q = mc\Delta T$.
+
+**Resolución explicada.**
+
+**Paso 1 — Ítem a, circuito.** Sin corriente por la rama de $R$, queda la 6 Ω en serie con el grupo (0,4 Ω): $I = \frac{15}{6{,}4} = 2{,}34$ A.
+
+**Paso 2 — Tensión del capacitor.** $R$ no lleva corriente, así que no tiene caída: el capacitor ve la tensión del grupo, $0{,}4\cdot2{,}34 = 0{,}9375$ V. $Q = 200\ \mu\text{F}\cdot0{,}9375\ \text{V} = 187{,}5$ μC.
+
+**Paso 3 — Ítem b.** Sin la rama de 2 Ω, quedan las dos de 1 Ω. El amperímetro marca 1 A: la tensión del grupo es 1 V, y por la otra 1 Ω también pasa 1 A.
+
+**Paso 4 — Malla.** La 6 Ω se queda con 14 V: lleva $\frac73$ A. Por $R$ pasa lo que no va al grupo: $\frac73 - 2 = \frac13$ A, con 1 V. $R = 3$ Ω.
+
+**Paso 5 — Ítem c.** $P = 6\cdot\left(\frac73\right)^2 = 32{,}7$ W. En 240 s: 7840 J $= 1875{,}6$ cal. $\Delta T = \frac{1875{,}6}{50\cdot1} = 37{,}5$ °C.
+
+</details>
+
 </details>
 
 **Respuesta:** a) $Q = 187{,}5\ \mu\text{C}$; b) $R = 3\ \Omega$; c) $\Delta T = 37{,}5\ ^\circ\text{C}$
@@ -81,6 +105,30 @@ $$\frac{Q_C}{Q_A} = -\frac{T_2}{T_1} \quad\Rightarrow\quad Q_C = -80\cdot\frac{2
 **Paso 2 — Máquina real (ítem b).** $\varepsilon_{CAR} = 1 - 273/373 = 0{,}268$ y $\varepsilon_R = 0{,}134$:
 
 $$Q_A = \frac{W}{\varepsilon_R} = \frac{15}{0{,}134}\ \text{J} = 111{,}9\ \text{J} \qquad Q_C = W - Q_A = -96{,}9\ \text{J}$$
+
+<details>
+<summary>Solución paso a paso desde 0</summary>
+
+**Qué piden, en palabras.**
+
+- Una máquina de Carnot entre 0 °C y 100 °C.
+- **a)** Si absorbe 80 J por ciclo, cuánto calor cede y cuánto trabajo hace. **b)** Una máquina real con la mitad de rendimiento que hace 15 J por ciclo: cuánto calor cede.
+
+**La idea, desde cero.** Una **máquina térmica** toma calor $Q_A$ de un foco caliente, convierte una parte en trabajo $W$ y tira el resto $Q_C$ a un foco frío. Por el primer principio, en un ciclo completo $W = Q_A + Q_C$ (con $Q_C$ negativo porque sale). El **rendimiento** es $\eta = \frac{W}{Q_A}$. La de **Carnot** es la mejor posible entre dos temperaturas, y para ella $\frac{\lvert Q_C\rvert}{Q_A} = \frac{T_C}{T_A}$, con temperaturas en kelvin.
+
+**Resolución explicada.**
+
+**Deducción de $\frac{\lvert Q_C\rvert}{Q_A} = \frac{T_C}{T_A}$** (atajo). En el ciclo de Carnot el calor se intercambia solo en las dos isotermas. En una isoterma de gas ideal $Q = nRT\ln\frac{V_f}{V_i}$, y las dos adiabáticas hacen que las relaciones de volumen de las dos isotermas sean iguales. Al dividir, queda solo el cociente de temperaturas.
+
+**Paso 1 — Kelvin.** $T_A = 373$ K, $T_C = 273$ K.
+
+**Paso 2 — Ítem a.** $\lvert Q_C\rvert = 80\cdot\frac{273}{373} = 58{,}55$ J cedidos. $W = 80 - 58{,}55 = 21{,}45$ J.
+
+**Paso 3 — Rendimientos.** Carnot: $1 - \frac{273}{373} = 0{,}268$. La real: la mitad, 0,134.
+
+**Paso 4 — Ítem b.** $Q_A = \frac{15}{0{,}134} = 111{,}9$ J. Cede $111{,}9 - 15 = 96{,}9$ J.
+
+</details>
 
 </details>
 
@@ -112,6 +160,28 @@ $$\frac{2k}{R}|\lambda_2 - \lambda_1| = \frac{2k\lambda_1}{R} \quad\Rightarrow\q
 
 Dos soluciones: $\lambda_2 = 2\lambda_1$ o $\lambda_2 = 0$.
 
+<details>
+<summary>Solución paso a paso desde 0</summary>
+
+**Qué piden, en palabras.**
+
+- Un anillo de radio $R$: una mitad con $\lambda_1 = 7$ μC/m y la otra con $\lambda_2$ desconocida. El campo en el centro vale $\frac{2k\lambda_1}{R}$.
+- **Qué piden:** los valores posibles de $\lambda_2$.
+
+**La idea, desde cero.** El campo de una semicircunferencia uniforme en su centro se obtiene sumando sus pedacitos, todos a distancia $R$. Las componentes a lo largo del diámetro se cancelan de a pares y queda la perpendicular. Por **superposición**, el campo del anillo es la suma del de cada mitad. Como se conoce solo el módulo, puede haber dos soluciones.
+
+**Resolución explicada.**
+
+**Deducción del campo de la semicircunferencia** (atajo: $\frac{2k\lambda}{R}$). Cada pedacito $\lambda R\ d\phi$ da $\frac{k\lambda\ d\phi}{R}$; la componente que no se cancela lleva $\mathrm{sen}\ \phi$. $\int_0^\pi\mathrm{sen}\ \phi\ d\phi = 2$, así que $E = \frac{2k\lambda}{R}$, alejándose de la mitad si es positiva.
+
+**Paso 1 — Superposición.** La mitad de arriba empuja hacia abajo y la de abajo hacia arriba: $E = \frac{2k}{R}(\lambda_2 - \lambda_1)$, a lo largo del eje vertical.
+
+**Paso 2 — Condición.** $\lvert\lambda_2 - \lambda_1\rvert = \lambda_1$: o $\lambda_2 - \lambda_1 = \lambda_1$, o $\lambda_2 - \lambda_1 = -\lambda_1$.
+
+**Paso 3 — Soluciones.** $\lambda_2 = 14$ μC/m (el campo apunta hacia arriba) o $\lambda_2 = 0$ (solo cuenta la mitad de arriba).
+
+</details>
+
 </details>
 
 **Respuesta:** $\lambda_2 = 14\ \mu\text{C}$/m o $\lambda_2 = 0$
@@ -137,6 +207,26 @@ En una primera experiencia, se dispone de un cilindro muy largo de radio 8 cm, q
 $$W = q\ [V(11\ \text{cm}) - V(10\ \text{cm})] = 0$$
 
 Los datos de la primera experiencia sirven para hallar $\sigma$ (y el campo **afuera**), pero no se necesitan para la pregunta.
+
+<details>
+<summary>Solución paso a paso desde 0</summary>
+
+**Qué piden, en palabras.**
+
+- Un primer cilindro con carga uniforme en volumen y un segundo cilindro, de 12 cm de radio, con carga solo en su superficie. Los dos son muy largos.
+- **Qué piden:** el trabajo externo para llevar 5 μC desde 10 cm hasta 11 cm del eje del segundo cilindro.
+
+**La idea, desde cero.** La **ley de Gauss**: el flujo por una superficie cerrada es la carga encerrada sobre $\varepsilon_0$. Con simetría cilíndrica, sobre un cilindro coaxial el flujo es $E\cdot2\pi rh$. Si no se encierra carga, el campo es cero. Sin campo, el potencial no cambia, y el trabajo para mover una carga, $W = q\Delta V$, es cero.
+
+**Resolución explicada.**
+
+**Paso 1 — Adentro del segundo cilindro.** Toda la carga está en $r = 12$ cm. Un cilindro gaussiano de radio menor no encierra nada: $E\cdot2\pi rh = 0$, así que $E = 0$.
+
+**Paso 2 — Trabajo.** 10 y 11 cm están adentro. Con potencial constante, $W = 0$.
+
+**Paso 3 — Datos de más.** La primera experiencia permitiría hallar $\sigma$ y el campo afuera, pero la pregunta es adentro: no hace falta.
+
+</details>
 
 </details>
 
@@ -175,6 +265,28 @@ $$V(x) = k\lambda\int_{x_1}^{x_2}\frac{dx'}{x - x'} = k\lambda\ln\left(\frac{x -
 $$W = -q\ [V(x_4) - V(x_3)] = kq\lambda\ln\left[\frac{(x_3 - x_1)(x_4 - x_2)}{(x_3 - x_2)(x_4 - x_1)}\right]$$
 
 $$W = 1{,}44\cdot\ln\left(\frac{16\cdot12}{8\cdot20}\right)\ \text{J} = 1{,}44\cdot\ln(1{,}2)\ \text{J} = 0{,}263\ \text{J}$$
+
+<details>
+<summary>Solución paso a paso desde 0</summary>
+
+**Qué piden, en palabras.**
+
+- Un hilo con $\lambda = 20$ μC/m sobre el eje $x$, de 6 a 14 cm, y una carga de 8 μC en $x = 22$ cm.
+- **a)** La fuerza sobre la carga. **b)** El trabajo del campo al llevarla hasta 26 cm.
+
+**La idea, desde cero.** Se parte el hilo en pedacitos $dq = \lambda\ dx'$, cada uno como carga puntual. Sobre el mismo eje, todos empujan en la misma dirección: el campo es la suma de $\frac{k\ dq}{(x - x')^2}$. El potencial es la suma de $\frac{k\ dq}{x - x'}$. El trabajo del campo es $W = -q\Delta V$.
+
+**Resolución explicada.**
+
+**Paso 1 — Campo.** $E = k\lambda\int_{x_1}^{x_2}\frac{dx'}{(x - x')^2} = k\lambda\left[\frac{1}{x - x_2} - \frac{1}{x - x_1}\right]$.
+
+**Paso 2 — Fuerza (ítem a).** $F = kq\lambda\left[\frac{1}{0{,}08} - \frac{1}{0{,}16}\right] = 1{,}44\cdot6{,}25 = 9$ N, alejándose del hilo.
+
+**Paso 3 — Potencial.** $V = k\lambda\int_{x_1}^{x_2}\frac{dx'}{x - x'} = k\lambda\ln\frac{x - x_1}{x - x_2}$.
+
+**Paso 4 — Trabajo (ítem b).** $W = -q(V_4 - V_3) = kq\lambda\ln\frac{(x_3 - x_1)(x_4 - x_2)}{(x_3 - x_2)(x_4 - x_1)} = 1{,}44\ln1{,}2 = 0{,}263$ J. Positivo: el hilo repele a la carga y la ayuda a alejarse.
+
+</details>
 
 </details>
 
