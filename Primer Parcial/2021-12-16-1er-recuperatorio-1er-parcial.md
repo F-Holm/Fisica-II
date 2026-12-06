@@ -2,7 +2,7 @@
 
 [Enunciado original (PDF)](Aula%20Virtual/2021-12-16%20-%201er%20Recuperatorio%201er%20Parcial.pdf) · [Resolución del profesor (PDF)](Aula%20Virtual/2021-12-16%20-%201er%20Recuperatorio%201er%20Parcial%20-%20Resoluci%C3%B3n.pdf) · Temas: circuitos con capacitores y efecto Joule, Carnot, anillo cargado, Gauss en cilindros, hilo cargado.
 
-Cada ejercicio tiene un botón **Solución** con la respuesta y, adentro, un botón **Solución paso a paso** con la resolución corta (fórmulas y cuentas). Dentro de ese está **Solución paso a paso desde 0**, que traduce el enunciado, explica la teoría desde cero y deduce cada fórmula. No hay resolución oficial de este examen en el aula virtual: las soluciones son propias.
+Cada ejercicio tiene un botón **Solución** con la respuesta y, adentro, un botón **Solución paso a paso** con la resolución corta (fórmulas y cuentas). Dentro de ese está **Solución paso a paso desde 0**, que traduce el enunciado, explica la teoría desde cero y deduce cada fórmula. Los resultados coinciden con la resolución del profesor.
 
 Volver al [índice de parciales](README.md).
 
