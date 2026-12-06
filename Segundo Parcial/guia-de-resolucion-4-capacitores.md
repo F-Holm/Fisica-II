@@ -38,6 +38,23 @@ $$V_f = \frac{Q_0}{C_1 + C_{\text{resto}}} \qquad Q_i = C_iV_f$$
 <details>
 <summary>Solución paso a paso</summary>
 
+**Paso 1 — Etapa 1: carga de $C_1$.**
+
+$$Q_0 = C_1V = 20\cdot60\ \mu\text{C} = 1200\ \mu\text{C} \qquad U_0 = \tfrac12C_1V^2 = 36\ \text{mJ} \qquad W_{fuente} = Q_0V = 72\ \text{mJ}$$
+
+Disipado: $E_1 = 72 - 36 = 36$ mJ.
+
+**Paso 2 — Etapa 2: reparto.** Sin fuente, la carga se conserva y los dos quedan con la misma tensión:
+
+$$V_f = \frac{Q_0}{C_1 + C_2} = \frac{1200}{50}\ \text{V} = 24\ \text{V} \qquad U_f = \tfrac12(C_1 + C_2)V_f^2 = 14{,}4\ \text{mJ}$$
+
+Disipado: $E_2 = 36 - 14{,}4 = 21{,}6$ mJ. Cargas finales: $Q_1 = 20\cdot24 = 480\ \mu\text{C}$ y $Q_2 = 30\cdot24 = 720\ \mu\text{C}$.
+
+**Paso 3 — Total.** $E = E_1 + E_2 = 57{,}6$ mJ.
+
+<details>
+<summary>Solución paso a paso desde 0</summary>
+
 **Qué piden, en palabras.**
 
 - Fuente de 60 V; $C_1 = 20\ \mu\text{F}$ y $C_2 = 30\ \mu\text{F}$, los dos descargados al principio.
@@ -66,6 +83,8 @@ $$U = \int_0^Q\frac qC\ dq = \frac{Q^2}{2C} = \tfrac12CV^2$$
 $$V_f = \frac{1200\ \mu\text{C}}{50\ \mu\text{F}} = 24\ \text{V} \qquad U_f = \tfrac12\cdot50\times10^{-6}\cdot24^2\ \text{J} = 14{,}4\ \text{mJ} \qquad E_2 = 36 - 14{,}4 = 21{,}6\ \text{mJ}$$
 
 **Total.** $E = 36 + 21{,}6 = 57{,}6$ mJ. (Cargas finales: $Q_1 = 480\ \mu\text{C}$, $Q_2 = 720\ \mu\text{C}$.)
+
+</details>
 
 </details>
 

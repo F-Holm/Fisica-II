@@ -39,6 +39,29 @@ Con dos hilos, el campo en un punto es la **suma vectorial** de los campos de ca
 <details>
 <summary>Solución paso a paso</summary>
 
+#### Ítem a)
+
+El cero está **afuera**: por la tabla, las corrientes son **antiparalelas**. El punto está a 2 cm del hilo 1 y a $2 + 8 = 10$ cm del hilo 2:
+
+$$\frac{\mu_0 I_1}{2\pi\cdot0{,}02} = \frac{\mu_0 I_2}{2\pi\cdot0{,}10} \quad\Rightarrow\quad I_2 = 5I_1 = 5\ \text{A}\ (\text{sentido opuesto a } I_1)$$
+
+Coherente: el cero quedó del lado del hilo con menos corriente.
+
+#### Ítem b)
+
+Entre hilos antiparalelos los campos se suman. Cada uno está a 4 cm:
+
+$$B = \frac{\mu_0}{2\pi}\left(\frac{I_1}{0{,}04} + \frac{I_2}{0{,}04}\right) = 2\times10^{-7}\cdot\frac{6}{0{,}04}\ \text{T} = 30\ \mu\text{T}$$
+
+#### Ítem c)
+
+El campo de un hilo es tangente a circunferencias alrededor del hilo, o sea **perpendicular** a él. La velocidad es paralela a los hilos, así que $\vec v\perp\vec B$ y, de $\vec F = q\ \vec v\times\vec B$, el módulo es $\lvert\vec F\rvert = qvB\ \mathrm{sen}\ 90^\circ = qvB$:
+
+$$F = 6\times10^{-6}\cdot4\times10^4\cdot30\times10^{-6}\ \text{N} = 7{,}2\ \mu\text{N}$$
+
+<details>
+<summary>Solución paso a paso desde 0</summary>
+
 **Qué piden, en palabras.**
 
 - Dos hilos paralelos separados 8 cm. $I_1 = 1$ A; de $I_2$ no se conocen ni el valor ni el sentido.
@@ -75,6 +98,8 @@ $$B = \frac{\mu_0}{2\pi}\left(\frac{I_1}{0{,}04} + \frac{I_2}{0{,}04}\right) = 2
 **c)** El campo de un hilo es tangente a circunferencias alrededor del hilo, o sea **perpendicular** a él. La velocidad es paralela a los hilos, así que $\vec v\perp\vec B$ y, de $\vec F = q\ \vec v\times\vec B$, el módulo es $\lvert\vec F\rvert = qvB\ \mathrm{sen}\ 90^\circ = qvB$:
 
 $$F = 6\times10^{-6}\cdot4\times10^4\cdot30\times10^{-6}\ \text{N} = 7{,}2\ \mu\text{N}$$
+
+</details>
 
 </details>
 
@@ -122,6 +147,25 @@ Como los hilos son infinitos, la fuerza total sería infinita. Por eso el dato e
 <details>
 <summary>Solución paso a paso</summary>
 
+#### Ítem a)
+
+Se atraen → I₂ va en el **mismo sentido** que I₁ (hacia arriba). Su valor:
+
+$$\frac{\mu_0 I\ I_2}{2\pi D} = \frac{4\mu_0 I^2}{3\pi D} \quad\Rightarrow\quad I_2 = \frac83 I$$
+
+P está a la derecha de ambos hilos y las dos corrientes suben: los dos campos son **entrantes** y se suman. Cada uno es el de un hilo infinito, $\dfrac{\mu_0 I}{2\pi d}$ (deducido con Ampère en el [tipo 2](guia-de-resolucion-5-magnetostatica.md#2-hilos-paralelos-campo-en-un-punto-y-punto-de-campo-nulo)):
+
+$$B_P = \frac{\mu_0 I}{2\pi(6D/5)} + \frac{\mu_0(8I/3)}{2\pi(D/5)} = \frac{\mu_0 I}{2\pi D}\left(\frac56 + \frac{40}{3}\right) = \frac{85\ \mu_0 I}{12\pi D}\ \text{entrante}$$
+
+#### Ítem b)
+
+Corrientes paralelas → el cero está **entre** los hilos. A distancia $x$ del hilo 1:
+
+$$\frac{I}{x} = \frac{8I/3}{D - x} \quad\Rightarrow\quad 3(D - x) = 8x \quad\Rightarrow\quad x = \frac{3D}{11}$$
+
+<details>
+<summary>Solución paso a paso desde 0</summary>
+
 **Qué piden, en palabras.**
 
 - Dos hilos separados $D$. $I_1 = I$ es dato; de $I_2$ no se conocen ni el valor ni el sentido.
@@ -154,6 +198,8 @@ $$B_P = \frac{\mu_0 I}{2\pi(6D/5)} + \frac{\mu_0(8I/3)}{2\pi(D/5)} = \frac{\mu_0
 **b)** Corrientes paralelas → el cero está **entre** los hilos. A distancia $x$ del hilo 1:
 
 $$\frac{I}{x} = \frac{8I/3}{D - x} \quad\Rightarrow\quad 3(D - x) = 8x \quad\Rightarrow\quad x = \frac{3D}{11}$$
+
+</details>
 
 </details>
 
@@ -198,6 +244,27 @@ $$\frac{I}{x} = \frac{8I/3}{D - x} \quad\Rightarrow\quad 3(D - x) = 8x \quad\Rig
 <details>
 <summary>Solución paso a paso</summary>
 
+#### Ítem a)
+
+*Anillo* (en $z_1 = 0{,}10$ m, apunta en $+\hat k$ por la mano derecha):
+
+$$B_a = \frac{4\pi\times10^{-7}\cdot2\cdot0{,}08^2}{2\ (0{,}08^2 + 0{,}10^2)^{3/2}}\ \text{T} = \frac{1{,}608\times10^{-8}}{2\cdot0{,}0021}\ \text{T} = 3{,}83\ \mu\text{T}$$
+
+*Hilo* (está en $z_2$, a $d = 8$ cm por encima del punto). Módulo $\dfrac{\mu_0 I}{2\pi d}$, de la circulación de Ampère sobre una circunferencia de radio $d$ ($B\cdot2\pi d = \mu_0 I$, ver [tipo 2](guia-de-resolucion-5-magnetostatica.md#2-hilos-paralelos-campo-en-un-punto-y-punto-de-campo-nulo)). Dirección: la de $d\vec l\times\hat r$ de Biot-Savart, con $d\vec l\parallel\hat\imath$ y, del hilo al punto, $\hat u = -\hat k$. Queda $\hat\imath\times(-\hat k) = \hat\jmath$:
+
+$$B_h = \frac{2\times10^{-7}\cdot2}{0{,}08}\ \text{T} = 5\ \mu\text{T}$$
+
+$$\vec B(z_1) = (5\ \hat\jmath + 3{,}83\ \hat k)\ \mu\text{T}$$
+
+#### Ítem b)
+
+$\vec v = v\hat k$. La parte $\hat k$ del campo (la del anillo) es paralela a $\vec v$ y no aporta:
+
+$$\vec F = q\ v\ B_h\ (\hat k\times\hat\jmath) = -qvB_h\ \hat\imath = -6\times10^{-6}\cdot5\times10^4\cdot5\times10^{-6}\ \text{N}\ \hat\imath = -1{,}5\ \mu\text{N}\ \hat\imath$$
+
+<details>
+<summary>Solución paso a paso desde 0</summary>
+
 **Qué piden, en palabras.**
 
 - Anillo de radio 8 cm, en un plano horizontal y centrado en el origen, con 2 A. Su eje es el eje $z$.
@@ -230,6 +297,8 @@ $$\vec B(z_1) = (5\ \hat\jmath + 3{,}83\ \hat k)\ \mu\text{T}$$
 **b)** $\vec v = v\hat k$. La parte $\hat k$ del campo (la del anillo) es paralela a $\vec v$ y no aporta:
 
 $$\vec F = q\ v\ B_h\ (\hat k\times\hat\jmath) = -qvB_h\ \hat\imath = -6\times10^{-6}\cdot5\times10^4\cdot5\times10^{-6}\ \text{N}\ \hat\imath = -1{,}5\ \mu\text{N}\ \hat\imath$$
+
+</details>
 
 </details>
 
@@ -268,6 +337,29 @@ $$\vec F = q\ v\ B_h\ (\hat k\times\hat\jmath) = -qvB_h\ \hat\imath = -6\times10
 <details>
 <summary>Solución paso a paso</summary>
 
+#### Ítem a)
+
+**Paso 1 — Campo de un lado** (tramo recto de largo $\ell$, visto desde su mediatriz a distancia $d$):
+
+$$B_{lado} = \frac{\mu_0 I}{4\pi d}\cdot\frac{\ell}{\sqrt{(\ell/2)^2 + d^2}}$$
+
+Los cuatro lados dan campo en el mismo sentido y se suman.
+
+**Paso 2 — Cálculo.** En los dos casos $\sqrt{(\ell/2)^2 + d^2} = 0{,}0559$ m.
+
+$$B_{10} = \frac{10^{-7}\cdot2}{0{,}025}\cdot\frac{0{,}10}{0{,}0559}\ \text{T} = 14{,}31\ \mu\text{T} \qquad B_5 = \frac{10^{-7}\cdot2}{0{,}05}\cdot\frac{0{,}05}{0{,}0559}\ \text{T} = 3{,}58\ \mu\text{T}$$
+
+$$B = 2(14{,}31 + 3{,}58)\ \mu\text{T} = 35{,}8\ \mu\text{T}$$
+
+#### Ítem b)
+
+**Paso 3 — Espira circular.** En el centro $B = \mu_0 I/2R$. Igualando:
+
+$$R = \frac{\mu_0\cdot0{,}5}{2\cdot35{,}8\times10^{-6}}\ \text{m} = 8{,}8\ \text{mm}$$
+
+<details>
+<summary>Solución paso a paso desde 0</summary>
+
 **Qué piden, en palabras.**
 
 - **a)** Espira rectangular de 5 cm × 10 cm con 2 A: campo en su centro.
@@ -305,6 +397,8 @@ $$B = \frac{\mu_0 I}{4\pi}\int_0^{2\pi}\frac{R\ d\varphi}{R^2} = \frac{\mu_0 I}{
 Igualando:
 
 $$\frac{\mu_0\cdot0{,}5}{2R} = 35{,}8\times10^{-6} \quad\Rightarrow\quad R = \frac{4\pi\times10^{-7}\cdot0{,}5}{2\cdot35{,}8\times10^{-6}}\ \text{m} = 8{,}8\ \text{mm}$$
+
+</details>
 
 </details>
 
@@ -353,6 +447,21 @@ Cada pedacito aporta en la dirección de $d\vec l\times\hat r$. Si el cable y P 
 
 <details>
 <summary>Solución paso a paso</summary>
+
+**Paso 1 — Tramo de entrada.** Está sobre una recta que pasa por P: $d\vec l\times\hat r = \vec0$, aporta 0.
+
+**Paso 2 — Arco.** Ángulo $\theta = \pi + \alpha = 7\pi/6$, sentido horario: **entrante**.
+
+$$B_{arco} = \frac{\mu_0 I\theta}{4\pi R} = \frac{7\mu_0 I}{24R} = \frac{7\cdot4\pi\times10^{-7}\cdot2}{24\cdot0{,}08}\ \text{T} = 9{,}16\ \mu\text{T}$$
+
+**Paso 3 — Tramo de salida.** Recto, a $d = R\ \mathrm{sen}\ \alpha = 4$ cm de P, desde $x = R\cos\alpha$ hasta $\infty$: **saliente**.
+
+$$B_{rec} = \frac{\mu_0 I}{4\pi R\ \mathrm{sen}\ \alpha}(1 - \cos\alpha) = \frac{10^{-7}\cdot2}{0{,}04}(1 - 0{,}866)\ \text{T} = 0{,}67\ \mu\text{T}$$
+
+**Paso 4 — Total.** Sentidos opuestos: $B_P = 9{,}16 - 0{,}67 = 8{,}49\ \mu\text{T}$, entrante.
+
+<details>
+<summary>Solución paso a paso desde 0</summary>
 
 **Qué piden, en palabras.**
 
@@ -403,6 +512,8 @@ $$B_P = 9{,}16 - 0{,}67 = 8{,}49\ \mu\text{T, entrante}$$
 
 </details>
 
+</details>
+
 **Respuesta:** $B_P = 8{,}49\ \mu\text{T}$, entrante.
 
 </details>
@@ -447,6 +558,21 @@ $$r = \frac{mv_\perp}{\lvert q\rvert B} \qquad T = \frac{2\pi m}{\lvert q\rvert 
 <details>
 <summary>Solución paso a paso</summary>
 
+**Paso 1 — Fórmulas de la hélice.**
+
+$$r = \frac{mv_\perp}{\lvert q\rvert B} \qquad T = \frac{2\pi m}{\lvert q\rvert B} \qquad p = v_\parallel T$$
+
+**Paso 2 — Del paso sale $mv/\lvert q\rvert$.** Con $v_\parallel = v\cos80^\circ$:
+
+$$p = v\cos80^\circ\cdot\frac{2\pi m}{\lvert q\rvert B_1} \quad\Rightarrow\quad \frac{mv}{\lvert q\rvert} = \frac{pB_1}{2\pi\cos80^\circ}$$
+
+**Paso 3 — Radio con el campo perpendicular** ($v_\perp = v$):
+
+$$r = \frac{mv}{\lvert q\rvert B_2} = \frac{pB_1}{2\pi B_2\cos80^\circ} = \frac{0{,}85\times10^{-3}\cdot0{,}24}{2\pi\cdot0{,}18\cdot0{,}1736}\ \text{m} = 1{,}04\ \text{mm}$$
+
+<details>
+<summary>Solución paso a paso desde 0</summary>
+
 **Qué piden, en palabras.**
 
 - Una partícula de la que no se conocen la masa, la carga ni la velocidad entra en un campo de 0,24 T, formando 80° con él, y describe una hélice de paso 0,85 mm.
@@ -472,6 +598,8 @@ $$p = v\cos80^\circ\cdot\frac{2\pi m}{\lvert q\rvert B_1} \quad\Rightarrow\quad 
 Con el campo perpendicular, toda la velocidad es $v_\perp$:
 
 $$r = \frac{mv}{\lvert q\rvert B_2} = \frac{pB_1}{2\pi B_2\cos80^\circ} = \frac{0{,}85\times10^{-3}\cdot0{,}24}{2\pi\cdot0{,}18\cdot0{,}1736}\ \text{m} = 1{,}04\ \text{mm}$$
+
+</details>
 
 </details>
 

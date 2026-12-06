@@ -7,7 +7,7 @@ Se revisaron los 44 ejercicios de los 10 exámenes del 2º Parcial de esta carpe
 - **Qué está pasando (desde cero)**: la física de la situación en palabras, sin fórmulas.
 - **Cómo reconocerlo** en el enunciado.
 - **Receta**: los pasos que siempre se siguen.
-- **Ejemplo resuelto**: un ejercicio real de parcial, elegido como representante del tipo, con el formato de los exámenes: la consigna y un botón **Solución** con la respuesta. Adentro hay otro botón, **Solución paso a paso**, que traduce el enunciado (**Qué piden, en palabras**), cuenta la teoría del tipo aplicada a ese ejercicio (**La idea, aplicada a este ejercicio**) y resuelve deduciendo cada fórmula en el momento en que se usa, con el atajo al lado.
+- **Ejemplo resuelto**: un ejercicio real de parcial, elegido como representante del tipo, con el formato de los exámenes: la consigna y un botón **Solución** con la respuesta. Adentro hay otro botón, **Solución paso a paso**, con la resolución corta (fórmulas y cuentas). Y dentro de ese, **Solución paso a paso desde 0**, que traduce el enunciado (**Qué piden, en palabras**), cuenta la teoría del tipo aplicada a ese ejercicio (**La idea, aplicada a este ejercicio**) y resuelve deduciendo cada fórmula en el momento en que se usa, con el atajo al lado.
 - **Para practicar**: los ejercicios de la práctica (marcados con ⭐) que sirven para ese tipo. Los que dicen "(base)" son más simples y ayudan a entender los conceptos antes de hacer los parecidos al parcial.
 - **Variantes**: los demás ejercicios del mismo tipo, con lo que cambia respecto del ejemplo.
 

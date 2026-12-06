@@ -50,6 +50,25 @@ Los amperímetros y voltímetros miden **valores eficaces** (ver [0.10](guia-de-
 <details>
 <summary>Solución paso a paso</summary>
 
+#### Ítem a)
+
+$Z = S/I_{EF}^2 = 800/16 = 50\ \Omega$ y $R = 50\cos30^\circ = 43{,}3\ \Omega$.
+
+#### Ítem b)
+
+La corriente adelanta → capacitivo: $X_C - X_L = Z\mathrm{sen}\ 30^\circ = 25\ \Omega$. Con $\omega = 2\pi f = 100\pi$:
+
+$$X_L = 100\pi\cdot0{,}06 = 18{,}85\ \Omega \qquad X_C = 18{,}85 + 25 = 43{,}85\ \Omega \qquad C = \frac{1}{100\pi\cdot43{,}85}\ \text{F} = 72{,}6\ \mu\text{F}$$
+
+#### Ítem c)
+
+$$f_0 = \frac{1}{2\pi\sqrt{0{,}06\cdot72{,}6\times10^{-6}}}\ \text{Hz} = 76{,}3\ \text{Hz}$$
+
+Coherente: capacitivo y $50 < 76{,}3$ Hz ✓.
+
+<details>
+<summary>Solución paso a paso desde 0</summary>
+
 **Qué piden, en palabras.**
 
 - La frecuencia es 50 Hz.
@@ -87,6 +106,8 @@ Coherente: capacitivo y $50 < 76{,}3$ Hz ✓.
 
 </details>
 
+</details>
+
 **Respuesta:** a) $R = 43{,}3\ \Omega$; b) $C = 72{,}6\ \mu\text{F}$; c) $f_0 = 76{,}3$ Hz.
 
 </details>
@@ -120,6 +141,35 @@ Es una ecuación lineal en L. Se despeja L y luego $C = 1/(\omega_0^2L)$.
 
 <details>
 <summary>Solución paso a paso</summary>
+
+#### Ítem a)
+
+De $S = V_{EF}I_{EF}$: $V_{EF} = S/I_{EF} = 100$ V. Del módulo de $v = Zi$: $Z = V_{EF}/I_{EF} = 100/0{,}6 = 166{,}7\ \Omega$. De la parte real de $Z$: $R = Z\cos30^\circ = 144{,}3\ \Omega$. (Estas tres relaciones se deducen en el [tipo 15](guia-de-resolucion-7-alterna.md#15-rlc-serie-a-partir-de-mediciones).)
+
+#### Ítem b)
+
+Capacitivo (corriente adelanta; además $40 < 50$ Hz): de la parte imaginaria de $Z$, $X_C - X_L = Z\mathrm{sen}\ 30^\circ = 83{,}3\ \Omega$.
+
+Con $C = \dfrac{1}{\omega_0^2L}$, la reactancia neta queda $X_L - X_C = L\ \dfrac{\omega^2 - \omega_0^2}{\omega}$, de donde
+
+$$L = \frac{(X_C - X_L)\ \omega}{\omega_0^2 - \omega^2}$$
+
+Con $\omega = 80\pi$ y $\omega_0 = 100\pi$:
+
+$$L = \frac{83{,}3\cdot80\pi}{(100\pi)^2 - (80\pi)^2}\ \text{H} = 0{,}59\ \text{H} \qquad C = \frac{1}{(100\pi)^2\cdot0{,}59}\ \text{F} = 17{,}2\ \mu\text{F}$$
+
+#### Ítem c)
+
+Cada elemento cumple su propia ley de Ohm compleja ($v_L = j\omega L\ i$, $v_C = -\dfrac{j}{\omega C}i$); tomando módulos, $V = XI$:
+
+$$X_L = 80\pi\cdot0{,}59 = 148{,}3\ \Omega \qquad X_C = \frac{1}{80\pi\cdot17{,}2\times10^{-6}} = 231{,}3\ \Omega$$
+
+$$V_R = 86{,}6\ \text{V} \qquad V_L = 89\ \text{V} \qquad V_C = 138{,}8\ \text{V}$$
+
+**Las tensiones no se suman aritméticamente** (están desfasadas): $\sqrt{V_R^2 + (V_C - V_L)^2} = \sqrt{86{,}6^2 + 49{,}8^2} = 100$ V ✓.
+
+<details>
+<summary>Solución paso a paso desde 0</summary>
 
 **Qué piden, en palabras.**
 
@@ -156,6 +206,8 @@ $$X_L = 80\pi\cdot0{,}59 = 148{,}3\ \Omega \qquad X_C = \frac{1}{80\pi\cdot17{,}
 $$V_R = 86{,}6\ \text{V} \qquad V_L = 89\ \text{V} \qquad V_C = 138{,}8\ \text{V}$$
 
 **Las tensiones no se suman aritméticamente** (están desfasadas): $\sqrt{V_R^2 + (V_C - V_L)^2} = \sqrt{86{,}6^2 + 49{,}8^2} = 100$ V ✓.
+
+</details>
 
 </details>
 
@@ -198,6 +250,23 @@ La primera solo existe si da positiva.
 <details>
 <summary>Solución paso a paso</summary>
 
+#### Ítem a)
+
+$R = P/I_{EF}^2 = 100/25 = 4\ \Omega$. $Z = R/\cos\varphi = 4/0{,}6 = 6{,}67\ \Omega$. $X_L = \sqrt{Z^2 - R^2} = 5{,}33\ \Omega$, y como $X_L = \omega L$, $L = 5{,}33/(100\pi) = 17{,}0$ mH.
+
+#### Ítem b)
+
+R y $X_L$ no cambian. Con factor 0,9: $Z' = 4/0{,}9 = 4{,}44\ \Omega$ y $X = \sqrt{Z'^2 - R^2} = 1{,}94\ \Omega$.
+
+*Por qué hay dos soluciones.* $Z'^2 = R^2 + (X_L - X_C)^2$ depende de $(X_L - X_C)^2$, así que vale tanto $X_L - X_C = +X$ como $X_L - X_C = -X$. Despejando $X_C$ de cada una, y con $C = \dfrac{1}{\omega X_C}$:
+
+$$X_C = 5{,}33 - 1{,}94 = 3{,}40\ \Omega \Rightarrow C_1 = \frac{1}{100\pi\cdot3{,}40}\ \text{F} = 937\ \mu\text{F}$$
+
+$$X_C = 5{,}33 + 1{,}94 = 7{,}27\ \Omega \Rightarrow C_2 = \frac{1}{100\pi\cdot7{,}27}\ \text{F} = 438\ \mu\text{F}$$
+
+<details>
+<summary>Solución paso a paso desde 0</summary>
+
 **Qué piden, en palabras.**
 
 - Una bobina con resistencia interna, conectada a un generador de 50 Hz.
@@ -235,6 +304,8 @@ $$P = \frac1T\int_0^Tv\ i\ dt = \frac{V_0I_0}{2}\cdot\frac1T\int_0^T\left[\cos\v
 $$X_C = 5{,}33 - 1{,}94 = 3{,}40\ \Omega \Rightarrow C_1 = \frac{1}{100\pi\cdot3{,}40}\ \text{F} = 937\ \mu\text{F}$$
 
 $$X_C = 5{,}33 + 1{,}94 = 7{,}27\ \Omega \Rightarrow C_2 = \frac{1}{100\pi\cdot7{,}27}\ \text{F} = 438\ \mu\text{F}$$
+
+</details>
 
 </details>
 
@@ -276,6 +347,21 @@ $$X_C = 5{,}33 + 1{,}94 = 7{,}27\ \Omega \Rightarrow C_2 = \frac{1}{100\pi\cdot7
 <details>
 <summary>Solución paso a paso</summary>
 
+**Paso 1 — Qué elementos son.** La tensión adelanta a la corriente: inductivo. Como disipa, el otro es una resistencia: **R y L**.
+
+**Paso 2 — Ángulo.** Con amplitudes, $P = \tfrac12V_0I_0\cos\varphi$:
+
+$$\cos\varphi = \frac{2P}{V_0I_0} = \frac{160}{320} = 0{,}5\ (\le1,\ \text{hay solución}) \quad\Rightarrow\quad \varphi = 60^\circ$$
+
+**Paso 3 — Valores.**
+
+$$R = \frac{2P}{I_0^2} = 10\ \Omega \qquad Z = \frac{V_0}{I_0} = 20\ \Omega \qquad X_L = Z\ \mathrm{sen}\ 60^\circ = 17{,}32\ \Omega$$
+
+$$L = \frac{X_L}{2\pi f} = \frac{17{,}32}{2\pi\cdot100}\ \text{H} = 27{,}6\ \text{mH}$$
+
+<details>
+<summary>Solución paso a paso desde 0</summary>
+
 **Qué piden, en palabras.**
 
 - El circuito tiene solo dos elementos, de entre R, L y C, y disipa 80 W a 100 Hz.
@@ -303,6 +389,8 @@ $$R = \frac{2P}{I_0^2} = \frac{160}{16} = 10\ \Omega \qquad Z = \frac{80}{4} = 2
 $$L = \frac{17{,}32}{2\pi\cdot100}\ \text{H} = 27{,}6\ \text{mH}$$
 
 El ángulo del dibujo es esquemático: solo importa cuál fasor va adelante.
+
+</details>
 
 </details>
 
@@ -342,6 +430,17 @@ El ángulo del dibujo es esquemático: solo importa cuál fasor va adelante.
 <details>
 <summary>Solución paso a paso</summary>
 
+Se analiza la reactancia neta $X = \omega L - \dfrac{1}{\omega C}$ ($X > 0$ inductivo, $X < 0$ capacitivo).
+
+- **1 — Falsa.** $X$ crece con $\omega$ y vale 0 en $\omega_0$: por encima de la resonancia $X > 0$, inductivo.
+- **2 — Falsa.** Aumentar $C$ achica $X_C$ y aumenta $X$: más inductivo. Habría que disminuir $C$.
+- **3 — Verdadera.** $\cos\varphi = 0{,}9$ equivale a $\lvert X\rvert = 0{,}484R$. Con $X_L > 0{,}484R$, $X_C = X_L\mp0{,}484R$ da dos valores positivos: dos capacitores posibles.
+
+Solo una es verdadera: opción **a)**.
+
+<details>
+<summary>Solución paso a paso desde 0</summary>
+
 **Qué piden, en palabras.**
 
 - Hay tres afirmaciones y hay que decidir cuáles son verdaderas:
@@ -362,6 +461,8 @@ Todo sale de la parte imaginaria de $Z$, $X(\omega, C) = \omega L - \dfrac{1}{\o
 - **3 — Verdadera.** El factor de potencia es $\cos\varphi = R/\sqrt{R^2 + X^2}$, así que $\cos\varphi = 0{,}9$ equivale a $\lvert X\rvert = R\tan(\arccos0{,}9) = 0{,}484R$. La bobina sola tiene $X = X_L$; si su $\cos\varphi < 0{,}9$, entonces $X_L > 0{,}484R$. Con el capacitor, $X = X_L - X_C = \pm0{,}484R$ da $X_C = X_L\mp0{,}484R$, y las dos son positivas: hay exactamente dos valores de C.
 
 Respuesta: **solo una es verdadera**.
+
+</details>
 
 </details>
 
