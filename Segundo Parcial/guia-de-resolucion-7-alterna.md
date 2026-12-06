@@ -93,7 +93,7 @@ Coherente: capacitivo y $50 < 76{,}3$ Hz ✓.
 
 **Variantes.** [2º Parcial 20/11/2015, Ej. 4](2015-11-20-2do-parcial.md#ejercicio-4): igual, pero dan C y piden L; también la potencia activa $P = V_{EF}I_{EF}\cos\varphi$.
 
-**Para practicar** (ejercicios ⭐ de la práctica): [Alterna, Ej. 1](../7%20-%20Corriente%20Alterna/practica.md#ejercicio-1) · [Alterna, Ej. 3](../7%20-%20Corriente%20Alterna/practica.md#ejercicio-3) · [Alterna, Ej. 5](../7%20-%20Corriente%20Alterna/practica.md#ejercicio-5) · [Alterna, Ej. 8](../7%20-%20Corriente%20Alterna/practica.md#ejercicio-8) · [Alterna, Ej. 9](../7%20-%20Corriente%20Alterna/practica.md#ejercicio-9) · [Alterna, Ej. 2 (base)](../7%20-%20Corriente%20Alterna/practica.md#ejercicio-2)
+**Para practicar** (ejercicios ⭐ de la práctica): [Alterna, Ej. 1](../7%20-%20Corriente%20Alterna/practica.md#ejercicio-1) · [Alterna, Ej. 3](../7%20-%20Corriente%20Alterna/practica.md#ejercicio-3) · [Alterna, Ej. 5](../7%20-%20Corriente%20Alterna/practica.md#ejercicio-5) · [Alterna, Ej. 8](../7%20-%20Corriente%20Alterna/practica-2.md#ejercicio-8) · [Alterna, Ej. 9](../7%20-%20Corriente%20Alterna/practica-2.md#ejercicio-9) · [Alterna, Ej. 2 (base)](../7%20-%20Corriente%20Alterna/practica.md#ejercicio-2)
 
 ---
 
@@ -168,7 +168,7 @@ $$V_R = 86{,}6\ \text{V} \qquad V_L = 89\ \text{V} \qquad V_C = 138{,}8\ \text{V
 - [2º Recuperatorio 18/02/2022, Ej. 5](2022-02-18-2do-recuperatorio-2do-parcial.md#ejercicio-5): dan potencia activa, factor de potencia y la corriente **de pico**. Entonces $R = 2P/I_0^2$ y $X = R\tan\varphi$. Trabaja por encima de la resonancia → inductivo. Además piden $S = P/\cos\varphi$ y $Q = S\mathrm{sen}\ \varphi$.
 - [1er Recuperatorio 12/12/2024, Ej. 3](2024-12-12-1er-recuperatorio-2do-parcial.md#ejercicio-3): el capacitor es **cilíndrico**; primero se calcula $C = 2\pi\varepsilon_0\ell/\ln(b/a) = 14{,}75$ nF. Como C ya se conoce, L sale directo de la resonancia: $L = 1/(\omega_0^2C)$.
 
-**Para practicar** (ejercicios ⭐ de la práctica): [Alterna, Ej. 6](../7%20-%20Corriente%20Alterna/practica.md#ejercicio-6) · [Alterna, Ej. 10](../7%20-%20Corriente%20Alterna/practica.md#ejercicio-10) · [Capacitores, Ej. 4 (base)](../4%20-%20Capacitores%20y%20Diel%C3%A9ctricos/practica.md#ejercicio-4) · [Alterna, Ej. 7 (base)](../7%20-%20Corriente%20Alterna/practica.md#ejercicio-7) · [Alterna, Ej. 11 (base)](../7%20-%20Corriente%20Alterna/practica.md#ejercicio-11)
+**Para practicar** (ejercicios ⭐ de la práctica): [Alterna, Ej. 6](../7%20-%20Corriente%20Alterna/practica.md#ejercicio-6) · [Alterna, Ej. 10](../7%20-%20Corriente%20Alterna/practica-2.md#ejercicio-10) · [Capacitores, Ej. 4 (base)](../4%20-%20Capacitores%20y%20Diel%C3%A9ctricos/practica.md#ejercicio-4) · [Alterna, Ej. 7 (base)](../7%20-%20Corriente%20Alterna/practica-2.md#ejercicio-7) · [Alterna, Ej. 11 (base)](../7%20-%20Corriente%20Alterna/practica-2.md#ejercicio-11)
 
 ---
 
@@ -369,7 +369,7 @@ Respuesta: **solo una es verdadera**.
 
 </details>
 
-**Para practicar** (ejercicios ⭐ de la práctica): [Alterna, Ej. 12](../7%20-%20Corriente%20Alterna/practica.md#ejercicio-12)
+**Para practicar** (ejercicios ⭐ de la práctica): [Alterna, Ej. 12](../7%20-%20Corriente%20Alterna/practica-2.md#ejercicio-12)
 
 ---
 

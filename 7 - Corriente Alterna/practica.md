@@ -2,7 +2,12 @@
 
 Ejercicios de la [Guía de ejercicios de Corriente alterna](Aula%20Virtual/Gu%C3%ADa%20de%20ejercicios%20-%20Corriente%20alterna.pdf). Los enunciados están copiados textualmente de la guía.
 
-Cada ejercicio tiene un botón **Solución**. Al abrirlo aparece la respuesta y, arriba, un segundo botón **Solución paso a paso** con el desarrollo completo. El paso a paso está escrito para alguien que no sabe nada del tema: arranca con **Qué piden, en palabras** (el enunciado traducido) y **La idea, desde cero** (la teoría necesaria, explicada sobre ese ejercicio), y después resuelve deduciendo cada fórmula. Primero se obtiene la fórmula en forma simbólica y recién al final se reemplazan los números.
+Cada ejercicio tiene un botón **Solución** con la respuesta. Adentro hay dos niveles de explicación, uno dentro del otro:
+
+- **Solución paso a paso**: la resolución corta, con las fórmulas y las cuentas. Sirve para repasar o para controlar lo que hiciste.
+- **Solución paso a paso desde 0** (dentro del anterior): para alguien que no sabe nada del tema. Arranca con **Qué piden, en palabras** (el enunciado traducido) y **La idea, desde cero** (la teoría necesaria, explicada sobre ese ejercicio), y después resuelve explicando cada paso y deduciendo cada fórmula desde su integral o su ley.
+
+Los ejercicios 7 a 12 están en la [parte 2](practica-2.md): en una sola página GitHub no llega a mostrar todas las fórmulas.
 
 Teoría: [resumen del tema](teoria.md). En el aula virtual también está la [resolución manuscrita de la guía](Aula%20Virtual/Resoluci%C3%B3n%20gu%C3%ADa%20-%20Corriente%20alterna.pdf).
 
@@ -11,8 +16,8 @@ Teoría: [resumen del tema](teoria.md). En el aula virtual también está la [re
 | Bloque | Ejercicios |
 |---|---|
 | Circuitos de dos elementos | [1](#ejercicio-1) ⭐ · [2](#ejercicio-2) ⭐ · [3](#ejercicio-3) ⭐ · [4](#ejercicio-4) ⭐ |
-| RLC serie | [5](#ejercicio-5) ⭐ · [6](#ejercicio-6) ⭐ · [7](#ejercicio-7) ⭐ · [8](#ejercicio-8) ⭐ · [9](#ejercicio-9) ⭐ · [10](#ejercicio-10) ⭐ · [11](#ejercicio-11) ⭐ |
-| Conceptual | [12](#ejercicio-12) ⭐ |
+| RLC serie | [5](#ejercicio-5) ⭐ · [6](#ejercicio-6) ⭐ · [7](practica-2.md#ejercicio-7) ⭐ · [8](practica-2.md#ejercicio-8) ⭐ · [9](practica-2.md#ejercicio-9) ⭐ · [10](practica-2.md#ejercicio-10) ⭐ · [11](practica-2.md#ejercicio-11) ⭐ |
+| Conceptual | [12](practica-2.md#ejercicio-12) ⭐ |
 
 ---
 
@@ -44,21 +49,6 @@ h) realice el diagrama de fasores correspondientes a los circuitos RC y RLC seri
 <details>
 <summary>Solución paso a paso</summary>
 
-**Qué piden, en palabras.**
-
-- Un generador de 100 V eficaces y 50 Hz alimenta una resistencia y un capacitor en serie. La corriente eficaz es 0,2 A y adelanta 60° ($\pi/3$) a la tensión.
-- Piden: **a)** la impedancia, **b)** R y C, **c)** y **d)** la tensión en cada uno, **e)** qué bobina agregar para que resuene al doble de frecuencia, **f)** la potencia, **g)** la tensión en R si estuvieran en paralelo, **h)** los fasores.
-
-**La idea, desde cero.** Con corriente alterna, la tensión y la corriente oscilan como senos: $v = V_0\sin(\omega t)$, con $\omega = 2\pi f$. Cada elemento relaciona tensión y corriente de una forma distinta:
-
-- **Resistencia:** $v = Ri$. Tensión y corriente suben y bajan juntas (en fase).
-- **Bobina:** $v = L\ di/dt$. Se opone a los cambios de corriente, y la corriente queda **atrasada** 90°. Su "resistencia" en alterna es la reactancia $X_L = \omega L$: crece con la frecuencia.
-- **Capacitor:** $v = q/C$. Tiene que cargarse antes de tener tensión, y la corriente queda **adelantada** 90°. Su reactancia es $X_C = 1/(\omega C)$: crece al bajar la frecuencia.
-
-En serie, la "resistencia total" es la **impedancia** $Z = \sqrt{R^2 + (X_L - X_C)^2}$, y cumple $V = ZI$ (con amplitudes o con valores eficaces). Esto se ve en un triángulo rectángulo con catetos $R$ y $X_L - X_C$ e hipotenusa $Z$. El ángulo $\varphi$ del triángulo es el desfasaje entre tensión y corriente: $\cos\varphi = R/Z$. Si gana la bobina ($X_L > X_C$, **inductivo**), la tensión adelanta; si gana el capacitor (**capacitivo**), adelanta la corriente. **Potencias:** la activa (la que se consume de verdad, solo en la resistencia) es el promedio en un período de $v\cdot i$, que da $P = \tfrac12V_0I_0\cos\varphi = V_{EF}I_{EF}\cos\varphi = I_{EF}^2R$. Los **valores eficaces** son los de pico divididos $\sqrt2$, y son los que miden los instrumentos. La aparente es $S = V_{EF}I_{EF}$ y la reactiva $Q = V_{EF}I_{EF}\sin\varphi$: son los lados del triángulo de impedancias multiplicados por $I_{EF}^2$. **Resonancia:** es la frecuencia en la que $X_L = X_C$, o sea $\omega_0 = 1/\sqrt{LC}$. Ahí bobina y capacitor se cancelan, $Z = R$ es mínima, la corriente es máxima y está en fase con la tensión. Por debajo de $\omega_0$ manda el capacitor; por encima, la bobina.
-
-**Resolución.**
-
 **Lectura de datos.** La guía llama "corriente eficaz" a la expresión, así que se toma $I_{EF} = 0{,}2$ A. La fase $+\pi/3$ indica que la corriente **adelanta 60°** a la tensión (capacitivo, como corresponde a un RC). $\omega = 2\pi\cdot50 = 314{,}16$ s⁻¹.
 
 **Paso 1 — Impedancia (ítem a).**
@@ -88,6 +78,54 @@ $$L = \frac{1}{(628{,}3)^2\cdot7{,}35\times10^{-6}}\ \text{H} = 0{,}345\ \text{H
 **Paso 7 — Ítem g.** En paralelo, cada rama está conectada directamente al generador: la resistencia tiene los 100 V completos.
 
 **Paso 8 — Ítem h.** RC: la corriente adelanta 60° a $\mathcal E$. RLC en resonancia (a la frecuencia doble): corriente y tensión en fase.
+
+<details>
+<summary>Solución paso a paso desde 0</summary>
+
+**Qué piden, en palabras.**
+
+- Un generador de 100 V eficaces y 50 Hz alimenta una resistencia y un capacitor en serie. La corriente eficaz es 0,2 A y adelanta 60° ($\pi/3$) a la tensión.
+- Piden: **a)** la impedancia, **b)** R y C, **c)** y **d)** la tensión en cada uno, **e)** qué bobina agregar para que resuene al doble de frecuencia, **f)** la potencia, **g)** la tensión en R si estuvieran en paralelo, **h)** los fasores.
+
+**La idea, desde cero.** Con corriente alterna, la tensión y la corriente oscilan como senos: $v = V_0\sin(\omega t)$, con $\omega = 2\pi f$. Cada elemento relaciona tensión y corriente de una forma distinta:
+
+- **Resistencia:** $v = Ri$. Tensión y corriente suben y bajan juntas (en fase).
+- **Bobina:** $v = L\ di/dt$. Se opone a los cambios de corriente, y la corriente queda **atrasada** 90°. Su "resistencia" en alterna es la reactancia $X_L = \omega L$: crece con la frecuencia.
+- **Capacitor:** $v = q/C$. Tiene que cargarse antes de tener tensión, y la corriente queda **adelantada** 90°. Su reactancia es $X_C = 1/(\omega C)$: crece al bajar la frecuencia.
+
+En serie, la "resistencia total" es la **impedancia** $Z = \sqrt{R^2 + (X_L - X_C)^2}$, y cumple $V = ZI$ (con amplitudes o con valores eficaces). Esto se ve en un triángulo rectángulo con catetos $R$ y $X_L - X_C$ e hipotenusa $Z$. El ángulo $\varphi$ del triángulo es el desfasaje entre tensión y corriente: $\cos\varphi = R/Z$. Si gana la bobina ($X_L > X_C$, **inductivo**), la tensión adelanta; si gana el capacitor (**capacitivo**), adelanta la corriente. **Potencias:** la activa (la que se consume de verdad, solo en la resistencia) es el promedio en un período de $v\cdot i$, que da $P = \tfrac12V_0I_0\cos\varphi = V_{EF}I_{EF}\cos\varphi = I_{EF}^2R$. Los **valores eficaces** son los de pico divididos $\sqrt2$, y son los que miden los instrumentos. La aparente es $S = V_{EF}I_{EF}$ y la reactiva $Q = V_{EF}I_{EF}\sin\varphi$: son los lados del triángulo de impedancias multiplicados por $I_{EF}^2$. **Resonancia:** es la frecuencia en la que $X_L = X_C$, o sea $\omega_0 = 1/\sqrt{LC}$. Ahí bobina y capacitor se cancelan, $Z = R$ es mínima, la corriente es máxima y está en fase con la tensión. Por debajo de $\omega_0$ manda el capacitor; por encima, la bobina.
+
+**Resolución explicada.**
+
+**Deducción de la reactancia capacitiva** (atajo: $X_C = 1/\omega C$). En el capacitor $q = Cv$. Si la tensión es $v = V_0\ \mathrm{sen}\ \omega t$, la corriente es
+
+$$i = \frac{dq}{dt} = C\frac{dv}{dt} = \omega CV_0\cos\omega t = \omega CV_0\ \mathrm{sen}(\omega t + 90^\circ)$$
+
+La amplitud de la corriente es $I_0 = \omega CV_0$, o sea $V_0 = \frac{1}{\omega C}I_0$: el cociente $X_C = \frac{1}{\omega C}$ hace de "resistencia". Y la corriente va 90° adelante.
+
+**Deducción de la impedancia** (atajo: $Z = \sqrt{R^2 + X_C^2}$). En serie la corriente es la misma en los dos. La tensión en R está en fase con ella ($V_R = RI$) y la del capacitor, 90° atrás ($V_C = X_CI$). Dos oscilaciones a 90° se suman como vectores perpendiculares (fasores), con Pitágoras: $V = \sqrt{V_R^2 + V_C^2} = I\sqrt{R^2 + X_C^2}$, y $Z = V/I$.
+
+**Paso 1 — Impedancia (ítem a).** Ley de Ohm con valores eficaces: $Z = \dfrac{100\ \text{V}}{0{,}2\ \text{A}} = 500\ \Omega$.
+
+**Paso 2 — R y X (ítem b).** En el triángulo de impedancias, $Z$ es la hipotenusa, $R$ el cateto junto al ángulo $\phi = 60^\circ$ y $X_C$ el opuesto:
+
+$$R = Z\cos60^\circ = 250\ \Omega \qquad X_C = Z\ \mathrm{sen}\ 60^\circ = 433\ \Omega$$
+
+Despejando de $X_C = 1/\omega C$, con $\omega = 2\pi\cdot50 = 314{,}16$ rad/s: $C = \dfrac{1}{314{,}16\cdot433}\ \text{F} = 7{,}35\ \mu\text{F}$.
+
+**Paso 3 — Tensiones (ítems c y d).** Ohm en cada elemento: $V_R = 250\cdot0{,}2 = 50$ V y $V_C = 433\cdot0{,}2 = 86{,}6$ V. Sumadas como números darían 136,6 V, más que los 100 del generador; sumadas con Pitágoras, $\sqrt{50^2 + 86{,}6^2} = 100$ V ✓.
+
+**Paso 4 — Bobina para resonancia (ítem e).** En resonancia $X_L = X_C$, o sea $\omega'L = \frac{1}{\omega'C}$, de donde $\omega'^2LC = 1$. Con $\omega' = 2\omega = 628{,}3$ rad/s:
+
+$$L = \frac{1}{\omega'^2C} = \frac{1}{628{,}3^2\cdot7{,}35\times10^{-6}}\ \text{H} = 0{,}345\ \text{H}$$
+
+**Paso 5 — Potencia (ítem f).** El capacitor no consume energía en promedio (la guarda y la devuelve); solo disipa la resistencia: $P = RI_{EF}^2 = 250\cdot0{,}04 = 10$ W.
+
+**Paso 6 — Paralelo (ítem g).** En paralelo, los dos elementos están conectados directamente a los bornes del generador: la resistencia tiene los 100 V.
+
+**Paso 7 — Fasores (ítem h).** RC: $V_R$ en fase con $I$, $V_C$ 90° atrás, y $\mathcal E$ 60° atrás de $I$. RLC a la frecuencia doble: $V_L$ y $V_C$ se cancelan y $\mathcal E$ queda en fase con $I$.
+
+</details>
 
 </details>
 
@@ -120,21 +158,6 @@ Suponga que el circuito del ejercicio anterior fuera un RL serie, con la corrien
 <details>
 <summary>Solución paso a paso</summary>
 
-**Qué piden, en palabras.**
-
-- El mismo circuito del ejercicio 1, pero con una bobina en lugar del capacitor: ahora la corriente **atrasa** 60°.
-- Piden: qué resultados cambian y cómo.
-
-**La idea, desde cero.** Con corriente alterna, la tensión y la corriente oscilan como senos: $v = V_0\sin(\omega t)$, con $\omega = 2\pi f$. Cada elemento relaciona tensión y corriente de una forma distinta:
-
-- **Resistencia:** $v = Ri$. Tensión y corriente suben y bajan juntas (en fase).
-- **Bobina:** $v = L\ di/dt$. Se opone a los cambios de corriente, y la corriente queda **atrasada** 90°. Su "resistencia" en alterna es la reactancia $X_L = \omega L$: crece con la frecuencia.
-- **Capacitor:** $v = q/C$. Tiene que cargarse antes de tener tensión, y la corriente queda **adelantada** 90°. Su reactancia es $X_C = 1/(\omega C)$: crece al bajar la frecuencia.
-
-En serie, la "resistencia total" es la **impedancia** $Z = \sqrt{R^2 + (X_L - X_C)^2}$, y cumple $V = ZI$ (con amplitudes o con valores eficaces). Esto se ve en un triángulo rectángulo con catetos $R$ y $X_L - X_C$ e hipotenusa $Z$. El ángulo $\varphi$ del triángulo es el desfasaje entre tensión y corriente: $\cos\varphi = R/Z$. Si gana la bobina ($X_L > X_C$, **inductivo**), la tensión adelanta; si gana el capacitor (**capacitivo**), adelanta la corriente. El triángulo de impedancias tiene los mismos lados ($Z$, $R$, $\lvert X\rvert$), pero ahora la reactancia es de una bobina, no de un capacitor. Para la resonancia hay que agregar el elemento que falta, un capacitor.
-
-**Resolución.**
-
 **Paso 1 — Qué se mantiene.** La tensión, la corriente eficaz y el **módulo** del ángulo (60°) son los mismos. Ahora la corriente **atrasa**: es inductivo. Por lo tanto $Z$, $R$, $|X|$, $V_R$, $V_X$ y la potencia no cambian.
 
 **Paso 2 — Inductancia.** Ahora la reactancia de 433 Ω es inductiva:
@@ -148,6 +171,44 @@ $$C = \frac{1}{(2\omega)^2L} = \frac{1}{(628{,}3)^2\cdot1{,}378}\ \text{F} = 1{,
 > El enunciado menciona "80 V cayendo sobre el inductor", pero con los mismos $Z$ y $\phi$ la tensión en el inductor es $433\cdot0{,}2 = 86{,}6$ V. La guía también considera que el ítem d no cambia.
 
 **Paso 4 — Fasores.** Ahora la tensión adelanta 60° a la corriente; en resonancia siguen en fase.
+
+<details>
+<summary>Solución paso a paso desde 0</summary>
+
+**Qué piden, en palabras.**
+
+- El mismo circuito del ejercicio 1, pero con una bobina en lugar del capacitor: ahora la corriente **atrasa** 60°.
+- Piden: qué resultados cambian y cómo.
+
+**La idea, desde cero.** Con corriente alterna, la tensión y la corriente oscilan como senos: $v = V_0\sin(\omega t)$, con $\omega = 2\pi f$. Cada elemento relaciona tensión y corriente de una forma distinta:
+
+- **Resistencia:** $v = Ri$. Tensión y corriente suben y bajan juntas (en fase).
+- **Bobina:** $v = L\ di/dt$. Se opone a los cambios de corriente, y la corriente queda **atrasada** 90°. Su "resistencia" en alterna es la reactancia $X_L = \omega L$: crece con la frecuencia.
+- **Capacitor:** $v = q/C$. Tiene que cargarse antes de tener tensión, y la corriente queda **adelantada** 90°. Su reactancia es $X_C = 1/(\omega C)$: crece al bajar la frecuencia.
+
+En serie, la "resistencia total" es la **impedancia** $Z = \sqrt{R^2 + (X_L - X_C)^2}$, y cumple $V = ZI$ (con amplitudes o con valores eficaces). Esto se ve en un triángulo rectángulo con catetos $R$ y $X_L - X_C$ e hipotenusa $Z$. El ángulo $\varphi$ del triángulo es el desfasaje entre tensión y corriente: $\cos\varphi = R/Z$. Si gana la bobina ($X_L > X_C$, **inductivo**), la tensión adelanta; si gana el capacitor (**capacitivo**), adelanta la corriente. El triángulo de impedancias tiene los mismos lados ($Z$, $R$, $\lvert X\rvert$), pero ahora la reactancia es de una bobina, no de un capacitor. Para la resonancia hay que agregar el elemento que falta, un capacitor.
+
+**Resolución explicada.**
+
+**Deducción de la reactancia inductiva** (atajo: $X_L = \omega L$). En la bobina $v = L\frac{di}{dt}$. Con $i = I_0\ \mathrm{sen}\ \omega t$:
+
+$$v = L\omega I_0\cos\omega t = \omega LI_0\ \mathrm{sen}(\omega t + 90^\circ)$$
+
+La amplitud de la tensión es $\omega L$ por la de la corriente ($X_L = \omega L$), y la tensión va 90° adelante: la corriente atrasa.
+
+**Paso 1 — Qué se mantiene.** El generador (100 V), la corriente (0,2 A) y el ángulo (60°, ahora atrasando) son iguales. El triángulo de impedancias tiene los mismos lados: $Z = 500\ \Omega$, $R = 250\ \Omega$, $\lvert X\rvert = 433\ \Omega$. Por eso $V_R = 50$ V, $V_X = 86{,}6$ V y $P = 10$ W no cambian.
+
+**Paso 2 — Qué cambia: el elemento.** Ahora los 433 Ω son de una bobina. De $X_L = \omega L$:
+
+$$L = \frac{433}{314{,}16}\ \text{H} = 1{,}38\ \text{H}$$
+
+**Paso 3 — Resonancia al doble de frecuencia.** Para cancelar una bobina hay que agregar un capacitor. De $\omega'^2LC = 1$ con $\omega' = 628{,}3$ rad/s:
+
+$$C = \frac{1}{\omega'^2L} = \frac{1}{628{,}3^2\cdot1{,}378}\ \text{F} = 1{,}84\ \mu\text{F}$$
+
+**Paso 4 — Fasores.** Ahora $V_L$ va 90° adelante de $I$, y $\mathcal E$ adelanta 60° a $I$.
+
+</details>
 
 </details>
 
@@ -175,21 +236,6 @@ En las especificaciones de una lámpara incandescente se lee: 120 V, 60 W. Se sa
 <details>
 <summary>Solución paso a paso</summary>
 
-**Qué piden, en palabras.**
-
-- Una lámpara de 120 V y 60 W (filamento de 240 Ω) se quiere conectar a 220 V y 50 Hz sin que cambie su potencia.
-- Piden: qué bobina conectar en serie.
-
-**La idea, desde cero.** Con corriente alterna, la tensión y la corriente oscilan como senos: $v = V_0\sin(\omega t)$, con $\omega = 2\pi f$. Cada elemento relaciona tensión y corriente de una forma distinta:
-
-- **Resistencia:** $v = Ri$. Tensión y corriente suben y bajan juntas (en fase).
-- **Bobina:** $v = L\ di/dt$. Se opone a los cambios de corriente, y la corriente queda **atrasada** 90°. Su "resistencia" en alterna es la reactancia $X_L = \omega L$: crece con la frecuencia.
-- **Capacitor:** $v = q/C$. Tiene que cargarse antes de tener tensión, y la corriente queda **adelantada** 90°. Su reactancia es $X_C = 1/(\omega C)$: crece al bajar la frecuencia.
-
-En serie, la "resistencia total" es la **impedancia** $Z = \sqrt{R^2 + (X_L - X_C)^2}$, y cumple $V = ZI$ (con amplitudes o con valores eficaces). Esto se ve en un triángulo rectángulo con catetos $R$ y $X_L - X_C$ e hipotenusa $Z$. El ángulo $\varphi$ del triángulo es el desfasaje entre tensión y corriente: $\cos\varphi = R/Z$. Si gana la bobina ($X_L > X_C$, **inductivo**), la tensión adelanta; si gana el capacitor (**capacitivo**), adelanta la corriente. Para que la lámpara dé la misma potencia, tiene que pasar por ella la misma corriente que a 120 V, porque $P = I^2R$ con $R$ fija. Con 220 V, para tener esa corriente hace falta una impedancia mayor, $Z = V/I$. La bobina aporta la reactancia que falta sin consumir potencia: una resistencia también serviría, pero desperdiciaría energía en calor.
-
-**Resolución.**
-
 **Paso 1 — Corriente nominal.** Para dar la misma potencia, por la lámpara tiene que pasar la misma corriente que a 120 V:
 
 $$I = \frac{P}{V_{nom}}$$
@@ -209,6 +255,44 @@ $$I = \frac{60}{120}\ \text{A} = 0{,}5\ \text{A} \qquad Z = \frac{220}{0{,}5}\ \
 $$L = \frac{\sqrt{440^2 - 240^2}}{2\pi\cdot50}\ \text{H} = \frac{368{,}8}{314{,}16}\ \text{H} = 1{,}17\ \text{H}$$
 
 (Se usa una inductancia y no una resistencia porque la bobina no disipa potencia.)
+
+<details>
+<summary>Solución paso a paso desde 0</summary>
+
+**Qué piden, en palabras.**
+
+- Una lámpara de 120 V y 60 W (filamento de 240 Ω) se quiere conectar a 220 V y 50 Hz sin que cambie su potencia.
+- Piden: qué bobina conectar en serie.
+
+**La idea, desde cero.** Con corriente alterna, la tensión y la corriente oscilan como senos: $v = V_0\sin(\omega t)$, con $\omega = 2\pi f$. Cada elemento relaciona tensión y corriente de una forma distinta:
+
+- **Resistencia:** $v = Ri$. Tensión y corriente suben y bajan juntas (en fase).
+- **Bobina:** $v = L\ di/dt$. Se opone a los cambios de corriente, y la corriente queda **atrasada** 90°. Su "resistencia" en alterna es la reactancia $X_L = \omega L$: crece con la frecuencia.
+- **Capacitor:** $v = q/C$. Tiene que cargarse antes de tener tensión, y la corriente queda **adelantada** 90°. Su reactancia es $X_C = 1/(\omega C)$: crece al bajar la frecuencia.
+
+En serie, la "resistencia total" es la **impedancia** $Z = \sqrt{R^2 + (X_L - X_C)^2}$, y cumple $V = ZI$ (con amplitudes o con valores eficaces). Esto se ve en un triángulo rectángulo con catetos $R$ y $X_L - X_C$ e hipotenusa $Z$. El ángulo $\varphi$ del triángulo es el desfasaje entre tensión y corriente: $\cos\varphi = R/Z$. Si gana la bobina ($X_L > X_C$, **inductivo**), la tensión adelanta; si gana el capacitor (**capacitivo**), adelanta la corriente. Para que la lámpara dé la misma potencia, tiene que pasar por ella la misma corriente que a 120 V, porque $P = I^2R$ con $R$ fija. Con 220 V, para tener esa corriente hace falta una impedancia mayor, $Z = V/I$. La bobina aporta la reactancia que falta sin consumir potencia: una resistencia también serviría, pero desperdiciaría energía en calor.
+
+**Resolución explicada.**
+
+**Paso 1 — Qué tiene que pasar para la misma potencia.** La lámpara es una resistencia de 240 Ω y su potencia es $P = I^2R$. Si $R$ no cambia, la misma potencia exige la misma corriente que en sus condiciones nominales (120 V, 60 W). De $P = VI$:
+
+$$I = \frac{60\ \text{W}}{120\ \text{V}} = 0{,}5\ \text{A}$$
+
+(Comprobación: $I^2R = 0{,}25\cdot240 = 60$ W ✓.)
+
+**Paso 2 — Impedancia total necesaria.** Con 220 V eficaces y 0,5 A, la ley de Ohm en alterna da $Z = \dfrac{220}{0{,}5} = 440\ \Omega$.
+
+**Paso 3 — Reactancia que falta.** En serie, R y la bobina forman el triángulo $Z^2 = R^2 + X_L^2$:
+
+$$X_L = \sqrt{440^2 - 240^2}\ \Omega = 368{,}8\ \Omega$$
+
+**Paso 4 — Inductancia.** De $X_L = \omega L$, con $\omega = 2\pi\cdot50 = 314{,}16$ rad/s:
+
+$$L = \frac{368{,}8}{314{,}16}\ \text{H} = 1{,}17\ \text{H}$$
+
+**Paso 5 — Por qué una bobina.** Una resistencia en serie también limitaría la corriente, pero disiparía en calor $I^2R$. La bobina guarda energía en un cuarto de ciclo y la devuelve en el siguiente: en promedio no consume nada.
+
+</details>
 
 </details>
 
@@ -232,23 +316,6 @@ El diagrama de fases de la figura corresponde a un circuito de CA de sólo dos e
 <details>
 <summary>Solución paso a paso</summary>
 
-**Qué piden, en palabras.**
-
-- Un circuito de solo dos elementos disipa 40 W a 50 Hz. En el diagrama de fasores la corriente va adelantada, y las amplitudes son 2 A y 80 V.
-- Piden: cuáles son los dos elementos y cuánto valen.
-
-**La idea, desde cero.** Un **fasor** es una flecha que representa una tensión o una corriente alterna: su largo es la amplitud y su ángulo, la fase. Lo único que importa es cuál va adelante (girada en sentido antihorario). Corriente adelantada → manda un capacitor. Como el circuito disipa potencia, el otro elemento tiene que ser una resistencia (bobina y capacitor no disipan).
-
-Con corriente alterna, la tensión y la corriente oscilan como senos: $v = V_0\sin(\omega t)$, con $\omega = 2\pi f$. Cada elemento relaciona tensión y corriente de una forma distinta:
-
-- **Resistencia:** $v = Ri$. Tensión y corriente suben y bajan juntas (en fase).
-- **Bobina:** $v = L\ di/dt$. Se opone a los cambios de corriente, y la corriente queda **atrasada** 90°. Su "resistencia" en alterna es la reactancia $X_L = \omega L$: crece con la frecuencia.
-- **Capacitor:** $v = q/C$. Tiene que cargarse antes de tener tensión, y la corriente queda **adelantada** 90°. Su reactancia es $X_C = 1/(\omega C)$: crece al bajar la frecuencia.
-
-En serie, la "resistencia total" es la **impedancia** $Z = \sqrt{R^2 + (X_L - X_C)^2}$, y cumple $V = ZI$ (con amplitudes o con valores eficaces). Esto se ve en un triángulo rectángulo con catetos $R$ y $X_L - X_C$ e hipotenusa $Z$. El ángulo $\varphi$ del triángulo es el desfasaje entre tensión y corriente: $\cos\varphi = R/Z$. Si gana la bobina ($X_L > X_C$, **inductivo**), la tensión adelanta; si gana el capacitor (**capacitivo**), adelanta la corriente. **Potencias:** la activa (la que se consume de verdad, solo en la resistencia) es el promedio en un período de $v\cdot i$, que da $P = \tfrac12V_0I_0\cos\varphi = V_{EF}I_{EF}\cos\varphi = I_{EF}^2R$. Los **valores eficaces** son los de pico divididos $\sqrt2$, y son los que miden los instrumentos. La aparente es $S = V_{EF}I_{EF}$ y la reactiva $Q = V_{EF}I_{EF}\sin\varphi$: son los lados del triángulo de impedancias multiplicados por $I_{EF}^2$.
-
-**Resolución.**
-
 **Paso 1 — Qué elementos son.** En el diagrama la corriente está **adelantada** respecto de la tensión: es un circuito capacitivo, con dos elementos **R y C**. Los valores son de pico: $i_0 = 2$ A y $\mathcal E_0 = 80$ V.
 
 **Paso 2 — R.** Solo la resistencia disipa: $P = \tfrac12i_0^2R$:
@@ -264,6 +331,44 @@ $$C = \frac{1}{\omega X_C}$$
 $$R = \frac{80}{4}\ \Omega = 20\ \Omega \qquad Z = \frac{80}{2}\ \Omega = 40\ \Omega \qquad X_C = \sqrt{1600 - 400}\ \Omega = 34{,}6\ \Omega$$
 
 $$C = \frac{1}{314{,}16\cdot34{,}6}\ \text{F} = 92\ \mu\text{F}$$
+
+<details>
+<summary>Solución paso a paso desde 0</summary>
+
+**Qué piden, en palabras.**
+
+- Un circuito de solo dos elementos disipa 40 W a 50 Hz. En el diagrama de fasores la corriente va adelantada, y las amplitudes son 2 A y 80 V.
+- Piden: cuáles son los dos elementos y cuánto valen.
+
+**La idea, desde cero.** Un **fasor** es una flecha que representa una tensión o una corriente alterna: su largo es la amplitud y su ángulo, la fase. Lo único que importa es cuál va adelante (girada en sentido antihorario). Corriente adelantada → manda un capacitor. Como el circuito disipa potencia, el otro elemento tiene que ser una resistencia (bobina y capacitor no disipan).
+
+Con corriente alterna, la tensión y la corriente oscilan como senos: $v = V_0\sin(\omega t)$, con $\omega = 2\pi f$. Cada elemento relaciona tensión y corriente de una forma distinta:
+
+- **Resistencia:** $v = Ri$. Tensión y corriente suben y bajan juntas (en fase).
+- **Bobina:** $v = L\ di/dt$. Se opone a los cambios de corriente, y la corriente queda **atrasada** 90°. Su "resistencia" en alterna es la reactancia $X_L = \omega L$: crece con la frecuencia.
+- **Capacitor:** $v = q/C$. Tiene que cargarse antes de tener tensión, y la corriente queda **adelantada** 90°. Su reactancia es $X_C = 1/(\omega C)$: crece al bajar la frecuencia.
+
+En serie, la "resistencia total" es la **impedancia** $Z = \sqrt{R^2 + (X_L - X_C)^2}$, y cumple $V = ZI$ (con amplitudes o con valores eficaces). Esto se ve en un triángulo rectángulo con catetos $R$ y $X_L - X_C$ e hipotenusa $Z$. El ángulo $\varphi$ del triángulo es el desfasaje entre tensión y corriente: $\cos\varphi = R/Z$. Si gana la bobina ($X_L > X_C$, **inductivo**), la tensión adelanta; si gana el capacitor (**capacitivo**), adelanta la corriente. **Potencias:** la activa (la que se consume de verdad, solo en la resistencia) es el promedio en un período de $v\cdot i$, que da $P = \tfrac12V_0I_0\cos\varphi = V_{EF}I_{EF}\cos\varphi = I_{EF}^2R$. Los **valores eficaces** son los de pico divididos $\sqrt2$, y son los que miden los instrumentos. La aparente es $S = V_{EF}I_{EF}$ y la reactiva $Q = V_{EF}I_{EF}\sin\varphi$: son los lados del triángulo de impedancias multiplicados por $I_{EF}^2$.
+
+**Resolución explicada.**
+
+**Deducción de la potencia media** (atajo: $P = \tfrac12I_0^2R$). En la resistencia, $p = i^2R = I_0^2R\ \mathrm{sen}^2\omega t$. El promedio de $\mathrm{sen}^2$ en un período es $\tfrac12$ (porque $\mathrm{sen}^2 + \cos^2 = 1$ y los dos promedian lo mismo), así que $P = \tfrac12I_0^2R$. En la bobina y el capacitor tensión y corriente están a 90°: el producto $v\cdot i$ es positivo medio ciclo y negativo el otro, y promedia cero.
+
+**Paso 1 — Qué elementos son.** En el diagrama la corriente está adelantada respecto de la tensión. Eso solo pasa si hay un capacitor (una bobina la atrasaría, y una resistencia sola la pondría en fase). Como disipa potencia, el otro elemento tiene que ser una resistencia: **R y C**.
+
+**Paso 2 — R a partir de la potencia.** Solo la resistencia disipa. Con la corriente de pico $i_0 = 2$ A:
+
+$$R = \frac{2P}{i_0^2} = \frac{2\cdot40}{4}\ \Omega = 20\ \Omega$$
+
+**Paso 3 — Impedancia.** Con amplitudes: $Z = \dfrac{80\ \text{V}}{2\ \text{A}} = 40\ \Omega$.
+
+**Paso 4 — Reactancia.** Triángulo de impedancias: $X_C = \sqrt{Z^2 - R^2} = \sqrt{1600 - 400}\ \Omega = 34{,}6\ \Omega$.
+
+**Paso 5 — Capacidad.** De $X_C = 1/\omega C$ con $\omega = 314{,}16$ rad/s:
+
+$$C = \frac{1}{314{,}16\cdot34{,}6}\ \text{F} = 92\ \mu\text{F}$$
+
+</details>
 
 </details>
 
@@ -289,21 +394,6 @@ b) ¿Aumentaría o disminuiría usted el valor de *C* si se propusiera hacer ent
 <details>
 <summary>Solución paso a paso</summary>
 
-**Qué piden, en palabras.**
-
-- Un RLC serie disipa 80 W. La corriente atrasa respecto de la tensión. Amplitudes: 2 A y 100 V.
-- **a)** $X_L - X_C$. **b)** Para llevarlo a resonancia sin tocar L ni la frecuencia, ¿hay que aumentar o disminuir C?
-
-**La idea, desde cero.** Con corriente alterna, la tensión y la corriente oscilan como senos: $v = V_0\sin(\omega t)$, con $\omega = 2\pi f$. Cada elemento relaciona tensión y corriente de una forma distinta:
-
-- **Resistencia:** $v = Ri$. Tensión y corriente suben y bajan juntas (en fase).
-- **Bobina:** $v = L\ di/dt$. Se opone a los cambios de corriente, y la corriente queda **atrasada** 90°. Su "resistencia" en alterna es la reactancia $X_L = \omega L$: crece con la frecuencia.
-- **Capacitor:** $v = q/C$. Tiene que cargarse antes de tener tensión, y la corriente queda **adelantada** 90°. Su reactancia es $X_C = 1/(\omega C)$: crece al bajar la frecuencia.
-
-En serie, la "resistencia total" es la **impedancia** $Z = \sqrt{R^2 + (X_L - X_C)^2}$, y cumple $V = ZI$ (con amplitudes o con valores eficaces). Esto se ve en un triángulo rectángulo con catetos $R$ y $X_L - X_C$ e hipotenusa $Z$. El ángulo $\varphi$ del triángulo es el desfasaje entre tensión y corriente: $\cos\varphi = R/Z$. Si gana la bobina ($X_L > X_C$, **inductivo**), la tensión adelanta; si gana el capacitor (**capacitivo**), adelanta la corriente. **Potencias:** la activa (la que se consume de verdad, solo en la resistencia) es el promedio en un período de $v\cdot i$, que da $P = \tfrac12V_0I_0\cos\varphi = V_{EF}I_{EF}\cos\varphi = I_{EF}^2R$. Los **valores eficaces** son los de pico divididos $\sqrt2$, y son los que miden los instrumentos. La aparente es $S = V_{EF}I_{EF}$ y la reactiva $Q = V_{EF}I_{EF}\sin\varphi$: son los lados del triángulo de impedancias multiplicados por $I_{EF}^2$. **Resonancia:** es la frecuencia en la que $X_L = X_C$, o sea $\omega_0 = 1/\sqrt{LC}$. Ahí bobina y capacitor se cancelan, $Z = R$ es mínima, la corriente es máxima y está en fase con la tensión. Por debajo de $\omega_0$ manda el capacitor; por encima, la bobina.
-
-**Resolución.**
-
 **Paso 1 — R.** $P = \tfrac12i_0^2R$, así que $R = \dfrac{2P}{i_0^2}$.
 
 **Paso 2 — Z.** $Z = \dfrac{\mathcal E_0}{i_0}$.
@@ -317,6 +407,36 @@ $$X_L - X_C = \sqrt{Z^2 - R^2}$$
 $$R = \frac{160}{4}\ \Omega = 40\ \Omega \qquad Z = 50\ \Omega \qquad X_L - X_C = \sqrt{2500 - 1600}\ \Omega = 30\ \Omega$$
 
 **Paso 5 — Ítem b.** Para la resonancia hace falta $X_C = X_L$, es decir **aumentar** $X_C = \dfrac{1}{\omega C}$. Con $\omega$ fija, eso se logra **disminuyendo** $C$.
+
+<details>
+<summary>Solución paso a paso desde 0</summary>
+
+**Qué piden, en palabras.**
+
+- Un RLC serie disipa 80 W. La corriente atrasa respecto de la tensión. Amplitudes: 2 A y 100 V.
+- **a)** $X_L - X_C$. **b)** Para llevarlo a resonancia sin tocar L ni la frecuencia, ¿hay que aumentar o disminuir C?
+
+**La idea, desde cero.** Con corriente alterna, la tensión y la corriente oscilan como senos: $v = V_0\sin(\omega t)$, con $\omega = 2\pi f$. Cada elemento relaciona tensión y corriente de una forma distinta:
+
+- **Resistencia:** $v = Ri$. Tensión y corriente suben y bajan juntas (en fase).
+- **Bobina:** $v = L\ di/dt$. Se opone a los cambios de corriente, y la corriente queda **atrasada** 90°. Su "resistencia" en alterna es la reactancia $X_L = \omega L$: crece con la frecuencia.
+- **Capacitor:** $v = q/C$. Tiene que cargarse antes de tener tensión, y la corriente queda **adelantada** 90°. Su reactancia es $X_C = 1/(\omega C)$: crece al bajar la frecuencia.
+
+En serie, la "resistencia total" es la **impedancia** $Z = \sqrt{R^2 + (X_L - X_C)^2}$, y cumple $V = ZI$ (con amplitudes o con valores eficaces). Esto se ve en un triángulo rectángulo con catetos $R$ y $X_L - X_C$ e hipotenusa $Z$. El ángulo $\varphi$ del triángulo es el desfasaje entre tensión y corriente: $\cos\varphi = R/Z$. Si gana la bobina ($X_L > X_C$, **inductivo**), la tensión adelanta; si gana el capacitor (**capacitivo**), adelanta la corriente. **Potencias:** la activa (la que se consume de verdad, solo en la resistencia) es el promedio en un período de $v\cdot i$, que da $P = \tfrac12V_0I_0\cos\varphi = V_{EF}I_{EF}\cos\varphi = I_{EF}^2R$. Los **valores eficaces** son los de pico divididos $\sqrt2$, y son los que miden los instrumentos. La aparente es $S = V_{EF}I_{EF}$ y la reactiva $Q = V_{EF}I_{EF}\sin\varphi$: son los lados del triángulo de impedancias multiplicados por $I_{EF}^2$. **Resonancia:** es la frecuencia en la que $X_L = X_C$, o sea $\omega_0 = 1/\sqrt{LC}$. Ahí bobina y capacitor se cancelan, $Z = R$ es mínima, la corriente es máxima y está en fase con la tensión. Por debajo de $\omega_0$ manda el capacitor; por encima, la bobina.
+
+**Resolución explicada.**
+
+**Paso 1 — R a partir de la potencia.** Solo disipa la resistencia, y la potencia media con valores de pico es $P = \tfrac12i_0^2R$ (el promedio de $\mathrm{sen}^2$ es $\tfrac12$):
+
+$$R = \frac{2P}{i_0^2} = \frac{160}{4}\ \Omega = 40\ \Omega$$
+
+**Paso 2 — Impedancia.** $Z = \dfrac{\mathcal E_0}{i_0} = \dfrac{100}{2}\ \Omega = 50\ \Omega$.
+
+**Paso 3 — Reactancia neta (ítem a).** Del triángulo, $Z^2 = R^2 + (X_L - X_C)^2$, así que $\lvert X_L - X_C\rvert = \sqrt{2500 - 1600} = 30\ \Omega$. El signo sale del desfasaje: la corriente atrasa, así que manda la bobina, y $X_L - X_C = +30\ \Omega$.
+
+**Paso 4 — Ítem b.** Resonancia es $X_L = X_C$. Hoy $X_C$ es 30 Ω más chica que $X_L$: hay que agrandarla. Como $X_C = \dfrac{1}{\omega C}$, con $\omega$ fija, $X_C$ crece si $C$ **disminuye**.
+
+</details>
 
 </details>
 
@@ -345,21 +465,6 @@ b) los valores de *L* y *C*.
 <details>
 <summary>Solución paso a paso</summary>
 
-**Qué piden, en palabras.**
-
-- Un RLC serie trabaja a 50 Hz y resuena a 40 Hz. Potencia aparente 60 VA; corriente de pico 0,4 A, que atrasa 37°.
-- **a)** R. **b)** L y C.
-
-**La idea, desde cero.** Con corriente alterna, la tensión y la corriente oscilan como senos: $v = V_0\sin(\omega t)$, con $\omega = 2\pi f$. Cada elemento relaciona tensión y corriente de una forma distinta:
-
-- **Resistencia:** $v = Ri$. Tensión y corriente suben y bajan juntas (en fase).
-- **Bobina:** $v = L\ di/dt$. Se opone a los cambios de corriente, y la corriente queda **atrasada** 90°. Su "resistencia" en alterna es la reactancia $X_L = \omega L$: crece con la frecuencia.
-- **Capacitor:** $v = q/C$. Tiene que cargarse antes de tener tensión, y la corriente queda **adelantada** 90°. Su reactancia es $X_C = 1/(\omega C)$: crece al bajar la frecuencia.
-
-En serie, la "resistencia total" es la **impedancia** $Z = \sqrt{R^2 + (X_L - X_C)^2}$, y cumple $V = ZI$ (con amplitudes o con valores eficaces). Esto se ve en un triángulo rectángulo con catetos $R$ y $X_L - X_C$ e hipotenusa $Z$. El ángulo $\varphi$ del triángulo es el desfasaje entre tensión y corriente: $\cos\varphi = R/Z$. Si gana la bobina ($X_L > X_C$, **inductivo**), la tensión adelanta; si gana el capacitor (**capacitivo**), adelanta la corriente. **Potencias:** la activa (la que se consume de verdad, solo en la resistencia) es el promedio en un período de $v\cdot i$, que da $P = \tfrac12V_0I_0\cos\varphi = V_{EF}I_{EF}\cos\varphi = I_{EF}^2R$. Los **valores eficaces** son los de pico divididos $\sqrt2$, y son los que miden los instrumentos. La aparente es $S = V_{EF}I_{EF}$ y la reactiva $Q = V_{EF}I_{EF}\sin\varphi$: son los lados del triángulo de impedancias multiplicados por $I_{EF}^2$. **Resonancia:** es la frecuencia en la que $X_L = X_C$, o sea $\omega_0 = 1/\sqrt{LC}$. Ahí bobina y capacitor se cancelan, $Z = R$ es mínima, la corriente es máxima y está en fase con la tensión. Por debajo de $\omega_0$ manda el capacitor; por encima, la bobina. Saber la frecuencia de resonancia da una relación entre L y C: $C = 1/(\omega_0^2L)$. Reemplazando en la reactancia neta, queda una sola incógnita.
-
-**Resolución.**
-
 **Paso 1 — Corriente eficaz.** $I_{EF} = i_0/\sqrt2 = 0{,}283$ A.
 
 **Paso 2 — R (ítem a).** La potencia activa es $P = S\cos\phi = RI_{EF}^2$:
@@ -382,6 +487,48 @@ $$C = \frac{1}{(2\pi\cdot40)^2\cdot4{,}0}\ \text{F} = 3{,}96\ \mu\text{F}$$
 
 > La guía da $L \approx 0{,}84$ H y $C \approx 18{,}8\ \mu\text{F}$. Ese par cumple la condición de resonancia a 40 Hz, pero con él $X = 0{,}84\cdot113{,}1 = 95\ \Omega$ y $\tan\phi = 95/600$, es decir $\phi = 9°$ en lugar de 37°. Con los datos del enunciado ($R = 600\ \Omega$ y $\phi = 37°$) se obtiene $L = 4$ H y $C = 3{,}96\ \mu\text{F}$.
 
+<details>
+<summary>Solución paso a paso desde 0</summary>
+
+**Qué piden, en palabras.**
+
+- Un RLC serie trabaja a 50 Hz y resuena a 40 Hz. Potencia aparente 60 VA; corriente de pico 0,4 A, que atrasa 37°.
+- **a)** R. **b)** L y C.
+
+**La idea, desde cero.** Con corriente alterna, la tensión y la corriente oscilan como senos: $v = V_0\sin(\omega t)$, con $\omega = 2\pi f$. Cada elemento relaciona tensión y corriente de una forma distinta:
+
+- **Resistencia:** $v = Ri$. Tensión y corriente suben y bajan juntas (en fase).
+- **Bobina:** $v = L\ di/dt$. Se opone a los cambios de corriente, y la corriente queda **atrasada** 90°. Su "resistencia" en alterna es la reactancia $X_L = \omega L$: crece con la frecuencia.
+- **Capacitor:** $v = q/C$. Tiene que cargarse antes de tener tensión, y la corriente queda **adelantada** 90°. Su reactancia es $X_C = 1/(\omega C)$: crece al bajar la frecuencia.
+
+En serie, la "resistencia total" es la **impedancia** $Z = \sqrt{R^2 + (X_L - X_C)^2}$, y cumple $V = ZI$ (con amplitudes o con valores eficaces). Esto se ve en un triángulo rectángulo con catetos $R$ y $X_L - X_C$ e hipotenusa $Z$. El ángulo $\varphi$ del triángulo es el desfasaje entre tensión y corriente: $\cos\varphi = R/Z$. Si gana la bobina ($X_L > X_C$, **inductivo**), la tensión adelanta; si gana el capacitor (**capacitivo**), adelanta la corriente. **Potencias:** la activa (la que se consume de verdad, solo en la resistencia) es el promedio en un período de $v\cdot i$, que da $P = \tfrac12V_0I_0\cos\varphi = V_{EF}I_{EF}\cos\varphi = I_{EF}^2R$. Los **valores eficaces** son los de pico divididos $\sqrt2$, y son los que miden los instrumentos. La aparente es $S = V_{EF}I_{EF}$ y la reactiva $Q = V_{EF}I_{EF}\sin\varphi$: son los lados del triángulo de impedancias multiplicados por $I_{EF}^2$. **Resonancia:** es la frecuencia en la que $X_L = X_C$, o sea $\omega_0 = 1/\sqrt{LC}$. Ahí bobina y capacitor se cancelan, $Z = R$ es mínima, la corriente es máxima y está en fase con la tensión. Por debajo de $\omega_0$ manda el capacitor; por encima, la bobina. Saber la frecuencia de resonancia da una relación entre L y C: $C = 1/(\omega_0^2L)$. Reemplazando en la reactancia neta, queda una sola incógnita.
+
+**Resolución explicada.**
+
+**Deducción de la reactancia neta con la resonancia como dato** (atajo: $X = \omega L(1 - \omega_R^2/\omega^2)$). En resonancia $\omega_R^2 = \frac{1}{LC}$, o sea $\frac1C = \omega_R^2L$. Entonces
+
+$$X_L - X_C = \omega L - \frac{1}{\omega C} = \omega L - \frac{\omega_R^2L}{\omega} = \omega L\left(1 - \frac{\omega_R^2}{\omega^2}\right)$$
+
+Queda una sola incógnita, $L$.
+
+**Paso 1 — Corriente eficaz.** $I_{EF} = \dfrac{0{,}4}{\sqrt2} = 0{,}283$ A, y $I_{EF}^2 = 0{,}08$ A².
+
+**Paso 2 — R (ítem a).** La potencia activa es la aparente por el factor de potencia, $P = S\cos\phi = 60\cdot0{,}8 = 48$ W, y es la que disipa la resistencia, $P = RI_{EF}^2$:
+
+$$R = \frac{48}{0{,}08}\ \Omega = 600\ \Omega$$
+
+**Paso 3 — Reactancia neta.** En el triángulo, $\tan\phi = X/R$. La corriente atrasa (inductivo, $X > 0$): $X = 600\cdot\tan37^\circ = 452\ \Omega$.
+
+**Paso 4 — L (ítem b).** Con la fórmula deducida, $\omega = 2\pi\cdot50 = 314{,}16$ rad/s y $(\omega_R/\omega)^2 = (40/50)^2 = 0{,}64$:
+
+$$L = \frac{452}{314{,}16\cdot0{,}36}\ \text{H} = 4{,}0\ \text{H}$$
+
+**Paso 5 — C.** De la condición de resonancia, $C = \dfrac{1}{\omega_R^2L} = \dfrac{1}{(2\pi\cdot40)^2\cdot4}\ \text{F} = 3{,}96\ \mu\text{F}$.
+
+**Paso 6 — Comprobación.** $X_L = 314{,}16\cdot4 = 1257\ \Omega$, $X_C = \frac{1}{314{,}16\cdot3{,}96\times10^{-6}} = 804\ \Omega$, y la diferencia es 453 Ω ✓.
+
+</details>
+
 </details>
 
 **Respuesta:** a) $R = 600\ \Omega$; b) $L \approx 4{,}0$ H y $C \approx 3{,}96\ \mu\text{F}$ (la guía: $L \approx 0{,}84$ H, $C \approx 18{,}8\ \mu\text{F}$; ver nota)
@@ -390,409 +537,4 @@ $$C = \frac{1}{(2\pi\cdot40)^2\cdot4{,}0}\ \text{F} = 3{,}96\ \mu\text{F}$$
 
 ---
 
-### Ejercicio 7
-
-⭐ **Sirve para el 2º Parcial** (concepto base): ejercicio más simple que ayuda a entender el [tipo 16: RLC serie con la frecuencia de resonancia como dato](../Segundo%20Parcial/guia-de-resolucion-7-alterna.md#16-rlc-serie-con-la-frecuencia-de-resonancia-como-dato) de la guía de resolución. Practica por qué las tensiones de cada elemento no se suman como números (están desfasadas).
-
-El voltímetro representado en el circuito serie RLC de la figura indica 90V. Calcule:
-
-a) la tensión eficaz en cada elemento.
-
-b) el valor de la frecuencia *f<sub>0</sub>* que debería tener el generador para que el circuito esté en resonancia.
-
-![Figura del ejercicio 7](img/ej-07.png)
-
-> ⚠️ En el PDF de la guía los rótulos de la figura están superpuestos ("200V; 60 Hz", "150 V; 400 Hz", "R₂ μF"). Los resultados de la guía se reproducen con: **generador de 150 V eficaces**, $C = 25\ \mu\text{F}$, $L = 0{,}1$ H y $\omega = 800$ s⁻¹ ($f \approx 127$ Hz). Se resuelve con esos datos.
-
-<details>
-<summary><b>Solución</b></summary>
-
-<details>
-<summary>Solución paso a paso</summary>
-
-**Qué piden, en palabras.**
-
-- Un RLC serie con un voltímetro conectado sobre la bobina y el capacitor juntos, que marca 90 V.
-- **a)** La tensión eficaz en cada elemento. **b)** La frecuencia de resonancia.
-
-**La idea, desde cero.** Con corriente alterna, la tensión y la corriente oscilan como senos: $v = V_0\sin(\omega t)$, con $\omega = 2\pi f$. Cada elemento relaciona tensión y corriente de una forma distinta:
-
-- **Resistencia:** $v = Ri$. Tensión y corriente suben y bajan juntas (en fase).
-- **Bobina:** $v = L\ di/dt$. Se opone a los cambios de corriente, y la corriente queda **atrasada** 90°. Su "resistencia" en alterna es la reactancia $X_L = \omega L$: crece con la frecuencia.
-- **Capacitor:** $v = q/C$. Tiene que cargarse antes de tener tensión, y la corriente queda **adelantada** 90°. Su reactancia es $X_C = 1/(\omega C)$: crece al bajar la frecuencia.
-
-En serie, la "resistencia total" es la **impedancia** $Z = \sqrt{R^2 + (X_L - X_C)^2}$, y cumple $V = ZI$ (con amplitudes o con valores eficaces). Esto se ve en un triángulo rectángulo con catetos $R$ y $X_L - X_C$ e hipotenusa $Z$. El ángulo $\varphi$ del triángulo es el desfasaje entre tensión y corriente: $\cos\varphi = R/Z$. Si gana la bobina ($X_L > X_C$, **inductivo**), la tensión adelanta; si gana el capacitor (**capacitivo**), adelanta la corriente. Las tensiones de la bobina y del capacitor están en **contrafase** (una a +90° y otra a −90° de la corriente), así que, sumadas, se restan: un voltímetro conectado sobre los dos mide $\lvert V_L - V_C\rvert$. Por eso cada una puede ser mayor que la tensión del generador. La tensión total cumple $V^2 = V_R^2 + (V_L - V_C)^2$ (triángulo de tensiones). **Resonancia:** es la frecuencia en la que $X_L = X_C$, o sea $\omega_0 = 1/\sqrt{LC}$. Ahí bobina y capacitor se cancelan, $Z = R$ es mínima, la corriente es máxima y está en fase con la tensión. Por debajo de $\omega_0$ manda el capacitor; por encima, la bobina.
-
-**Resolución.**
-
-**Paso 1 — Qué mide el voltímetro.** Está conectado sobre el capacitor y la bobina juntos. Sus tensiones están en **contrafase** (una a +90° y otra a −90° de la corriente), así que el voltímetro mide la **diferencia**:
-
-$$V_{LC} = |V_L - V_C| = 90\ \text{V}$$
-
-**Paso 2 — Tensión en R.** Por el triángulo de tensiones, $\mathcal E^2 = V_R^2 + (V_L - V_C)^2$:
-
-$$V_R = \sqrt{\mathcal E^2 - V_{LC}^2} = \sqrt{150^2 - 90^2}\ \text{V} = 120\ \text{V}$$
-
-**Paso 3 — Reactancias.**
-
-$$X_L = \omega L = 800\cdot0{,}1 = 80\ \Omega \qquad X_C = \frac{1}{\omega C} = \frac{1}{800\cdot25\times10^{-6}} = 50\ \Omega$$
-
-**Paso 4 — Corriente y tensiones (ítem a).**
-
-$$I = \frac{V_{LC}}{X_L - X_C} = \frac{90}{30}\ \text{A} = 3\ \text{A}$$
-
-$$V_L = 80\cdot3 = 240\ \text{V} \qquad V_C = 50\cdot3 = 150\ \text{V} \qquad V_R = 120\ \text{V}\ (R = 40\ \Omega)$$
-
-Observar que $V_L$ y $V_C$ son **mayores** que la tensión del generador: es posible porque se restan.
-
-**Paso 5 — Resonancia (ítem b).**
-
-$$f_0 = \frac{1}{2\pi\sqrt{LC}} = \frac{1}{2\pi\sqrt{0{,}1\cdot25\times10^{-6}}}\ \text{Hz} = 101\ \text{Hz}$$
-
-</details>
-
-**Respuesta:** a) $V_{ef,L} = 240$ V; $V_{ef,C} = 150$ V; $V_{ef,R} = 120$ V; b) $f_0 \approx 101$ Hz
-
-</details>
-
----
-
-### Ejercicio 8
-
-⭐ **Sirve para el 2º Parcial** (parecido a ejercicios de parcial): practica el [tipo 15: RLC serie a partir de mediciones](../Segundo%20Parcial/guia-de-resolucion-7-alterna.md#15-rlc-serie-a-partir-de-mediciones) de la guía de resolución.
-
-A un circuito RLC serie se le conecta una fuente que entrega una tensión ℰ(t)= 10 *sen* (500 s<sup>−1</sup> *t*) V. La inductancia es variable, en tanto que la resistencia es de 4Ω y el capacitor de 200 μF. Se ajusta el valor de *L* de tal manera que el diagrama de impedancias es el de la figura. En estas condiciones calcule:
-
-a) los valores de la potencia que se suministra al circuito (potencia aparente) y la que entrega el circuito (potencia activa);
-
-b) la tensión en función del tiempo en el resistor, en la bobina y en el capacitor.
-
-![Figura del ejercicio 8](img/ej-08.png)
-
-<details>
-<summary><b>Solución</b></summary>
-
-<details>
-<summary>Solución paso a paso</summary>
-
-**Qué piden, en palabras.**
-
-- Un RLC serie con fuente $10\sin(500t)$ V, $R = 4\ \Omega$, $C = 200$ μF y L ajustable. Dan el diagrama de impedancias.
-- **a)** Las potencias aparente y activa. **b)** La tensión en cada elemento en función del tiempo.
-
-**La idea, desde cero.** Con corriente alterna, la tensión y la corriente oscilan como senos: $v = V_0\sin(\omega t)$, con $\omega = 2\pi f$. Cada elemento relaciona tensión y corriente de una forma distinta:
-
-- **Resistencia:** $v = Ri$. Tensión y corriente suben y bajan juntas (en fase).
-- **Bobina:** $v = L\ di/dt$. Se opone a los cambios de corriente, y la corriente queda **atrasada** 90°. Su "resistencia" en alterna es la reactancia $X_L = \omega L$: crece con la frecuencia.
-- **Capacitor:** $v = q/C$. Tiene que cargarse antes de tener tensión, y la corriente queda **adelantada** 90°. Su reactancia es $X_C = 1/(\omega C)$: crece al bajar la frecuencia.
-
-En serie, la "resistencia total" es la **impedancia** $Z = \sqrt{R^2 + (X_L - X_C)^2}$, y cumple $V = ZI$ (con amplitudes o con valores eficaces). Esto se ve en un triángulo rectángulo con catetos $R$ y $X_L - X_C$ e hipotenusa $Z$. El ángulo $\varphi$ del triángulo es el desfasaje entre tensión y corriente: $\cos\varphi = R/Z$. Si gana la bobina ($X_L > X_C$, **inductivo**), la tensión adelanta; si gana el capacitor (**capacitivo**), adelanta la corriente. **Potencias:** la activa (la que se consume de verdad, solo en la resistencia) es el promedio en un período de $v\cdot i$, que da $P = \tfrac12V_0I_0\cos\varphi = V_{EF}I_{EF}\cos\varphi = I_{EF}^2R$. Los **valores eficaces** son los de pico divididos $\sqrt2$, y son los que miden los instrumentos. La aparente es $S = V_{EF}I_{EF}$ y la reactiva $Q = V_{EF}I_{EF}\sin\varphi$: son los lados del triángulo de impedancias multiplicados por $I_{EF}^2$. Cada elemento tiene su propia tensión: amplitud igual a la corriente de pico por su $R$ o su $X$, y una fase propia respecto de la corriente (0° en R, +90° en L, −90° en C).
-
-**Resolución.**
-
-**Paso 1 — Leer el diagrama.** $R = 4\ \Omega$ y reactancia neta $X = X_L - X_C = -3\ \Omega$ (hacia abajo): es **capacitivo**. $Z = \sqrt{4^2 + 3^2} = 5\ \Omega$.
-
-**Paso 2 — Reactancias.** $X_C = \dfrac{1}{500\cdot200\times10^{-6}} = 10\ \Omega$, así que $X_L = X_C - 3 = 7\ \Omega$ ($L = 14$ mH).
-
-**Paso 3 — Corriente.** $i_0 = \mathcal E_0/Z = 2$ A. Como es capacitivo, la corriente **adelanta** $\phi = \arctan\dfrac34 = 37^\circ$:
-
-$$i(t) = 2\mathrm{sen}\ (500t + 37^\circ)\ \text{A}$$
-
-**Paso 4 — Potencias (ítem a).**
-
-$$S = \tfrac12\mathcal E_0i_0 = \tfrac12\cdot10\cdot2 = 10\ \text{VA} \qquad P = \tfrac12i_0^2R = \tfrac12\cdot4\cdot4 = 8\ \text{W}$$
-
-**Paso 5 — Tensiones (ítem b).** Cada una con su amplitud ($i_0$ por la reactancia o resistencia) y su fase respecto de la corriente:
-
-$$V_R = i_0R\mathrm{sen}\ (500t + 37^\circ) = 8\mathrm{sen}\ (500t + 37^\circ)\ \text{V}$$
-
-$$V_C = i_0X_C\mathrm{sen}\ (500t + 37^\circ - 90^\circ) = 20\mathrm{sen}\ (500t - 53^\circ)\ \text{V}$$
-
-$$V_L = i_0X_L\mathrm{sen}\ (500t + 37^\circ + 90^\circ) = 14\mathrm{sen}\ (500t + 127^\circ)\ \text{V}$$
-
-</details>
-
-**Respuesta:**
-
-- a) $S = 10$ VA; $P = 8$ W
-- b) $V_R = i_0R = 8\mathrm{sen}\ (500t + 37^\circ)$ V; $V_C = i_0|X_C|\mathrm{sen}\ (500t + 37^\circ - 90^\circ) = 20\mathrm{sen}\ (500t - 53^\circ)$ V; $V_L = i_0X_L\mathrm{sen}\ (500t + 37^\circ + 90^\circ) = 14\mathrm{sen}\ (500t + 127^\circ)$ V
-
-</details>
-
----
-
-### Ejercicio 9
-
-⭐ **Sirve para el 2º Parcial** (parecido a ejercicios de parcial): practica el [tipo 15: RLC serie a partir de mediciones](../Segundo%20Parcial/guia-de-resolucion-7-alterna.md#15-rlc-serie-a-partir-de-mediciones) de la guía de resolución.
-
-Por un circuito *RLC* serie circula una corriente *i*(t) = 20 sen (2π50 t +37°) A. Sabiendo que la potencia activa es de 800 W y *C* = 530,7 μF
-
-a) calcule los valores de *R* y *L*;
-
-b) calcule cuál debería ser el valor de *L* para que la fuente entregara máxima potencia.
-
-c) justifique por qué en este caso *L* debe aumentar para máxima potencia;
-
-d) escriba las expresiones de la tensión en cada elemento del circuito;
-
-e) realice el diagrama de impedancias;
-
-f) construya el diagrama de tensiones y muestre que vale Kirchhoff;
-
-<details>
-<summary><b>Solución</b></summary>
-
-<details>
-<summary>Solución paso a paso</summary>
-
-**Qué piden, en palabras.**
-
-- Un RLC serie con corriente $20\sin(2\pi50t + 37°)$ A, potencia activa 800 W y $C = 530{,}7$ μF.
-- **a)** R y L. **b)** Qué L daría la máxima potencia. **c)** Por qué hay que aumentar L. **d)** a **f)** Tensiones, diagramas y Kirchhoff.
-
-**La idea, desde cero.** Con corriente alterna, la tensión y la corriente oscilan como senos: $v = V_0\sin(\omega t)$, con $\omega = 2\pi f$. Cada elemento relaciona tensión y corriente de una forma distinta:
-
-- **Resistencia:** $v = Ri$. Tensión y corriente suben y bajan juntas (en fase).
-- **Bobina:** $v = L\ di/dt$. Se opone a los cambios de corriente, y la corriente queda **atrasada** 90°. Su "resistencia" en alterna es la reactancia $X_L = \omega L$: crece con la frecuencia.
-- **Capacitor:** $v = q/C$. Tiene que cargarse antes de tener tensión, y la corriente queda **adelantada** 90°. Su reactancia es $X_C = 1/(\omega C)$: crece al bajar la frecuencia.
-
-En serie, la "resistencia total" es la **impedancia** $Z = \sqrt{R^2 + (X_L - X_C)^2}$, y cumple $V = ZI$ (con amplitudes o con valores eficaces). Esto se ve en un triángulo rectángulo con catetos $R$ y $X_L - X_C$ e hipotenusa $Z$. El ángulo $\varphi$ del triángulo es el desfasaje entre tensión y corriente: $\cos\varphi = R/Z$. Si gana la bobina ($X_L > X_C$, **inductivo**), la tensión adelanta; si gana el capacitor (**capacitivo**), adelanta la corriente. **Potencias:** la activa (la que se consume de verdad, solo en la resistencia) es el promedio en un período de $v\cdot i$, que da $P = \tfrac12V_0I_0\cos\varphi = V_{EF}I_{EF}\cos\varphi = I_{EF}^2R$. Los **valores eficaces** son los de pico divididos $\sqrt2$, y son los que miden los instrumentos. La aparente es $S = V_{EF}I_{EF}$ y la reactiva $Q = V_{EF}I_{EF}\sin\varphi$: son los lados del triángulo de impedancias multiplicados por $I_{EF}^2$. **Resonancia:** es la frecuencia en la que $X_L = X_C$, o sea $\omega_0 = 1/\sqrt{LC}$. Ahí bobina y capacitor se cancelan, $Z = R$ es mínima, la corriente es máxima y está en fase con la tensión. Por debajo de $\omega_0$ manda el capacitor; por encima, la bobina. La máxima potencia se da en resonancia, porque ahí $Z$ es mínima y la corriente, máxima.
-
-**Resolución.**
-
-**Paso 1 — R.** $P = \tfrac12i_0^2R$, de donde $R = \dfrac{2P}{i_0^2} = \dfrac{1600}{400} = 4\ \Omega$.
-
-**Paso 2 — Tipo de circuito.** La corriente adelanta 37° (respecto de una tensión de fase 0): es **capacitivo**, con $X_C - X_L = R\tan37^\circ$.
-
-**Paso 3 — L (ítem a).**
-
-$$X_C = \frac{1}{\omega C} = \frac{1}{314{,}16\cdot530{,}7\times10^{-6}} = 6\ \Omega \qquad X_L = X_C - R\tan37^\circ = 6 - 3 = 3\ \Omega$$
-
-$$L = \frac{X_L}{\omega} = \frac{3}{314{,}16}\ \text{H} = 9{,}55\ \text{mH}$$
-
-**Paso 4 — Máxima potencia (ítem b).** Se da en resonancia, $X_L = X_C = 6\ \Omega$:
-
-$$L = \frac{6}{314{,}16}\ \text{H} = 19{,}1\ \text{mH}$$
-
-**Paso 5 — Ítem c.** Al ser capacitivo, la frecuencia de resonancia está **por debajo** de la de trabajo. Para correrla hacia arriba hay que aumentar $X_L$, es decir aumentar $L$.
-
-**Paso 6 — Tensiones (ítem d).**
-
-$$V_R = 20\cdot4 = 80\mathrm{sen}\ (2\pi50t + 37^\circ)\ \text{V}$$
-
-$$V_C = 20\cdot6 = 120\mathrm{sen}\ (2\pi50t - 53^\circ)\ \text{V}$$
-
-$$V_L = 20\cdot3 = 60\mathrm{sen}\ (2\pi50t + 127^\circ)\ \text{V}$$
-
-**Paso 7 — Kirchhoff (ítem f).** Sumando fasores: $\mathcal E = \sqrt{V_R^2 + (V_C - V_L)^2} = \sqrt{80^2 + 60^2} = 100$ V $= Z\ i_0 = 5\cdot20$ ✓.
-
-</details>
-
-**Respuesta:**
-
-- a) $R = 4\ \Omega$; $L = 9{,}55$ mH
-- b) $L = 19{,}1$ mH
-- c) Porque si la tensión atrasa, el circuito es capacitivo. Luego, la frecuencia de resonancia se halla por debajo de la frecuencia de trabajo, de manera tal que para correr la frecuencia de resonancia hacia la derecha debe aumentarse la reactancia inductiva.
-- d) $V_R = i(t)R = 80\mathrm{sen}\ (2\pi50t + 37^\circ)$ V; $V_C = i(t)|X_C| = 120\mathrm{sen}\ (2\pi50t - 53^\circ)$ V; $V_L = i(t)X_L = 60\mathrm{sen}\ (2\pi50t + 127^\circ)$ V
-- e) y f) Diagramas de la guía ($\mathcal E = \sqrt{V_R^2 + V_X^2} = \sqrt{80^2 + 60^2} = 100$ V):
-
-![Diagramas del ejercicio 9](img/ej-09-respuesta.png)
-
-</details>
-
----
-
-### Ejercicio 10
-
-⭐ **Sirve para el 2º Parcial** (parecido a ejercicios de parcial): practica el [tipo 16: RLC serie con la frecuencia de resonancia como dato](../Segundo%20Parcial/guia-de-resolucion-7-alterna.md#16-rlc-serie-con-la-frecuencia-de-resonancia-como-dato) de la guía de resolución.
-
-La potencia media que entrega un circuito *RLC* serie es de 86 W con un factor de potencia 0,86. El circuito trabaja a 50 Hz y resuena a 40 Hz. La corriente de pico es de 2 A.
-
-a) justifique si el circuito es capacitivo o inductivo;
-
-b) calcule los valores de *R* y *L*;
-
-c) escriba la expresión de la tensión y de la corriente en el circuito;
-
-d) escriba las expresiones de la tensión en cada elemento del circuito;
-
-e) realice el diagrama de impedancias;
-
-f) realice el diagrama de tensiones y muestre que vale Kirchhoff;
-
-g) realice el diagrama de fases;
-
-h) calcule el valor de las potencias aparente y reactiva y relaciónelas con la potencia activa.
-
-<details>
-<summary><b>Solución</b></summary>
-
-<details>
-<summary>Solución paso a paso</summary>
-
-**Qué piden, en palabras.**
-
-- Un RLC serie entrega 86 W con factor de potencia 0,86. Trabaja a 50 Hz, resuena a 40 Hz, y la corriente de pico es 2 A.
-- **a)** Si es capacitivo o inductivo. **b)** R, L y C. **c)** a **h)** Tensiones, diagramas y potencias.
-
-**La idea, desde cero.** Con corriente alterna, la tensión y la corriente oscilan como senos: $v = V_0\sin(\omega t)$, con $\omega = 2\pi f$. Cada elemento relaciona tensión y corriente de una forma distinta:
-
-- **Resistencia:** $v = Ri$. Tensión y corriente suben y bajan juntas (en fase).
-- **Bobina:** $v = L\ di/dt$. Se opone a los cambios de corriente, y la corriente queda **atrasada** 90°. Su "resistencia" en alterna es la reactancia $X_L = \omega L$: crece con la frecuencia.
-- **Capacitor:** $v = q/C$. Tiene que cargarse antes de tener tensión, y la corriente queda **adelantada** 90°. Su reactancia es $X_C = 1/(\omega C)$: crece al bajar la frecuencia.
-
-En serie, la "resistencia total" es la **impedancia** $Z = \sqrt{R^2 + (X_L - X_C)^2}$, y cumple $V = ZI$ (con amplitudes o con valores eficaces). Esto se ve en un triángulo rectángulo con catetos $R$ y $X_L - X_C$ e hipotenusa $Z$. El ángulo $\varphi$ del triángulo es el desfasaje entre tensión y corriente: $\cos\varphi = R/Z$. Si gana la bobina ($X_L > X_C$, **inductivo**), la tensión adelanta; si gana el capacitor (**capacitivo**), adelanta la corriente. **Potencias:** la activa (la que se consume de verdad, solo en la resistencia) es el promedio en un período de $v\cdot i$, que da $P = \tfrac12V_0I_0\cos\varphi = V_{EF}I_{EF}\cos\varphi = I_{EF}^2R$. Los **valores eficaces** son los de pico divididos $\sqrt2$, y son los que miden los instrumentos. La aparente es $S = V_{EF}I_{EF}$ y la reactiva $Q = V_{EF}I_{EF}\sin\varphi$: son los lados del triángulo de impedancias multiplicados por $I_{EF}^2$. **Resonancia:** es la frecuencia en la que $X_L = X_C$, o sea $\omega_0 = 1/\sqrt{LC}$. Ahí bobina y capacitor se cancelan, $Z = R$ es mínima, la corriente es máxima y está en fase con la tensión. Por debajo de $\omega_0$ manda el capacitor; por encima, la bobina. Con $\omega_0$ como dato: $C = 1/(\omega_0^2L)$, y la reactancia neta queda $X = \omega L\left(1 - \omega_0^2/\omega^2\right)$, con una sola incógnita.
-
-**Resolución.**
-
-**Paso 1 — Ítem a.** Trabaja **por encima** de la resonancia ($50 > 40$ Hz), así que $X_L > X_C$: **inductivo**. La tensión adelanta a la corriente.
-
-**Paso 2 — R.** $P = \tfrac12i_0^2R$, entonces $R = \dfrac{2P}{i_0^2} = \dfrac{172}{4} = 43\ \Omega$.
-
-**Paso 3 — Reactancia neta.** $\phi = \arccos0{,}86 = 30{,}7^\circ \approx 30^\circ$, así que $X = R\tan\phi$.
-
-**Paso 4 — L y C.** Con $X = \omega L\left(1 - \dfrac{f_R^2}{f^2}\right)$:
-
-$$L = \frac{R\tan\phi}{\omega(1 - 0{,}64)} \qquad C = \frac{1}{\omega_R^2L}$$
-
-$$X = 43\cdot0{,}593 = 25{,}5\ \Omega \qquad L = \frac{25{,}5}{113{,}1}\ \text{H} = 0{,}226\ \text{H} \qquad C = \frac{1}{(251{,}3)^2\cdot0{,}226}\ \text{F} = 70\ \mu\text{F}$$
-
-(La guía, redondeando $\phi = 30^\circ$, da $L = 222$ mH y $C = 72\ \mu\text{F}$.)
-
-**Paso 5 — Tensión y corriente (ítem c).** $Z = R/\cos\phi = 50\ \Omega$, $\mathcal E_0 = Zi_0 = 100$ V. Tomando la tensión con fase 0, la corriente atrasa 30°:
-
-$$\mathcal E(t) = 100\mathrm{sen}\ (2\pi50t)\ \text{V} \qquad i(t) = 2\mathrm{sen}\ (2\pi50t - \pi/6)\ \text{A}$$
-
-**Paso 6 — Tensiones (ítem d).** $X_L = \omega L = 70{,}9\ \Omega$ y $X_C = 45{,}4\ \Omega$ (con los valores de la guía, 69,7 y 44,2):
-
-$$V_R = 86\mathrm{sen}\ (2\pi50t - 30^\circ) \qquad V_C \approx 88{,}4\mathrm{sen}\ (2\pi50t - 120^\circ) \qquad V_L \approx 139{,}4\mathrm{sen}\ (2\pi50t + 60^\circ)$$
-
-**Paso 7 — Kirchhoff (ítem f).** $\sqrt{86^2 + (139{,}4 - 88{,}4)^2} = \sqrt{86^2 + 51^2} = 100$ V ✓.
-
-**Paso 8 — Potencias (ítem h).**
-
-$$S = \tfrac12\mathcal E_0i_0 = 100\ \text{VA} \qquad Q = S\mathrm{sen}\ \phi = 51\ \text{VAR} \qquad P = \sqrt{S^2 - Q^2} = 86\ \text{W}$$
-
-</details>
-
-**Respuesta:**
-
-- a) El circuito es inductivo porque la frecuencia de resonancia está por debajo de la de trabajo. Luego, la tensión adelanta a la corriente.
-- b) $R = 43\ \Omega$; $L = 222$ mH; $C = 72\ \mu\text{F}$
-- c) $\mathcal E(t) = 100\mathrm{sen}\ (2\pi50t)$ V; $i(t) = 2\mathrm{sen}\ (2\pi50t - \pi/6)$ A
-- d) $V_R = 86\mathrm{sen}\ (2\pi50t - \pi/3)$ V (la guía; con la corriente atrasada 30° corresponde −π/6); $V_C = 88{,}4\mathrm{sen}\ (2\pi50t - 120^\circ)$ V; $V_L = 139{,}4\mathrm{sen}\ (2\pi50t + 60^\circ)$ V
-- e), f), g) Diagramas de la guía ($\mathcal E = \sqrt{86^2 + 51^2} = 100$ V):
-
-![Diagramas del ejercicio 10](img/ej-10-respuesta.png)
-
-- h) $S = 100$ VA; $Q = 51$ VAR; $P = [S^2 - Q^2]^{1/2} = 86$ W
-
-</details>
-
----
-
-### Ejercicio 11
-
-⭐ **Sirve para el 2º Parcial** (concepto base): ejercicio más simple que ayuda a entender el [tipo 16: RLC serie con la frecuencia de resonancia como dato](../Segundo%20Parcial/guia-de-resolucion-7-alterna.md#16-rlc-serie-con-la-frecuencia-de-resonancia-como-dato) de la guía de resolución. Practica resonancia en su forma más simple: tensión y corriente en fase significa $X_L = X_C$.
-
-Cuando la llave del circuito de la figura está en la posición 2, la tensión y la corriente están en fase. Calcule:
-
-a) el coeficiente de autoinducción *L* de la bobina.
-
-b) el factor de potencia del circuito cuando la llave está en la posición 1.
-
-*R<sub>1</sub>* = 12 Ω ; *R<sub>2</sub>* = 8 Ω ; *C* = 500 μF ; ε(t) = 10 V sen(400 s<sup>−1</sup>*t*)
-
-![Figura del ejercicio 11](img/ej-11.png)
-
-<details>
-<summary><b>Solución</b></summary>
-
-<details>
-<summary>Solución paso a paso</summary>
-
-**Qué piden, en palabras.**
-
-- Un circuito con una llave. En la posición 2 quedan $R_1$, L y C en serie, y la tensión y la corriente están en fase. En la posición 1 la bobina queda afuera y entra $R_2$.
-- **a)** L. **b)** El factor de potencia en la posición 1.
-
-**La idea, desde cero.** Con corriente alterna, la tensión y la corriente oscilan como senos: $v = V_0\sin(\omega t)$, con $\omega = 2\pi f$. Cada elemento relaciona tensión y corriente de una forma distinta:
-
-- **Resistencia:** $v = Ri$. Tensión y corriente suben y bajan juntas (en fase).
-- **Bobina:** $v = L\ di/dt$. Se opone a los cambios de corriente, y la corriente queda **atrasada** 90°. Su "resistencia" en alterna es la reactancia $X_L = \omega L$: crece con la frecuencia.
-- **Capacitor:** $v = q/C$. Tiene que cargarse antes de tener tensión, y la corriente queda **adelantada** 90°. Su reactancia es $X_C = 1/(\omega C)$: crece al bajar la frecuencia.
-
-En serie, la "resistencia total" es la **impedancia** $Z = \sqrt{R^2 + (X_L - X_C)^2}$, y cumple $V = ZI$ (con amplitudes o con valores eficaces). Esto se ve en un triángulo rectángulo con catetos $R$ y $X_L - X_C$ e hipotenusa $Z$. El ángulo $\varphi$ del triángulo es el desfasaje entre tensión y corriente: $\cos\varphi = R/Z$. Si gana la bobina ($X_L > X_C$, **inductivo**), la tensión adelanta; si gana el capacitor (**capacitivo**), adelanta la corriente. **Resonancia:** es la frecuencia en la que $X_L = X_C$, o sea $\omega_0 = 1/\sqrt{LC}$. Ahí bobina y capacitor se cancelan, $Z = R$ es mínima, la corriente es máxima y está en fase con la tensión. Por debajo de $\omega_0$ manda el capacitor; por encima, la bobina. "Tensión y corriente en fase" es la señal de resonancia: $X_L = X_C$. El factor de potencia es $\cos\varphi = R/Z$.
-
-**Resolución.**
-
-**Paso 1 — Posición 2.** El circuito es $R_1$, $L$ y $C$ en serie. Si tensión y corriente están en fase, hay **resonancia**: $X_L = X_C$.
-
-$$L = \frac{X_C}{\omega} = \frac{1}{\omega^2C}$$
-
-$$X_C = \frac{1}{400\cdot500\times10^{-6}} = 5\ \Omega \qquad L = \frac{5}{400}\ \text{H} = 12{,}5\ \text{mH}$$
-
-**Paso 2 — Posición 1.** La llave conecta $R_1$ con $R_2$, que va a la línea inferior: la bobina queda **fuera** del circuito. Queda un circuito RC serie con $R_{eq} = R_1 + R_2$:
-
-$$\cos\phi = \cos\left[\arctan\frac{X_C}{R_1 + R_2}\right] = \cos\left[\arctan\frac{5}{20}\right] = 0{,}97$$
-
-</details>
-
-**Respuesta:** a) $L = 12{,}5$ mH; b) FP $= \cos\phi = \cos[\arctan X/R_{eq}] = 0{,}97$
-
-</details>
-
----
-
-### Ejercicio 12
-
-⭐ **Sirve para el 2º Parcial** (parecido a ejercicios de parcial): practica el [tipo 19: Afirmaciones verdaderas o falsas sobre RLC](../Segundo%20Parcial/guia-de-resolucion-7-alterna.md#19-afirmaciones-verdaderas-o-falsas-sobre-rlc) de la guía de resolución.
-
-Del siguiente conjunto de proposiciones, indique cuáles son las dos correctas
-
-- La impedancia de un circuito de CA es independiente de la frecuencia.
-- Por encima de la frecuencia de resonancia un circuito RLC serie de CA tiene carácter capacitivo.
-- En un circuito RLC serie capacitivo la tensión adelanta a la corriente
-- La potencia activa es una medida de la potencia que por ciclo disipan la bobina y el capacitor.
-- La potencia aparente es una medida de la potencia total desarrollada en un circuito de CA.
-- Un circuito RLC serie de CA es inductivo cuando el valor de L es mayor que el de C.
-- En un circuito de CA la potencia aparente es de 1 VA. Entonces, si la potencia reactiva vale 0,707 VAR el factor de potencia vale 0,707.
-- La corriente sólo es alterna si es una onda senoidal.
-
-<details>
-<summary><b>Solución</b></summary>
-
-<details>
-<summary>Solución paso a paso</summary>
-
-**Qué piden, en palabras.**
-
-- Ocho afirmaciones sobre circuitos de alterna; dos son correctas.
-
-**La idea, desde cero.** Con corriente alterna, la tensión y la corriente oscilan como senos: $v = V_0\sin(\omega t)$, con $\omega = 2\pi f$. Cada elemento relaciona tensión y corriente de una forma distinta:
-
-- **Resistencia:** $v = Ri$. Tensión y corriente suben y bajan juntas (en fase).
-- **Bobina:** $v = L\ di/dt$. Se opone a los cambios de corriente, y la corriente queda **atrasada** 90°. Su "resistencia" en alterna es la reactancia $X_L = \omega L$: crece con la frecuencia.
-- **Capacitor:** $v = q/C$. Tiene que cargarse antes de tener tensión, y la corriente queda **adelantada** 90°. Su reactancia es $X_C = 1/(\omega C)$: crece al bajar la frecuencia.
-
-En serie, la "resistencia total" es la **impedancia** $Z = \sqrt{R^2 + (X_L - X_C)^2}$, y cumple $V = ZI$ (con amplitudes o con valores eficaces). Esto se ve en un triángulo rectángulo con catetos $R$ y $X_L - X_C$ e hipotenusa $Z$. El ángulo $\varphi$ del triángulo es el desfasaje entre tensión y corriente: $\cos\varphi = R/Z$. Si gana la bobina ($X_L > X_C$, **inductivo**), la tensión adelanta; si gana el capacitor (**capacitivo**), adelanta la corriente. **Potencias:** la activa (la que se consume de verdad, solo en la resistencia) es el promedio en un período de $v\cdot i$, que da $P = \tfrac12V_0I_0\cos\varphi = V_{EF}I_{EF}\cos\varphi = I_{EF}^2R$. Los **valores eficaces** son los de pico divididos $\sqrt2$, y son los que miden los instrumentos. La aparente es $S = V_{EF}I_{EF}$ y la reactiva $Q = V_{EF}I_{EF}\sin\varphi$: son los lados del triángulo de impedancias multiplicados por $I_{EF}^2$. **Resonancia:** es la frecuencia en la que $X_L = X_C$, o sea $\omega_0 = 1/\sqrt{LC}$. Ahí bobina y capacitor se cancelan, $Z = R$ es mínima, la corriente es máxima y está en fase con la tensión. Por debajo de $\omega_0$ manda el capacitor; por encima, la bobina.
-
-**Resolución.**
-
-- "Z independiente de la frecuencia": **falso**. $X_L$ y $X_C$ dependen de $\omega$.
-- "Por encima de resonancia es capacitivo": **falso**. Es inductivo.
-- "Capacitivo: la tensión adelanta": **falso**. Adelanta la corriente.
-- "La activa es lo que disipan la bobina y el capacitor": **falso**. Ellos no disipan; disipa la resistencia.
-- "La aparente mide la potencia total desarrollada": **verdadero**.
-- "Inductivo si L > C": **falso**. No tiene sentido comparar henrios con faradios; se comparan $X_L$ y $X_C$.
-- "S = 1 VA, Q = 0,707 VAR ⇒ FP = 0,707": **verdadero**. $P = \sqrt{1 - 0{,}5} = 0{,}707$ W, y $\cos\phi = P/S = 0{,}707$.
-- "Solo es alterna si es senoidal": **falso**. Basta con que cambie de sentido periódicamente (cuadrada, triangular, etc.).
-
-</details>
-
-**Respuesta:**
-
-- La potencia aparente es una medida de la potencia total desarrollada en un circuito de CA.
-- En un circuito de CA la potencia aparente es de 1 VA. Entonces, si la potencia reactiva vale 0,707 VAR el factor de potencia vale 0,707.
-
-</details>
+Continúa en la [parte 2](practica-2.md) (ejercicios 7 a 12).
