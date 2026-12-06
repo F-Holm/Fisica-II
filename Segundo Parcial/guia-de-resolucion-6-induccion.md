@@ -66,7 +66,7 @@ Restando dos veces la primera a la segunda: $24b = -41{,}48$, así que $b = -1{,
 
 </details>
 
-**Para practicar** (ejercicios ⭐ de la práctica): [Inducción, Ej. 4](../6%20-%20Inducci%C3%B3n%20Magn%C3%A9tica/practica.md#ejercicio-4) · [Inducción, Ej. 9](../6%20-%20Inducci%C3%B3n%20Magn%C3%A9tica/practica.md#ejercicio-9) · [Inducción, Ej. 13 (base)](../6%20-%20Inducci%C3%B3n%20Magn%C3%A9tica/practica.md#ejercicio-13) · [Inducción, Ej. 23 (base)](../6%20-%20Inducci%C3%B3n%20Magn%C3%A9tica/practica.md#ejercicio-23)
+**Para practicar** (ejercicios ⭐ de la práctica): [Inducción, Ej. 4](../6%20-%20Inducci%C3%B3n%20Magn%C3%A9tica/practica.md#ejercicio-4) · [Inducción, Ej. 9](../6%20-%20Inducci%C3%B3n%20Magn%C3%A9tica/practica.md#ejercicio-9) · [Inducción, Ej. 13 (base)](../6%20-%20Inducci%C3%B3n%20Magn%C3%A9tica/practica-2.md#ejercicio-13) · [Inducción, Ej. 23 (base)](../6%20-%20Inducci%C3%B3n%20Magn%C3%A9tica/practica-2.md#ejercicio-23)
 
 ---
 
@@ -144,7 +144,7 @@ En $t = 0$: $\lvert\mathcal E\rvert = 2\times10^{-7}\cdot3\cdot0{,}15\cdot\dfrac
 
 **Variantes.** [2º Parcial 25/11/2021, Ej. 1b-c](2021-11-25-2do-parcial.md#ejercicio-1): espira entre **dos** hilos. Se calcula el flujo de cada uno con la misma integral y se suman con signo (dentro de la espira los campos de hilos paralelos se oponen).
 
-**Para practicar** (ejercicios ⭐ de la práctica): [Inducción, Ej. 1](../6%20-%20Inducci%C3%B3n%20Magn%C3%A9tica/practica.md#ejercicio-1) · [Inducción, Ej. 2](../6%20-%20Inducci%C3%B3n%20Magn%C3%A9tica/practica.md#ejercicio-2) · [Inducción, Ej. 6](../6%20-%20Inducci%C3%B3n%20Magn%C3%A9tica/practica.md#ejercicio-6) · [Inducción, Ej. 20](../6%20-%20Inducci%C3%B3n%20Magn%C3%A9tica/practica.md#ejercicio-20) · [Inducción, Ej. 3 (base)](../6%20-%20Inducci%C3%B3n%20Magn%C3%A9tica/practica.md#ejercicio-3)
+**Para practicar** (ejercicios ⭐ de la práctica): [Inducción, Ej. 1](../6%20-%20Inducci%C3%B3n%20Magn%C3%A9tica/practica.md#ejercicio-1) · [Inducción, Ej. 2](../6%20-%20Inducci%C3%B3n%20Magn%C3%A9tica/practica.md#ejercicio-2) · [Inducción, Ej. 6](../6%20-%20Inducci%C3%B3n%20Magn%C3%A9tica/practica.md#ejercicio-6) · [Inducción, Ej. 20](../6%20-%20Inducci%C3%B3n%20Magn%C3%A9tica/practica-2.md#ejercicio-20) · [Inducción, Ej. 3 (base)](../6%20-%20Inducci%C3%B3n%20Magn%C3%A9tica/practica.md#ejercicio-3)
 
 ---
 
@@ -223,7 +223,7 @@ $$\phi(x) = \int_0^x kx'\ \ell\ dx' = \frac{k\ell x^2}{2} \quad\Rightarrow\quad 
 
 Con $x = vt = 40$ m: $\mathcal E = 0{,}5\cdot40\cdot0{,}24\cdot20 = 96$ V e $I = 96/8 = 12$ A.
 
-**Para practicar** (ejercicios ⭐ de la práctica): [Inducción, Ej. 10](../6%20-%20Inducci%C3%B3n%20Magn%C3%A9tica/practica.md#ejercicio-10) · [Inducción, Ej. 14](../6%20-%20Inducci%C3%B3n%20Magn%C3%A9tica/practica.md#ejercicio-14) · [Magnetostática, Ej. 6 (base)](../5%20-%20Magnetost%C3%A1tica/practica.md#ejercicio-6) · [Magnetostática, Ej. 7 (base)](../5%20-%20Magnetost%C3%A1tica/practica.md#ejercicio-7) · [Inducción, Ej. 7 (base)](../6%20-%20Inducci%C3%B3n%20Magn%C3%A9tica/practica.md#ejercicio-7)
+**Para practicar** (ejercicios ⭐ de la práctica): [Inducción, Ej. 10](../6%20-%20Inducci%C3%B3n%20Magn%C3%A9tica/practica.md#ejercicio-10) · [Inducción, Ej. 14](../6%20-%20Inducci%C3%B3n%20Magn%C3%A9tica/practica-2.md#ejercicio-14) · [Magnetostática, Ej. 6 (base)](../5%20-%20Magnetost%C3%A1tica/practica.md#ejercicio-6) · [Magnetostática, Ej. 7 (base)](../5%20-%20Magnetost%C3%A1tica/practica.md#ejercicio-7) · [Inducción, Ej. 7 (base)](../6%20-%20Inducci%C3%B3n%20Magn%C3%A9tica/practica.md#ejercicio-7)
 
 ---
 
@@ -405,7 +405,7 @@ $$M = \frac{N_1B_2\pi R_1^2}{I_2} = \frac{\mu_0 N_1N_2\pi R_1^2}{\ell} = \frac{4
 
 $$\mathcal E(t) = -L\frac{dI}{dt} = -0{,}0457\cdot3\cdot200\cos(200t)\ \text{V} = -27{,}4\cos(200t)\ \text{V}$$
 
-**Para practicar** (ejercicios ⭐ de la práctica): [Inducción, Ej. 16](../6%20-%20Inducci%C3%B3n%20Magn%C3%A9tica/practica.md#ejercicio-16) · [Inducción, Ej. 21](../6%20-%20Inducci%C3%B3n%20Magn%C3%A9tica/practica.md#ejercicio-21)
+**Para practicar** (ejercicios ⭐ de la práctica): [Inducción, Ej. 16](../6%20-%20Inducci%C3%B3n%20Magn%C3%A9tica/practica-2.md#ejercicio-16) · [Inducción, Ej. 21](../6%20-%20Inducci%C3%B3n%20Magn%C3%A9tica/practica-2.md#ejercicio-21)
 
 ---
 
