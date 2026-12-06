@@ -163,7 +163,7 @@ $$\frac{I}{x} = \frac{8I/3}{D - x} \quad\Rightarrow\quad 3(D - x) = 8x \quad\Rig
 
 **Variantes.** [Simulacro, Ej. 1a-b](simulacro-2do-parcial.md#ejercicio-1): misma idea con números (dan F/ℓ y piden I).
 
-**Para practicar** (ejercicios ⭐ de la práctica): [Magnetostática, Ej. 12](../5%20-%20Magnetost%C3%A1tica/practica.md#ejercicio-12) · [Magnetostática, Ej. 17](../5%20-%20Magnetost%C3%A1tica/practica.md#ejercicio-17)
+**Para practicar** (ejercicios ⭐ de la práctica): [Magnetostática, Ej. 12](../5%20-%20Magnetost%C3%A1tica/practica.md#ejercicio-12) · [Magnetostática, Ej. 17](../5%20-%20Magnetost%C3%A1tica/practica-2.md#ejercicio-17)
 
 ---
 
@@ -239,7 +239,7 @@ $$\vec F = q\ v\ B_h\ (\hat k\times\hat\jmath) = -qvB_h\ \hat\imath = -6\times10
 
 **Variantes.** [1er Recuperatorio 09/12/2021, Ej. 3](2021-12-09-1er-recuperatorio-2do-parcial.md#ejercicio-3): dan $B$ sobre el eje a distancia D y piden $B$ a distancia 3D. Se despeja D de la fórmula del anillo: $(R^2 + D^2)^{3/2} = \dfrac{\mu_0 IR^2}{2B}$ (da $D = 10$ cm) y se reemplaza $3D$.
 
-**Para practicar** (ejercicios ⭐ de la práctica): [Magnetostática, Ej. 20](../5%20-%20Magnetost%C3%A1tica/practica.md#ejercicio-20)
+**Para practicar** (ejercicios ⭐ de la práctica): [Magnetostática, Ej. 20](../5%20-%20Magnetost%C3%A1tica/practica-2.md#ejercicio-20)
 
 ---
 
@@ -318,7 +318,7 @@ $$\frac{\mu_0\cdot0{,}5}{2R} = 35{,}8\times10^{-6} \quad\Rightarrow\quad R = \fr
 - [2º Parcial 03/12/2020, Ej. 2](2020-12-03-2do-parcial.md#ejercicio-2) y [Simulacro, Ej. 4](simulacro-2do-parcial.md#ejercicio-4): espira cuadrada con campo $k$ veces el de una circular → $D = \dfrac{4\sqrt2\ I_qR}{k\pi I_c}$.
 - [2º Recuperatorio 18/02/2022, Ej. 1](2022-02-18-2do-recuperatorio-2do-parcial.md#ejercicio-1): además una carga pasa por el centro con velocidad **paralela al plano** → $\vec v\perp\vec B$ y $F = qvB$.
 
-**Para practicar** (ejercicios ⭐ de la práctica): [Magnetostática, Ej. 18](../5%20-%20Magnetost%C3%A1tica/practica.md#ejercicio-18)
+**Para practicar** (ejercicios ⭐ de la práctica): [Magnetostática, Ej. 18](../5%20-%20Magnetost%C3%A1tica/practica-2.md#ejercicio-18)
 
 ---
 
@@ -413,7 +413,7 @@ $$B_P = 9{,}16 - 0{,}67 = 8{,}49\ \mu\text{T, entrante}$$
 - [2º Recuperatorio 19/02/2021, Ej. 1](2021-02-19-2do-recuperatorio-2do-parcial.md#ejercicio-1) y [2º Parcial 27/11/2025, Ej. 1](2025-11-27-2do-parcial-tema-2.md#ejercicio-1): hilo doblado en ángulo recto, sin arcos. Cuidado con los $\mathrm{sen}\ \beta$: el pie de la perpendicular puede caer **fuera** del tramo (en 2021, $\mathrm{sen}\ \beta_1 = D/\sqrt{D^2 + H^2}$ con el mismo signo que $\mathrm{sen}\ \beta_2$, y por eso queda una **resta** $1 - D/\sqrt{D^2+H^2}$).
 - [2º Parcial 20/11/2015, Ej. 2](2015-11-20-2do-parcial.md#ejercicio-2): espira circular + hilo infinito coplanares; piden la distancia D para que el campo en el centro sea nulo. Se igualan $\dfrac{\mu_0 I_H}{2\pi D} = \dfrac{\mu_0 I_E}{2R}$. **Trampa:** da $D < R$, o sea que el hilo tendría que atravesar la espira; hay que comentarlo.
 
-**Para practicar** (ejercicios ⭐ de la práctica): [Magnetostática, Ej. 15](../5%20-%20Magnetost%C3%A1tica/practica.md#ejercicio-15) · [Magnetostática, Ej. 16](../5%20-%20Magnetost%C3%A1tica/practica.md#ejercicio-16) · [Magnetostática, Ej. 17](../5%20-%20Magnetost%C3%A1tica/practica.md#ejercicio-17) · [Magnetostática, Ej. 19](../5%20-%20Magnetost%C3%A1tica/practica.md#ejercicio-19) · [Magnetostática, Ej. 21](../5%20-%20Magnetost%C3%A1tica/practica.md#ejercicio-21)
+**Para practicar** (ejercicios ⭐ de la práctica): [Magnetostática, Ej. 15](../5%20-%20Magnetost%C3%A1tica/practica-2.md#ejercicio-15) · [Magnetostática, Ej. 16](../5%20-%20Magnetost%C3%A1tica/practica-2.md#ejercicio-16) · [Magnetostática, Ej. 17](../5%20-%20Magnetost%C3%A1tica/practica-2.md#ejercicio-17) · [Magnetostática, Ej. 19](../5%20-%20Magnetost%C3%A1tica/practica-2.md#ejercicio-19) · [Magnetostática, Ej. 21](../5%20-%20Magnetost%C3%A1tica/practica-2.md#ejercicio-21)
 
 ---
 
@@ -481,7 +481,7 @@ $$r = \frac{mv}{\lvert q\rvert B_2} = \frac{pB_1}{2\pi B_2\cos80^\circ} = \frac{
 
 **Variantes.** [2º Recuperatorio 18/02/2022, Ej. 2](2022-02-18-2do-recuperatorio-2do-parcial.md#ejercicio-2): carga en un campo **no uniforme** $\vec B(z)$; piden el módulo de la velocidad en un instante posterior. Es una pregunta conceptual: como la fuerza magnética no hace trabajo, $\lvert\vec v\rvert$ se conserva y vale lo mismo que al principio ($3\times10^5$ m/s). No hay que integrar nada.
 
-**Para practicar** (ejercicios ⭐ de la práctica): [Magnetostática, Ej. 1](../5%20-%20Magnetost%C3%A1tica/practica.md#ejercicio-1) · [Magnetostática, Ej. 2](../5%20-%20Magnetost%C3%A1tica/practica.md#ejercicio-2) · [Magnetostática, Ej. 4](../5%20-%20Magnetost%C3%A1tica/practica.md#ejercicio-4) · [Magnetostática, Ej. 5](../5%20-%20Magnetost%C3%A1tica/practica.md#ejercicio-5) · [Magnetostática, Ej. 3 (base)](../5%20-%20Magnetost%C3%A1tica/practica.md#ejercicio-3) · [Magnetostática, Ej. 27 (base)](../5%20-%20Magnetost%C3%A1tica/practica.md#ejercicio-27)
+**Para practicar** (ejercicios ⭐ de la práctica): [Magnetostática, Ej. 1](../5%20-%20Magnetost%C3%A1tica/practica.md#ejercicio-1) · [Magnetostática, Ej. 2](../5%20-%20Magnetost%C3%A1tica/practica.md#ejercicio-2) · [Magnetostática, Ej. 4](../5%20-%20Magnetost%C3%A1tica/practica.md#ejercicio-4) · [Magnetostática, Ej. 5](../5%20-%20Magnetost%C3%A1tica/practica.md#ejercicio-5) · [Magnetostática, Ej. 3 (base)](../5%20-%20Magnetost%C3%A1tica/practica.md#ejercicio-3) · [Magnetostática, Ej. 27 (base)](../5%20-%20Magnetost%C3%A1tica/practica-2.md#ejercicio-27)
 
 ---
 

@@ -479,7 +479,7 @@ Verificación por el otro camino: $n = B/(\mu_0 I) = 22{,}1$ m⁻¹ y $\ell = L/
 
 **Variantes.** [Simulacro, Ej. 3](simulacro-2do-parcial.md#ejercicio-3): es el mismo ejercicio con otros números, y además piden la energía $\tfrac12LI^2$.
 
-**Para practicar** (ejercicios ⭐ de la práctica): [Magnetostática, Ej. 24](../5%20-%20Magnetost%C3%A1tica/practica.md#ejercicio-24)
+**Para practicar** (ejercicios ⭐ de la práctica): [Magnetostática, Ej. 24](../5%20-%20Magnetost%C3%A1tica/practica-2.md#ejercicio-24)
 
 ---
 
