@@ -314,7 +314,7 @@ Con $x = vt = 40$ m: $\mathcal E = 0{,}5\cdot40\cdot0{,}24\cdot20 = 96$ V e $I =
 
 $$\phi = \int_x^{x + L}cx'^2\ L\ dx' = \frac{cL}{3}\left[(x + L)^3 - x^3\right] \quad\Rightarrow\quad \mathcal E = cL^2v(2x + L)$$
 
-En $x = L$: $I = 3cL^3v/R = 0{,}432$ mA, antihorario. Está en la guía de ejercicios como [Ej. 56](guia-de-ejercicios-6-induccion-2.md#ejercicio-56). Un ejercicio de repaso de clase ([barra sobre rieles inclinados](ejercicio-repaso-barra-rieles-inclinados.md)) pone los rieles inclinados un ángulo $\theta$ con **B vertical**: el flujo es $B\ell x\cos\theta$ y la fuerza magnética queda horizontal, así que frena solo con $F\cos\theta$. Resultado: $v_T = \frac{mgR\ \mathrm{sen}\ \theta}{B^2\ell^2\cos^2\theta}$.
+En $x = L$: $I = 3cL^3v/R = 0{,}432$ mA, antihorario. Está en la guía de ejercicios como [Ej. 56](guia-de-ejercicios-6-induccion-2.md#ejercicio-56). Un ejercicio de repaso de clase ([barra sobre rieles inclinados](ejercicios-de-repaso.md)) pone los rieles inclinados un ángulo $\theta$ con **B vertical**: el flujo es $B\ell x\cos\theta$ y la fuerza magnética queda horizontal, así que frena solo con $F\cos\theta$. Resultado: $v_T = \frac{mgR\ \mathrm{sen}\ \theta}{B^2\ell^2\cos^2\theta}$.
 
 **Para practicar** (ejercicios ⭐ de la práctica): [Inducción, Ej. 10](../6%20-%20Inducci%C3%B3n%20Magn%C3%A9tica/practica.md#ejercicio-10) · [Inducción, Ej. 14](../6%20-%20Inducci%C3%B3n%20Magn%C3%A9tica/practica-2.md#ejercicio-14) · [Magnetostática, Ej. 6 (base)](../5%20-%20Magnetost%C3%A1tica/practica.md#ejercicio-6) · [Magnetostática, Ej. 7 (base)](../5%20-%20Magnetost%C3%A1tica/practica.md#ejercicio-7) · [Inducción, Ej. 7 (base)](../6%20-%20Inducci%C3%B3n%20Magn%C3%A9tica/practica.md#ejercicio-7)
 
@@ -560,6 +560,8 @@ $$M = \frac{N_1B_2\pi R_1^2}{I_2} = \frac{\mu_0 N_1N_2\pi R_1^2}{\ell} = \frac{4
 **Variantes.** [2º Recuperatorio 18/02/2022, Ej. 4](2022-02-18-2do-recuperatorio-2do-parcial.md#ejercicio-4): bobina con $I(t) = 3\mathrm{sen}\ (200t)$. Se calcula L igual ($45{,}7$ mH). La fem sale de Faraday aplicado a la propia bobina: $\mathcal E = -\dfrac{d(N\phi)}{dt} = -\dfrac{d(LI)}{dt}$, y con L constante
 
 $$\mathcal E(t) = -L\frac{dI}{dt} = -0{,}0457\cdot3\cdot200\cos(200t)\ \text{V} = -27{,}4\cos(200t)\ \text{V}$$
+
+Un ejercicio de repaso de clase ([transformador](ejercicios-de-repaso.md#ejercicio-2)) pone las dos bobinas sobre un **núcleo de hierro cerrado**. Es un solenoide doblado de largo $\ell_m$, con todo multiplicado por $\mu_r$: $L = \frac{\mu_0\mu_rN^2S}{\ell_m}$ y $M = \frac{\mu_0\mu_rN_1N_2S}{\ell_m} = \sqrt{L_1L_2}$, porque todo el flujo pasa por las dos bobinas.
 
 **Para practicar** (ejercicios ⭐ de la práctica): [Inducción, Ej. 16](../6%20-%20Inducci%C3%B3n%20Magn%C3%A9tica/practica-2.md#ejercicio-16) · [Inducción, Ej. 21](../6%20-%20Inducci%C3%B3n%20Magn%C3%A9tica/practica-2.md#ejercicio-21)
 

@@ -12,7 +12,7 @@ Cada ejercicio tiene un botón **Solución** y, adentro, un botón **Solución p
 |---|---|---|---|
 | [Simulacro del 2º Parcial](simulacro-2do-parcial.md) | sin fecha | Fuerza entre hilos y sobre una carga, bobina con B(t), solenoide, espira circular vs. cuadrada, corrección del factor de potencia | ❌ |
 | [Ejercicio de capacitores con polaridades opuestas](ejercicio-capacitores-invertidos.md) | sin fecha | Un solo ejercicio: dos capacitores cargados unidos con polaridades opuestas, y después se invierte uno (enunciado reconstruido de la resolución de un alumno) | ❌ |
-| [Ejercicio de repaso: barra sobre rieles inclinados](ejercicio-repaso-barra-rieles-inclinados.md) | sin fecha | Un solo ejercicio: velocidad terminal de una barra sobre rieles inclinados con B vertical (ejercicio de clase, resuelto en el pizarrón) | ❌ |
+| [Ejercicios de repaso de clase](ejercicios-de-repaso.md) | sin fecha | Dos ejercicios resueltos en el pizarrón: velocidad terminal de una barra sobre rieles inclinados con B vertical, y transformador con núcleo de hierro (autoinductancias e inductancia mutua) | ❌ |
 | [2º Parcial](2015-11-20-2do-parcial.md) | 20/11/2015 | Espira rectangular, espira + hilo, barra que gira, RLC | ❌ |
 | [2º Parcial](2020-12-03-2do-parcial.md) | 03/12/2020 | Hilos paralelos, espiras, barra sobre rieles, Biot-Savart, RLC | ❌ |
 | [2º Recuperatorio del 2º Parcial](2021-02-19-2do-recuperatorio-2do-parcial.md) | 19/02/2021 | Biot-Savart, anillo + hilo, fem en espira, RLC, afirmaciones | ❌ |
