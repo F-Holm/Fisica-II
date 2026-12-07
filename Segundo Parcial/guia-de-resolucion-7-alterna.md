@@ -114,6 +114,8 @@ Coherente: capacitivo y $50 < 76{,}3$ Hz ✓.
 
 **Variantes.** [2º Parcial 20/11/2015, Ej. 4](2015-11-20-2do-parcial.md#ejercicio-4): igual, pero dan C y piden L; también la potencia activa $P = V_{EF}I_{EF}\cos\varphi$.
 
+[2º Parcial 26/11/2026, Ej. 4](2026-11-26-2do-parcial.md#ejercicio-4): dan $P$, $V_{ef}$, $I_{ef}$ y $X_L$, y piden $X_C$. Con $Z = V_{ef}/I_{ef}$ y $R = P/I_{ef}^2$ sale $\lvert X_L - X_C\rvert = \sqrt{Z^2 - R^2}$; como opera **debajo de la resonancia**, el circuito es capacitivo y $X_C = X_L + \sqrt{Z^2 - R^2} = 18{,}14\ \Omega$.
+
 **Para practicar** (ejercicios ⭐ de la práctica): [Alterna, Ej. 1](../7%20-%20Corriente%20Alterna/practica.md#ejercicio-1) · [Alterna, Ej. 3](../7%20-%20Corriente%20Alterna/practica.md#ejercicio-3) · [Alterna, Ej. 5](../7%20-%20Corriente%20Alterna/practica.md#ejercicio-5) · [Alterna, Ej. 8](../7%20-%20Corriente%20Alterna/practica-2.md#ejercicio-8) · [Alterna, Ej. 9](../7%20-%20Corriente%20Alterna/practica-2.md#ejercicio-9) · [Alterna, Ej. 2 (base)](../7%20-%20Corriente%20Alterna/practica.md#ejercicio-2)
 
 ---

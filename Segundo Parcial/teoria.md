@@ -29,7 +29,7 @@ El examen tiene 4 o 5 ejercicios. Casi siempre hay **un campo por superposición
 
 | Tipo de ejercicio | Dónde apareció | Sección |
 |---|---|---|
-| Hilo doblado / arco: campo en P | [03/12/20 Ej 4](2020-12-03-2do-parcial.md#ejercicio-4), [19/02/21 Ej 1](2021-02-19-2do-recuperatorio-2do-parcial.md#ejercicio-1), [12/12/24 Ej 2](2024-12-12-1er-recuperatorio-2do-parcial.md#ejercicio-2), [27/11/25 Ej 1](2025-11-27-2do-parcial-tema-2.md#ejercicio-1) | [2](#2-campo-de-hilos-arcos-y-espiras-biot-savart) |
+| Hilo doblado / arco: campo en P | [03/12/20 Ej 4](2020-12-03-2do-parcial.md#ejercicio-4), [19/02/21 Ej 1](2021-02-19-2do-recuperatorio-2do-parcial.md#ejercicio-1), [12/12/24 Ej 2](2024-12-12-1er-recuperatorio-2do-parcial.md#ejercicio-2), [27/11/25 Ej 1](2025-11-27-2do-parcial-tema-2.md#ejercicio-1), [26/11/26 Ej 2](2026-11-26-2do-parcial.md#ejercicio-2) | [2](#2-campo-de-hilos-arcos-y-espiras-biot-savart) |
 | Espira cuadrada/rectangular vs. circular | [2015 Ej 1](2015-11-20-2do-parcial.md#ejercicio-1), [03/12/20 Ej 2](2020-12-03-2do-parcial.md#ejercicio-2), [25/11/21 Ej 2](2021-11-25-2do-parcial.md#ejercicio-2), [18/02/22 Ej 1](2022-02-18-2do-recuperatorio-2do-parcial.md#ejercicio-1), [simulacro Ej 4](simulacro-2do-parcial.md#ejercicio-4) | [2](#2-campo-de-hilos-arcos-y-espiras-biot-savart) |
 | Anillo en su eje (con o sin hilo) | [19/02/21 Ej 2](2021-02-19-2do-recuperatorio-2do-parcial.md#ejercicio-2), [09/12/21 Ej 3](2021-12-09-1er-recuperatorio-2do-parcial.md#ejercicio-3), [2015 Ej 2](2015-11-20-2do-parcial.md#ejercicio-2) | [2](#2-campo-de-hilos-arcos-y-espiras-biot-savart) |
 | Hilos paralelos: campo nulo, I₂, fuerza | [03/12/20 Ej 1](2020-12-03-2do-parcial.md#ejercicio-1), [25/11/21 Ej 1](2021-11-25-2do-parcial.md#ejercicio-1), [09/12/21 Ej 1](2021-12-09-1er-recuperatorio-2do-parcial.md#ejercicio-1), [28/11/24 Ej 2](2024-11-28-2do-parcial.md#ejercicio-2), [27/11/25 Ej 2](2025-11-27-2do-parcial-tema-2.md#ejercicio-2), [simulacro Ej 1](simulacro-2do-parcial.md#ejercicio-1) | [3](#3-hilos-paralelos-campo-nulo-y-fuerza-entre-hilos) |
@@ -37,13 +37,13 @@ El examen tiene 4 o 5 ejercicios. Casi siempre hay **un campo por superposición
 | Solenoide: L, M, energía, longitud | [09/12/21 Ej 2](2021-12-09-1er-recuperatorio-2do-parcial.md#ejercicio-2), [18/02/22 Ej 4](2022-02-18-2do-recuperatorio-2do-parcial.md#ejercicio-4), [28/11/24 Ej 3](2024-11-28-2do-parcial.md#ejercicio-3), [simulacro Ej 3](simulacro-2do-parcial.md#ejercicio-3) | [5](#5-solenoides-campo-autoinducción-inductancia-mutua-y-energía) |
 | Espira junto a un hilo: flujo y fem | [19/02/21 Ej 3](2021-02-19-2do-recuperatorio-2do-parcial.md#ejercicio-3), [25/11/21 Ej 1](2021-11-25-2do-parcial.md#ejercicio-1) | [6](#6-flujo-e-inducción-ley-de-faraday-lenz) |
 | Bobina con B(t) | [simulacro Ej 2](simulacro-2do-parcial.md#ejercicio-2) | [6](#6-flujo-e-inducción-ley-de-faraday-lenz) |
-| Barra sobre rieles (B uniforme o B(x)) | [03/12/20 Ej 3](2020-12-03-2do-parcial.md#ejercicio-3), [27/11/25 Ej 3](2025-11-27-2do-parcial-tema-2.md#ejercicio-3) | [7](#7-fem-de-movimiento-barras) |
+| Barra o espira que avanza (B uniforme o B(x)) | [03/12/20 Ej 3](2020-12-03-2do-parcial.md#ejercicio-3), [27/11/25 Ej 3](2025-11-27-2do-parcial-tema-2.md#ejercicio-3), [26/11/26 Ej 3](2026-11-26-2do-parcial.md#ejercicio-3) (espira en B(x)) | [7](#7-fem-de-movimiento-barras) |
 | Barra paralela a un hilo / barra que gira | [18/02/22 Ej 3](2022-02-18-2do-recuperatorio-2do-parcial.md#ejercicio-3), [12/12/24 Ej 4](2024-12-12-1er-recuperatorio-2do-parcial.md#ejercicio-4), [2015 Ej 3](2015-11-20-2do-parcial.md#ejercicio-3) | [7](#7-fem-de-movimiento-barras) |
 | RLC serie (R, L, C, potencias, resonancia) | todos los parciales | [8](#8-corriente-alterna-circuito-rlc-serie) |
 | Dos valores de C / corrección del factor de potencia | [19/02/21 Ej 4](2021-02-19-2do-recuperatorio-2do-parcial.md#ejercicio-4), [28/11/24 Ej 4](2024-11-28-2do-parcial.md#ejercicio-4), [simulacro Ej 5](simulacro-2do-parcial.md#ejercicio-5) | [8](#8-corriente-alterna-circuito-rlc-serie) |
 | Afirmaciones conceptuales sobre RLC | [19/02/21 Ej 5](2021-02-19-2do-recuperatorio-2do-parcial.md#ejercicio-5) | [8](#8-corriente-alterna-circuito-rlc-serie) |
 | Diagrama de fasores con dos elementos | [27/11/25 Ej 4](2025-11-27-2do-parcial-tema-2.md#ejercicio-4) | [8](#8-corriente-alterna-circuito-rlc-serie) |
-| Capacitores con llaves / capacitor cilíndrico | [28/11/24 Ej 1](2024-11-28-2do-parcial.md#ejercicio-1), [12/12/24 Ej 1 y 3](2024-12-12-1er-recuperatorio-2do-parcial.md#ejercicio-1) | [9](#9-capacitores-desde-2024) |
+| Capacitores con llaves / en un circuito con resistencias / cilíndrico | [28/11/24 Ej 1](2024-11-28-2do-parcial.md#ejercicio-1), [12/12/24 Ej 1 y 3](2024-12-12-1er-recuperatorio-2do-parcial.md#ejercicio-1), [26/11/26 Ej 1](2026-11-26-2do-parcial.md#ejercicio-1) (capacitor en un circuito con resistencias) | [9](#9-capacitores-desde-2024) |
 
 **Formato del examen** (desde 2024): cada ítem se califica B (2 puntos), R (1 punto) o M (0). Hay que **justificar los pasos y las fórmulas**: un error conceptual grave anula el ítem. En los campos siempre se pide **módulo, dirección y sentido**.
 
@@ -276,13 +276,14 @@ Ejemplo: [19/02/21 Ej 5](2021-02-19-2do-recuperatorio-2do-parcial.md#ejercicio-5
 
 ## 9. Capacitores (desde 2024)
 
-Los parciales de 2024 incluyeron ejercicios de capacitores: llaves con energía disipada y un capacitor cilíndrico como parte de un RLC. La teoría está en la [teoría del 1er Parcial, sección 2](../Primer%20Parcial/teoria.md#2-capacitores-llaves-redistribución-de-carga-y-energía). Lo esencial:
+Los parciales desde 2024 incluyeron ejercicios de capacitores: llaves con energía disipada, un capacitor cilíndrico como parte de un RLC y un capacitor dentro de un circuito con resistencias (2026). La teoría está en la [teoría del 1er Parcial, sección 2](../Primer%20Parcial/teoria.md#2-capacitores-llaves-redistribución-de-carga-y-energía). Lo esencial:
 
 - Al **cargar** un capacitor desde una fuente se disipa $\tfrac12CV^2$, la mitad de lo que entrega la fuente.
 - Al **repartir** carga entre capacitores, se conserva la carga, todos los capacitores en paralelo terminan a la misma tensión, y se disipa $U_{antes} - U_{después}$.
+- **Capacitor dentro de un circuito con resistencias:** pasado un tiempo largo no lleva corriente. Se borra su rama, se resuelve el resto con Ohm, y $V_C$ es la tensión entre los nodos de la rama (sus resistencias no tienen caída). Si una llave une esos nodos, $V_C = 0$ y $Q = 0$.
 - Capacitor cilíndrico: $C = \dfrac{2\pi\varepsilon_0\ell}{\ln(b/a)}$. Combinado con la resonancia: $L = \dfrac{1}{\omega_0^2C}$.
 
-Ejemplos: [28/11/24 Ej 1](2024-11-28-2do-parcial.md#ejercicio-1), [12/12/24 Ej 1](2024-12-12-1er-recuperatorio-2do-parcial.md#ejercicio-1), [12/12/24 Ej 3](2024-12-12-1er-recuperatorio-2do-parcial.md#ejercicio-3).
+Ejemplos: [28/11/24 Ej 1](2024-11-28-2do-parcial.md#ejercicio-1), [12/12/24 Ej 1](2024-12-12-1er-recuperatorio-2do-parcial.md#ejercicio-1), [12/12/24 Ej 3](2024-12-12-1er-recuperatorio-2do-parcial.md#ejercicio-3), [26/11/26 Ej 1](2026-11-26-2do-parcial.md#ejercicio-1).
 
 ---
 

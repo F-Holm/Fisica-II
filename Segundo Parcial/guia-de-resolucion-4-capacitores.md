@@ -1,6 +1,6 @@
 # Guía de resolución del 2º Parcial · Unidad 4: Capacitores
 
-Los tipo 1 de la guía de resolución. La [sección 0](guia-de-resolucion.md#0-kit-mínimo-lo-que-am2-no-te-dio) (conceptos desde cero, las seis leyes y sus deducciones) y la tabla de cobertura están en el [índice](guia-de-resolucion.md).
+Los tipos 1 y 20 de la guía de resolución. La [sección 0](guia-de-resolucion.md#0-kit-mínimo-lo-que-am2-no-te-dio) (conceptos desde cero, las seis leyes y sus deducciones) y la tabla de cobertura están en el [índice](guia-de-resolucion.md).
 
 [Índice y sección 0](guia-de-resolucion.md) · [Unidad 5: Magnetostática →](guia-de-resolucion-5-magnetostatica.md)
 
@@ -95,6 +95,78 @@ $$V_f = \frac{1200\ \mu\text{C}}{50\ \mu\text{F}} = 24\ \text{V} \qquad U_f = \t
 **Variantes.** [2º Parcial 28/11/2024, Ej. 1](2024-11-28-2do-parcial.md#ejercicio-1): igual, pero en la etapa de reparto C₁ se conecta con $C_2\parallel C_3$ (se suman: 80 μF).
 
 **Para practicar** (ejercicios ⭐ de la práctica): [Capacitores, Ej. 1](../4%20-%20Capacitores%20y%20Diel%C3%A9ctricos/practica.md#ejercicio-1) · [Capacitores, Ej. 5](../4%20-%20Capacitores%20y%20Diel%C3%A9ctricos/practica.md#ejercicio-5) · [Capacitores, Ej. 6](../4%20-%20Capacitores%20y%20Diel%C3%A9ctricos/practica.md#ejercicio-6) · [Capacitores, Ej. 3 (base)](../4%20-%20Capacitores%20y%20Diel%C3%A9ctricos/practica.md#ejercicio-3)
+
+---
+
+## 20. Capacitor en un circuito con resistencias: carga en estado estacionario
+
+**Qué está pasando (desde cero).** Un capacitor son dos placas separadas por un aislante: la corriente no puede atravesarlo. Cuando se cierra una llave, al principio circula corriente que carga sus placas, pero cuando termina de cargarse ("pasado un tiempo muy largo") la corriente por su rama se corta. A partir de ahí el circuito funciona como si esa rama no existiera. Lo que queda es un circuito de resistencias común, que se resuelve con la ley de Ohm. La tensión del capacitor es la diferencia de potencial entre los dos puntos donde está conectada su rama, y su carga es $Q = CV_C$.
+
+**Cómo reconocerlo.** Circuito con pila, resistencias y un capacitor (no varios capacitores repartiéndose carga), con llaves que se cierran en orden. Piden la carga final del capacitor después de cada maniobra.
+
+**De dónde sale.** [Ley 5, capacitores](guia-de-resolucion.md#09-ley-5-capacitores) ($Q = CV$) y las leyes de Ohm y de Kirchhoff para el resto del circuito.
+
+**Receta.**
+
+1. **Sacar la rama del capacitor** (en estacionario no lleva corriente).
+2. **Resolver el circuito que queda**: corrientes y tensiones con Ohm, serie y paralelo.
+3. **Tensión del capacitor**: las resistencias de su propia rama no tienen caída (no pasa corriente), así que $V_C$ es la tensión entre los dos nodos donde se conecta la rama.
+4. **Carga**: $Q = CV_C$.
+5. Si una llave **cortocircuita** los dos nodos de la rama, $V_C = 0$ y el capacitor termina descargado.
+
+### Ejemplo — 2º Parcial 26/11/2026, Ej. 1
+
+> En el circuito de la figura, inicialmente las llaves se hallan abiertas y el capacitor está descargado. **a)** Se cierra la llave 1, manteniendo la llave 2 abierta. Determine la carga final del capacitor. **b)** Pasado un tiempo muy largo luego de cerrar la llave 1, se cierra la llave 2, manteniendo cerrada la llave 1. Determine la carga final del capacitor. **Datos:** V=40 V ; R=6 Ω ; C=20 μF.
+
+![Figura](img/2026-11-26-ej1.png)
+
+<details>
+<summary><b>Solución</b></summary>
+
+<details>
+<summary>Solución paso a paso</summary>
+
+**Paso 1 — Ítem a, sin la rama del capacitor.** Quedan la pila y dos $R$ en serie (la de abajo y la vertical):
+
+$$I = \frac{V}{2R} = \frac{40}{12}\ \text{A} = 3{,}33\ \text{A}$$
+
+**Paso 2 — Tensión y carga.** La rama del capacitor va entre los mismos nodos que la $R$ vertical, y su $R$ no tiene caída:
+
+$$V_C = RI = \frac V2 = 20\ \text{V} \qquad Q = CV_C = 400\ \mu\text{C}$$
+
+**Paso 3 — Ítem b.** La llave 2 une los dos nodos de la rama: $V_C = 0$ y $Q = 0$.
+
+<details>
+<summary>Solución paso a paso desde 0</summary>
+
+**Qué piden, en palabras.**
+
+- Una pila de 40 V, tres resistencias de 6 Ω, un capacitor de 20 μF y dos llaves.
+- **a)** La carga del capacitor mucho después de cerrar la llave 1. **b)** La carga final después de cerrar también la llave 2.
+
+**La idea, aplicada a este ejercicio.** Mientras el capacitor se carga circula corriente por su rama, pero al final se corta. Entonces, para el estado final, se borra esa rama del dibujo: queda la pila con la $R$ de abajo y la $R$ vertical en serie. La rama del capacitor está colgada entre el nodo de arriba y la línea de abajo, igual que la $R$ vertical. Su propia $R$ no lleva corriente y no tiene caída ($V = RI = 0$), así que el capacitor ve la misma tensión que la $R$ vertical.
+
+**Resolución explicada.**
+
+**Paso 1 — Corriente.** Dos resistencias en serie con la pila: $I = \frac{V}{2R} = 3{,}33$ A.
+
+**Paso 2 — Tensión de la $R$ vertical.** $RI = \frac V2 = 20$ V: la pila reparte su tensión en partes iguales entre las dos $R$, que son iguales.
+
+**Paso 3 — Carga (ítem a).** $Q = CV_C = 20\ \mu\text{F}\cdot20\ \text{V} = 400\ \mu\text{C}$.
+
+**Paso 4 — Ítem b.** Una llave cerrada es un cable: une el nodo de arriba con la línea de abajo, y la tensión entre ellos pasa a ser cero. El capacitor se descarga por su $R$ y por la llave hasta quedar con $V_C = 0$, es decir $Q = 0$.
+
+</details>
+
+</details>
+
+**Respuesta:** a) $Q = CV/2 = 400\ \mu\text{C}$; b) $Q = 0$.
+
+</details>
+
+**Variantes.** Los mismos datos con otros números en el Tema 2 de ese examen (60 V, 4 Ω, 30 μF: 900 μC y 0).
+
+**Para practicar** (ejercicios con capacitores en estado estacionario de la práctica de Electrodinámica): [Electrodinámica, Ej. 11](../3%20-%20Electrodin%C3%A1mica/practica.md#ejercicio-11) · [Electrodinámica, Ej. 14](../3%20-%20Electrodin%C3%A1mica/practica.md#ejercicio-14) · [Electrodinámica, Ej. 15](../3%20-%20Electrodin%C3%A1mica/practica.md#ejercicio-15) · [Electrodinámica, Ej. 17](../3%20-%20Electrodin%C3%A1mica/practica.md#ejercicio-17)
 
 ---
 

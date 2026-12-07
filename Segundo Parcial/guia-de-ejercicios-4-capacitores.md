@@ -1,6 +1,6 @@
 # Guía de ejercicios del 2º Parcial · Unidad 4: Capacitores y dieléctricos
 
-Ejercicios 1 a 8 de la guía, de fácil a parcial. Cómo usarla, los niveles (🟢 🟡 🔴) y la composición de los parciales están en el [índice](guia-de-ejercicios.md).
+Ejercicios 1 a 8 de la guía, de fácil a parcial, y el 55 (agregado en 2026, al final). Cómo usarla, los niveles (🟢 🟡 🔴) y la composición de los parciales están en el [índice](guia-de-ejercicios.md).
 
 [Índice de la guía de ejercicios](guia-de-ejercicios.md) · [Unidad 5 →](guia-de-ejercicios-5-magnetostatica.md)
 
@@ -621,7 +621,7 @@ $$E(a) = \frac{V}{a\ln(b/a)} = \frac{100}{10^{-3}\cdot1{,}609}\ \tfrac{\text{V}}
 
 **Nivel:** 🔴 Parcial · **Fuente:** [1er Recuperatorio del 2º Parcial — 12/12/2024, Ej. 1](2024-12-12-1er-recuperatorio-2do-parcial.md#ejercicio-1) (enunciado textual) · **Tipo de la guía de resolución:** [1. Capacitores con llaves: energía disipada](guia-de-resolucion-4-capacitores.md#1-capacitores-con-llaves-energ%C3%ADa-disipada)
 
-**Probabilidad de que aparezca uno parecido:** ≈ 65 % · el tipo 1 apareció en 2 de los 3 exámenes desde 2024 (antes no se tomaba), la última vez el 12/12/2024 ([cómo se calcula](guia-de-ejercicios.md#composición-de-los-parciales)).
+**Probabilidad de que aparezca uno parecido:** ≈ 50 % · el tipo 1 apareció en 2 de los 4 exámenes desde 2024 (antes no se tomaba), la última vez el 12/12/2024 ([cómo se calcula](guia-de-ejercicios.md#composición-de-los-parciales)).
 
 En el circuito de la figura, inicialmente los capacitores se hallan descargados y las llaves se encuentran abiertas. Se cierra la llave 1 y, transcurrido un tiempo muy largo, se abre la llave 1 y a continuación se cierra la llave 2. Calcular la energía disipada en las resistencias en la evolución completa del sistema.
 **Datos:** V=60 V; C<sub>1</sub>=20 μF; C<sub>2</sub>=30 μF.
@@ -698,7 +698,7 @@ $$V_f = \frac{1200\ \mu\text{C}}{50\ \mu\text{F}} = 24\ \text{V} \qquad U_f = \t
 
 **Nivel:** 🔴 Parcial · **Fuente:** [2º Parcial — 28/11/2024, Ej. 1](2024-11-28-2do-parcial.md#ejercicio-1) (enunciado textual) · **Tipo de la guía de resolución:** [1. Capacitores con llaves: energía disipada](guia-de-resolucion-4-capacitores.md#1-capacitores-con-llaves-energ%C3%ADa-disipada)
 
-**Probabilidad de que aparezca uno parecido:** ≈ 65 % · el tipo 1 apareció en 2 de los 3 exámenes desde 2024 (antes no se tomaba), la última vez el 12/12/2024 ([cómo se calcula](guia-de-ejercicios.md#composición-de-los-parciales)).
+**Probabilidad de que aparezca uno parecido:** ≈ 50 % · el tipo 1 apareció en 2 de los 4 exámenes desde 2024 (antes no se tomaba), la última vez el 12/12/2024 ([cómo se calcula](guia-de-ejercicios.md#composición-de-los-parciales)).
 
 En el circuito de la figura, inicialmente los capacitores se encuentran descargados y las llaves se hallan abiertas. Se cierra la llave 1 y, transcurrido un tiempo muy largo, se abre la llave 1 y luego se cierra la llave 2. Determine la carga final de cada capacitor, y calcule la energía disipada en las resistencias del circuito desde que se cierra la llave 1 hasta alcanzado el estado final del sistema.
 **Datos:** V=50 V, C<sub>1</sub>=30 μF, C<sub>2</sub>=20 μF, C<sub>3</sub>=60 μF.
@@ -809,6 +809,79 @@ $$E = E_1 + E_2 = 37{,}5 + 27{,}27 = 64{,}77\ \text{mJ}$$
 </details>
 
 **Respuesta:** $Q_1 = 409{,}1\ \mu\text{C}$, $Q_2 = 272{,}7\ \mu\text{C}$, $Q_3 = 818{,}2\ \mu\text{C}$ ($V_f = 13{,}64$ V); energía disipada $E \approx 64{,}8$ mJ (37,5 mJ en la carga + 27,3 mJ en el reparto)
+
+</details>
+
+---
+
+### Ejercicio 55
+
+**Nivel:** 🔴 Parcial · **Fuente:** [2º Parcial — 26/11/2026, Ej. 1](2026-11-26-2do-parcial.md#ejercicio-1) (enunciado textual del Tema 1) · **Tipo de la guía de resolución:** [20. Capacitor en un circuito con resistencias](guia-de-resolucion-4-capacitores.md#20-capacitor-en-un-circuito-con-resistencias-carga-en-estado-estacionario)
+
+**Probabilidad de que aparezca uno parecido:** ≈ 25 % · el tipo 20 apareció en 1 de los 4 exámenes desde 2024 (antes no se tomaba), la última vez el 26/11/2026 ([cómo se calcula](guia-de-ejercicios.md#composición-de-los-parciales)).
+
+En el circuito de la figura, inicialmente las llaves se hallan abiertas y el capacitor está descargado.
+**a)** Se cierra la llave 1, manteniendo la llave 2 abierta. Determine la carga final del capacitor.
+**b)** Pasado un tiempo muy largo luego de cerrar la llave 1, se cierra la llave 2, manteniendo cerrada la llave 1. Determine la carga final del capacitor.
+**Datos:** V=40 V ; R=6 Ω ; C=20 μF.
+
+![Figura del ejercicio 1](img/2026-11-26-ej1.png)
+
+<details>
+<summary><b>Solución</b></summary>
+
+<details>
+<summary>Solución paso a paso</summary>
+
+**Estructura.** La pila, la $R$ de abajo y la $R$ vertical forman la malla de la izquierda. La rama de la derecha (capacitor + $R$) va desde el nodo superior hasta la línea inferior, en paralelo con la $R$ vertical. La llave 2 une el nodo superior con la línea inferior.
+
+**Ítem a.**
+
+**Paso 1 — Estacionario.** El capacitor cargado no deja pasar corriente: la rama de la derecha está cortada. Queda la pila con dos $R$ en serie:
+
+$$I = \frac{V}{2R}$$
+
+**Paso 2 — Tensión del capacitor.** Por la $R$ de su rama no pasa corriente, así que no tiene caída: el capacitor está a la tensión de la $R$ vertical.
+
+$$V_C = RI = \frac V2 \qquad Q = CV_C = \frac{CV}{2} = 20\ \mu\text{F}\cdot20\ \text{V} = 400\ \mu\text{C}$$
+
+**Ítem b.**
+
+**Paso 3 — Llave 2 cerrada.** El nodo superior queda unido por un cable a la línea inferior. Los dos extremos de la rama del capacitor quedan al mismo potencial.
+
+**Paso 4 — Estacionario.** Por la rama no pasa corriente, así que su $R$ no tiene caída; la tensión total de la rama es cero. Entonces $V_C = 0$: el capacitor se descarga por la $R$ y la llave 2.
+
+$$Q = 0$$
+
+<details>
+<summary>Solución paso a paso desde 0</summary>
+
+**Qué piden, en palabras.**
+
+- Un circuito con una pila $V$, tres resistencias iguales $R$, un capacitor $C$ y dos llaves.
+- **a)** La carga del capacitor mucho después de cerrar la llave 1. **b)** La carga final después de cerrar también la llave 2.
+
+**La idea, desde cero.** Un **capacitor** son dos placas separadas por un aislante: la corriente no lo atraviesa. Mientras se carga, entra carga a una placa y sale de la otra, pero cuando termina (**estado estacionario**) la corriente por su rama es cero, como si el cable estuviera cortado. Su carga es $Q = CV_C$, con $V_C$ la tensión entre sus placas. Una **llave cerrada** es un cable: sus dos extremos quedan al mismo potencial.
+
+Una resistencia sin corriente no tiene caída de tensión ($V = RI = 0$). Por eso la tensión del capacitor es la de los dos puntos donde se conecta su rama.
+
+**Resolución explicada.**
+
+**Paso 1 — Ítem a, circuito sin la rama del capacitor.** Quedan la pila, la $R$ de abajo y la $R$ vertical, en serie: $I = \frac{V}{2R} = \frac{40}{12} = 3{,}33$ A.
+
+**Paso 2 — Tensión del capacitor.** Su rama une el nodo superior con la línea inferior, igual que la $R$ vertical. La $R$ de la rama no lleva corriente, así que el capacitor ve la tensión de la $R$ vertical: $V_C = RI = \frac V2 = 20$ V. La pila reparte su tensión en partes iguales entre las dos $R$.
+
+**Paso 3 — Carga.** $Q = CV_C = 20\ \mu\text{F}\cdot20\ \text{V} = 400\ \mu\text{C}$.
+
+**Paso 4 — Ítem b.** La llave 2 pone un cable entre el nodo superior y la línea inferior: la tensión entre ellos pasa a ser cero. La rama del capacitor está entre esos mismos puntos. El capacitor se descarga a través de la $R$ de su rama y de la llave; al terminar no hay corriente, la $R$ no tiene caída, y $V_C = 0$. Entonces $Q = 0$.
+
+</details>
+
+</details>
+
+**Respuesta:**
+- a) $Q = \dfrac{CV}{2}$: **400 μC** (Tema 1); **900 μC** (Tema 2)
+- b) $Q = 0$ en los dos temas: la llave 2 deja a la rama del capacitor sin tensión.
 
 </details>
 

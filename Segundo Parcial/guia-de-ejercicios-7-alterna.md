@@ -551,7 +551,7 @@ $X_C > X_L$: **capacitivo**, la corriente adelanta 55,7°. Es lo esperable: 40 H
 
 **Nivel:** 🔴 Parcial · **Fuente:** [2º Parcial — 03/12/2020, Ej. 5](2020-12-03-2do-parcial.md#ejercicio-5) (enunciado textual) · **Tipo de la guía de resolución:** [15. RLC serie a partir de mediciones](guia-de-resolucion-7-alterna.md#15-rlc-serie-a-partir-de-mediciones)
 
-**Probabilidad de que aparezca uno parecido:** ≈ 25 % · el tipo 15 apareció en 3 de los 10 exámenes, la última vez el 09/12/2021 ([cómo se calcula](guia-de-ejercicios.md#composición-de-los-parciales)).
+**Probabilidad de que aparezca uno parecido:** ≈ 35 % · el tipo 15 apareció en 4 de los 11 exámenes, la última vez el 26/11/2026 ([cómo se calcula](guia-de-ejercicios.md#composición-de-los-parciales)).
 
 En un circuito RLC serie con generador de alterna la frecuencia es de 50 Hz y la corriente adelanta en 30<sup>0</sup> a la tensión. La lectura del amperímetro es de 4 A, y la potencia aparente es de 800 VA. **a)** Calcular el valor de la resistencia. **b)** Si L=60 mH, determinar C. **c)** ¿Cuál es la frecuencia de resonancia?
 
@@ -649,7 +649,7 @@ Coherente: capacitivo y $50 < 76{,}3$ Hz ✓.
 
 **Nivel:** 🔴 Parcial · **Fuente:** [2º Parcial — 25/11/2021, Ej. 4](2021-11-25-2do-parcial.md#ejercicio-4) (enunciado textual) · **Tipo de la guía de resolución:** [16. RLC serie con la frecuencia de resonancia como dato](guia-de-resolucion-7-alterna.md#16-rlc-serie-con-la-frecuencia-de-resonancia-como-dato)
 
-**Probabilidad de que aparezca uno parecido:** ≈ 30 % · el tipo 16 apareció en 3 de los 10 exámenes, la última vez el 12/12/2024 ([cómo se calcula](guia-de-ejercicios.md#composición-de-los-parciales)).
+**Probabilidad de que aparezca uno parecido:** ≈ 25 % · el tipo 16 apareció en 3 de los 11 exámenes, la última vez el 12/12/2024 ([cómo se calcula](guia-de-ejercicios.md#composición-de-los-parciales)).
 
 A un circuito RLC serie que opera a 40Hz y resuena a 50 Hz, se le suministra una potencia aparente de 60 VA. Si la corriente (cuyo valor eficaz es 0,6 A) adelanta 30<sup>0</sup> respecto de la tensión, calcule: **a)** el valor de *R*; **b)** los valores de *L* y *C*; **c)** la tensión eficaz en cada elemento.
 
@@ -746,7 +746,7 @@ $$V_R = 86{,}6\ \text{V} \qquad V_L = 89\ \text{V} \qquad V_C = 138{,}8\ \text{V
 
 **Nivel:** 🔴 Parcial · **Fuente:** [Simulacro del 2º Parcial (sin fecha), Ej. 5](simulacro-2do-parcial.md#ejercicio-5) (enunciado textual) · **Tipo de la guía de resolución:** [17. Dos capacitores posibles (corregir el factor de potencia)](guia-de-resolucion-7-alterna.md#17-dos-capacitores-posibles-corregir-el-factor-de-potencia)
 
-**Probabilidad de que aparezca uno parecido:** ≈ 40 % · el tipo 17 apareció en 4 de los 10 exámenes, la última vez el 28/11/2024 ([cómo se calcula](guia-de-ejercicios.md#composición-de-los-parciales)).
+**Probabilidad de que aparezca uno parecido:** ≈ 35 % · el tipo 17 apareció en 4 de los 11 exámenes, la última vez el 28/11/2024 ([cómo se calcula](guia-de-ejercicios.md#composición-de-los-parciales)).
 
 Un generador de alterna de frecuencia 50 Hz se conecta con una bobina cuya resistencia interna no es despreciable. La lectura del amperímetro es de 5 A, la potencia es de 100 W y el factor de potencia es 0,6.
 **a)** Determine la inductancia L de la bobina.
@@ -835,7 +835,7 @@ $$X_C = 5{,}33 + 1{,}94 = 7{,}27\ \Omega \Rightarrow C_2 = \frac{1}{100\pi\cdot7
 
 **Nivel:** 🔴 Parcial · **Fuente:** [2º Parcial (Tema 2) — 27/11/2025, Ej. 4](2025-11-27-2do-parcial-tema-2.md#ejercicio-4) (enunciado textual) · **Tipo de la guía de resolución:** [18. Diagrama de fasores: identificar los elementos](guia-de-resolucion-7-alterna.md#18-diagrama-de-fasores-identificar-los-elementos)
 
-**Probabilidad de que aparezca uno parecido:** ≈ 15 % · el tipo 18 apareció en 1 de los 10 exámenes, la última vez el 27/11/2025 ([cómo se calcula](guia-de-ejercicios.md#composición-de-los-parciales)).
+**Probabilidad de que aparezca uno parecido:** ≈ 15 % · el tipo 18 apareció en 1 de los 11 exámenes, la última vez el 27/11/2025 ([cómo se calcula](guia-de-ejercicios.md#composición-de-los-parciales)).
 
 El diagrama de fases de la figura corresponde a un circuito de CA de solo dos elementos pasivos que disipa 80W a 100Hz. Calcule el valor de esos elementos, en caso de que exista solución. **Datos:** I<sub>MAX</sub> = 4 A ; V<sub>MAX</sub> = 80 V.
 
@@ -906,7 +906,7 @@ El ángulo del dibujo es esquemático: solo importa cuál fasor va adelante.
 
 **Nivel:** 🔴 Parcial · **Fuente:** [2º Recuperatorio del 2º Parcial — 19/02/2021, Ej. 5](2021-02-19-2do-recuperatorio-2do-parcial.md#ejercicio-5) (enunciado textual) · **Tipo de la guía de resolución:** [19. Afirmaciones verdaderas o falsas sobre RLC](guia-de-resolucion-7-alterna.md#19-afirmaciones-verdaderas-o-falsas-sobre-rlc)
 
-**Probabilidad de que aparezca uno parecido:** ≈ 10 % · el tipo 19 apareció en 1 de los 10 exámenes, la última vez el 19/02/2021 ([cómo se calcula](guia-de-ejercicios.md#composición-de-los-parciales)).
+**Probabilidad de que aparezca uno parecido:** ≈ 5 % · el tipo 19 apareció en 1 de los 11 exámenes, la última vez el 19/02/2021 ([cómo se calcula](guia-de-ejercicios.md#composición-de-los-parciales)).
 
 Considere las siguientes tres afirmaciones:
 

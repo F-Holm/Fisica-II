@@ -2,7 +2,7 @@
 
 Esta guía es para quien ya aprobó Análisis Matemático II (integrales de línea, de superficie, Stokes, producto vectorial) pero **no sabe nada de Física II**. No hace falta haber leído la teoría del repo: todo lo necesario está acá.
 
-Se revisaron los 44 ejercicios de los 10 exámenes del 2º Parcial de esta carpeta y se agruparon en **19 tipos**, ordenados por unidad de la materia (4. Capacitores, 5. Magnetostática, 6. Inducción, 7. Corriente alterna). Para cada tipo hay:
+Se revisaron los 48 ejercicios de los 11 exámenes del 2º Parcial de esta carpeta y se agruparon en **20 tipos**, ordenados por unidad de la materia (4. Capacitores, 5. Magnetostática, 6. Inducción, 7. Corriente alterna). Para cada tipo hay:
 
 - **Qué está pasando (desde cero)**: la física de la situación en palabras, sin fórmulas.
 - **Cómo reconocerlo** en el enunciado.
@@ -26,6 +26,8 @@ Volver al [índice de parciales](README.md).
 **Unidad 4. Capacitores (en el 2º Parcial desde 2024)**
 
 1. [Capacitores con llaves: energía disipada](guia-de-resolucion-4-capacitores.md#1-capacitores-con-llaves-energía-disipada)
+
+20\. [Capacitor en un circuito con resistencias: carga en estado estacionario](guia-de-resolucion-4-capacitores.md#20-capacitor-en-un-circuito-con-resistencias-carga-en-estado-estacionario) (agregado en 2026, por eso lleva el último número)
 
 **Unidad 5. Magnetostática (campos y fuerzas que producen las corrientes)**
 
@@ -368,7 +370,7 @@ Los imprescindibles son el **1**, el **2** y el **4**: entre los tres aparecen e
 
 ## Tabla de cobertura
 
-Cada ejercicio de los 10 exámenes, con el tipo de esta guía que lo resuelve. En negrita, los que se usaron como ejemplo.
+Cada ejercicio de los 11 exámenes, con el tipo de esta guía que lo resuelve. En negrita, los que se usaron como ejemplo.
 
 | Examen | Ej. 1 | Ej. 2 | Ej. 3 | Ej. 4 | Ej. 5 |
 |---|---|---|---|---|---|
@@ -382,7 +384,8 @@ Cada ejercicio de los 10 exámenes, con el tipo de esta guía que lo resuelve. E
 | [28/11/2024](2024-11-28-2do-parcial.md) | 1 | 2 | **14** | 17 | — |
 | [12/12/2024](2024-12-12-1er-recuperatorio-2do-parcial.md) | **1** | **6** | 16 | **11** | — |
 | [27/11/2025](2025-11-27-2do-parcial-tema-2.md) | 6 | **3** | 10 | **18** | — |
+| [26/11/2026](2026-11-26-2do-parcial.md) | **20** | 6 | 10 | 15 | — |
 
-**Lo que más se repite** (aparece en casi todos los exámenes): un ejercicio de hilos o espiras (tipos 2-6), uno de inducción (8-12) y uno de RLC serie (15-17). Desde 2024 se suma uno de capacitores con llaves (1).
+**Lo que más se repite** (aparece en casi todos los exámenes): un ejercicio de hilos o espiras (tipos 2-6), uno de inducción (8-12) y uno de RLC serie (15-17). Desde 2024 se suma uno de capacitores: con llaves (1) o dentro de un circuito con resistencias (20).
 
 Volver al [índice de parciales](README.md).

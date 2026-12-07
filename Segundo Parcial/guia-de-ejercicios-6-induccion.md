@@ -1,6 +1,6 @@
 # Guía de ejercicios del 2º Parcial · Unidad 6: Inducción magnética
 
-Ejercicios 27 a 35 de la guía, de fácil a parcial; los 36 a 44 están en la [parte 2](guia-de-ejercicios-6-induccion-2.md). Cómo usarla, los niveles (🟢 🟡 🔴) y la composición de los parciales están en el [índice](guia-de-ejercicios.md).
+Ejercicios 27 a 35 de la guía, de fácil a parcial; los 36 a 44 y el 56 están en la [parte 2](guia-de-ejercicios-6-induccion-2.md). Cómo usarla, los niveles (🟢 🟡 🔴) y la composición de los parciales están en el [índice](guia-de-ejercicios.md).
 
 [← Unidad 5](guia-de-ejercicios-5-magnetostatica.md) · [Índice de la guía de ejercicios](guia-de-ejercicios.md) · [Unidad 7 →](guia-de-ejercicios-7-alterna.md)
 
@@ -870,7 +870,7 @@ Es lo mismo que $\mathcal E = -L\dfrac{di}{dt}$, porque $N\phi = Li$.
 
 ---
 
-Continúa en la [parte 2](guia-de-ejercicios-6-induccion-2.md) (ejercicios 36 a 44).
+Continúa en la [parte 2](guia-de-ejercicios-6-induccion-2.md) (ejercicios 36 a 44 y 56).
 
 ---
 

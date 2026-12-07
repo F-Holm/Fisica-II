@@ -2,7 +2,7 @@
 
 Exámenes del 2º Parcial (temas 5 a 7: magnetostática, inducción, corriente alterna), ordenados por fecha. En [Aula Virtual](Aula%20Virtual) están los originales: PDF del curso Z2151 (Prof. Minces) con las resoluciones manuscritas del profesor, y los Word y fotos de los demás exámenes.
 
-**Antes de empezar:** la [teoría del 2º Parcial](teoria.md) resume, por tipo de ejercicio, todo lo necesario para resolver estos exámenes. Si nunca cursaste Física II, empezá por la [guía de resolución](guia-de-resolucion.md): explica desde cero cada tipo de ejercicio con un ejemplo de parcial. Para aprender practicando, la [guía de ejercicios](guia-de-ejercicios.md) tiene 54 ejercicios ordenados de fácil a difícil, desde ejercicios de un solo concepto hasta los textuales de parcial. Para el día del parcial, el [formulario](formulario.md) tiene solo lo que hay que memorizar: constantes, leyes, 10 atajos y reglas de sentido. Para practicar las demostraciones de esos atajos, con pistas y soluciones desplegables: [demostraciones](demostraciones.md).
+**Antes de empezar:** la [teoría del 2º Parcial](teoria.md) resume, por tipo de ejercicio, todo lo necesario para resolver estos exámenes. Si nunca cursaste Física II, empezá por la [guía de resolución](guia-de-resolucion.md): explica desde cero cada tipo de ejercicio con un ejemplo de parcial. Para aprender practicando, la [guía de ejercicios](guia-de-ejercicios.md) tiene 56 ejercicios ordenados de fácil a difícil, desde ejercicios de un solo concepto hasta los textuales de parcial. Para el día del parcial, el [formulario](formulario.md) tiene solo lo que hay que memorizar: constantes, leyes, 10 atajos y reglas de sentido. Para practicar las demostraciones de esos atajos, con pistas y soluciones desplegables: [demostraciones](demostraciones.md).
 
 En las prácticas de los temas [4](../4%20-%20Capacitores%20y%20Diel%C3%A9ctricos/practica.md), [5](../5%20-%20Magnetost%C3%A1tica/practica.md), [6](../6%20-%20Inducci%C3%B3n%20Magn%C3%A9tica/practica.md) y [7](../7%20-%20Corriente%20Alterna/practica.md), los ejercicios marcados con ⭐ son los que sirven para este parcial: los parecidos a ejercicios de parcial y los de concepto base, más simples, que ayudan a entenderlos. Los demás se pueden saltear.
 
@@ -20,6 +20,7 @@ Cada ejercicio tiene un botón **Solución** y, adentro, un botón **Solución p
 | [2º Parcial](2024-11-28-2do-parcial.md) | 28/11/2024 | Capacitores con llaves, hilos antiparalelos, solenoide, RLC con dos capacitores posibles | ❌ |
 | [1er Recuperatorio del 2º Parcial](2024-12-12-1er-recuperatorio-2do-parcial.md) | 12/12/2024 | Capacitores con llaves, arco + hilo, capacitor cilíndrico en RLC, barra junto a un hilo | ❌ |
 | [2º Parcial (Tema 2)](2025-11-27-2do-parcial-tema-2.md) | 27/11/2025 | Hilo doblado en L, fuerza entre hilos, barra con B(x), diagrama de fasores | ❌ |
+| [2º Parcial (Temas 1 y 2)](2026-11-26-2do-parcial.md) | 26/11/2026 | Capacitor en un circuito con llaves, hilo doblado con arco, espira en B(x), RLC a partir de mediciones | ✅ |
 
 > Desde 2024 el 2º Parcial también incluye ejercicios de capacitores (energía disipada al cerrar llaves).
 

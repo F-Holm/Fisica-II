@@ -1,6 +1,6 @@
 # Guía de ejercicios del 2º Parcial · Unidad 6: Inducción magnética (parte 2)
 
-Ejercicios 36 a 44. [← Parte 1](guia-de-ejercicios-6-induccion.md) (ejercicios 27 a 35).
+Ejercicios 36 a 44, y el 56 (agregado en 2026, al final). [← Parte 1](guia-de-ejercicios-6-induccion.md) (ejercicios 27 a 35).
 
 ---
 
@@ -200,7 +200,7 @@ Volumen: $\pi\cdot0{,}01^2\cdot0{,}25 = 7{,}85\times10^{-5}$ m³. $U = 40{,}2\cd
 
 **Nivel:** 🔴 Parcial · **Fuente:** [Simulacro del 2º Parcial (sin fecha), Ej. 2](simulacro-2do-parcial.md#ejercicio-2) (enunciado textual) · **Tipo de la guía de resolución:** [8. Bobina en un campo que varía con el tiempo](guia-de-resolucion-6-induccion.md#8-bobina-en-un-campo-que-var%C3%ADa-con-el-tiempo)
 
-**Probabilidad de que aparezca uno parecido:** ≈ 10 % · el tipo 8 apareció en solo en el simulacro ([cómo se calcula](guia-de-ejercicios.md#composición-de-los-parciales)).
+**Probabilidad de que aparezca uno parecido:** ≈ 5 % · el tipo 8 apareció solo en el simulacro ([cómo se calcula](guia-de-ejercicios.md#composición-de-los-parciales)).
 
 Un alambre de longitud 5 m se enrolla para formar una bobina circular de área 2,21 x 10<sup>-3</sup> m<sup>2</sup>. La bobina es sumergida en un campo magnético perpendicular al plano que la contiene, y cuya intensidad varía en el tiempo según la ley:
 
@@ -285,7 +285,7 @@ Restando dos veces la primera a la segunda: $24b = -41{,}48$, así que $b = -1{,
 
 **Nivel:** 🔴 Parcial · **Fuente:** [2º Recuperatorio del 2º Parcial — 19/02/2021, Ej. 3](2021-02-19-2do-recuperatorio-2do-parcial.md#ejercicio-3) (enunciado textual) · **Tipo de la guía de resolución:** [9. Espira junto a un hilo: flujo con integral](guia-de-resolucion-6-induccion.md#9-espira-junto-a-un-hilo-flujo-con-integral)
 
-**Probabilidad de que aparezca uno parecido:** ≈ 15 % · el tipo 9 apareció en 2 de los 10 exámenes, la última vez el 25/11/2021 ([cómo se calcula](guia-de-ejercicios.md#composición-de-los-parciales)).
+**Probabilidad de que aparezca uno parecido:** ≈ 15 % · el tipo 9 apareció en 2 de los 11 exámenes, la última vez el 25/11/2021 ([cómo se calcula](guia-de-ejercicios.md#composición-de-los-parciales)).
 
 En la figura el hilo es muy largo, y la corriente por el mismo varía en el tiempo según la ley I(t) = I<sub>0</sub> sen (ωt). **a)** Determine la fem inducida en la espira. **b)** Suponga ahora que la corriente en el hilo se mantiene constante en el tiempo con valor I<sub>0</sub>, y que la espira parte de la posición inicial anterior y se aleja del hilo con velocidad constante de módulo 5 cm/s. Determinar la fem inducida en la espira. **c)** Suponga que la espira es conductora, con resistencia 3Ω. Determinar, para el caso del ítem anterior, la corriente inducida en la espira, indicando el sentido de circulación. **Datos:** L<sub>1</sub>=12 cm, L<sub>2</sub>=20 cm, L<sub>3</sub>=15 cm, I<sub>0</sub>=3 A, ω=5π 1/s, μ<sub>0</sub>=4π x 10<sup>-7</sup> Tm/A.
 
@@ -388,7 +388,7 @@ En $t = 0$: $\lvert\mathcal E\rvert = 2\times10^{-7}\cdot3\cdot0{,}15\cdot\dfrac
 
 **Nivel:** 🔴 Parcial · **Fuente:** [2º Parcial — 03/12/2020, Ej. 3](2020-12-03-2do-parcial.md#ejercicio-3) (enunciado textual) · **Tipo de la guía de resolución:** [10. Barra sobre rieles](guia-de-resolucion-6-induccion.md#10-barra-sobre-rieles)
 
-**Probabilidad de que aparezca uno parecido:** ≈ 25 % · el tipo 10 apareció en 2 de los 10 exámenes, la última vez el 27/11/2025 ([cómo se calcula](guia-de-ejercicios.md#composición-de-los-parciales)).
+**Probabilidad de que aparezca uno parecido:** ≈ 35 % · el tipo 10 apareció en 3 de los 11 exámenes, la última vez el 26/11/2026 ([cómo se calcula](guia-de-ejercicios.md#composición-de-los-parciales)).
 
 La barra de longitud L=11 cm se desplaza con velocidad constante hacia la izquierda y de módulo 15 m/s, sobre rieles conductores, en presencia de un campo magnético entrante y uniforme de módulo B=3 T. No hay rozamiento. Determine: **a)** Valor y sentido de circulación de la corriente inducida, y **b)** Módulo, dirección y sentido de la fuerza magnética y de la fuerza del agente externo que actúan sobre la barra. R<sub>1</sub>=5Ω, R<sub>2</sub>=2Ω, R<sub>3</sub>=6Ω.
 
@@ -487,7 +487,7 @@ Hacia la derecha: frena la barra. El agente externo hace $1{,}42$ N hacia la izq
 
 **Nivel:** 🔴 Parcial · **Fuente:** [1er Recuperatorio del 2º Parcial — 12/12/2024, Ej. 4](2024-12-12-1er-recuperatorio-2do-parcial.md#ejercicio-4) (enunciado textual) · **Tipo de la guía de resolución:** [11. Barra que se mueve junto a un hilo](guia-de-resolucion-6-induccion.md#11-barra-que-se-mueve-junto-a-un-hilo)
 
-**Probabilidad de que aparezca uno parecido:** ≈ 25 % · el tipo 11 apareció en 2 de los 10 exámenes, la última vez el 12/12/2024 ([cómo se calcula](guia-de-ejercicios.md#composición-de-los-parciales)).
+**Probabilidad de que aparezca uno parecido:** ≈ 20 % · el tipo 11 apareció en 2 de los 11 exámenes, la última vez el 12/12/2024 ([cómo se calcula](guia-de-ejercicios.md#composición-de-los-parciales)).
 
 Un hilo muy largo transporta una corriente I=3A. Una barra conductora de longitud l=10 cm se mueve en dirección paralela al hilo, con velocidad de módulo 20 m/s y de sentido opuesto al de circulación de la corriente. La distancia entre el hilo y el extremo más próximo de la barra es d=5 cm. Determinar la diferencia de potencial inducida entre los extremos de la barra. Justificar cuál se halla a mayor potencial.
 
@@ -557,7 +557,7 @@ $$\mathcal E = \frac{d\phi}{dt} = \frac{\mu_0 Iv}{2\pi}\ln\frac{d + \ell}{d} = 2
 
 **Nivel:** 🔴 Parcial · **Fuente:** [2º Parcial — 20/11/2015, Ej. 3](2015-11-20-2do-parcial.md#ejercicio-3) (enunciado textual) · **Tipo de la guía de resolución:** [12. Barra que gira](guia-de-resolucion-6-induccion.md#12-barra-que-gira)
 
-**Probabilidad de que aparezca uno parecido:** ≈ 10 % · el tipo 12 apareció en 1 de los 10 exámenes, la última vez el 20/11/2015 ([cómo se calcula](guia-de-ejercicios.md#composición-de-los-parciales)).
+**Probabilidad de que aparezca uno parecido:** ≈ 5 % · el tipo 12 apareció en 1 de los 11 exámenes, la última vez el 20/11/2015 ([cómo se calcula](guia-de-ejercicios.md#composición-de-los-parciales)).
 
 Una barra conductora de longitud 45 cm y extremos P y Q, gira en sentido horario alrededor del punto O de la barra, situado a una distancia de 15 cm del extremo P. Existe un campo magnético uniforme, saliente respecto del plano de la hoja. Sabiendo que ω=8 1/s y B=0,3 T, determine la diferencia de tensión entre P y Q. Justifique cuál de ellos se halla a mayor potencial.
 
@@ -644,7 +644,7 @@ P (el más cercano al eje) está a mayor potencial.
 
 **Nivel:** 🔴 Parcial · **Fuente:** [1er Recuperatorio del 2º Parcial — 09/12/2021, Ej. 2](2021-12-09-1er-recuperatorio-2do-parcial.md#ejercicio-2) (enunciado textual) · **Tipo de la guía de resolución:** [13. Autoinductancia e inductancia mutua de solenoides](guia-de-resolucion-6-induccion.md#13-autoinductancia-e-inductancia-mutua-de-solenoides)
 
-**Probabilidad de que aparezca uno parecido:** ≈ 15 % · el tipo 13 apareció en 2 de los 10 exámenes, la última vez el 18/02/2022 ([cómo se calcula](guia-de-ejercicios.md#composición-de-los-parciales)).
+**Probabilidad de que aparezca uno parecido:** ≈ 15 % · el tipo 13 apareció en 2 de los 11 exámenes, la última vez el 18/02/2022 ([cómo se calcula](guia-de-ejercicios.md#composición-de-los-parciales)).
 
 Un solenoide de radio 2 cm y longitud 60 cm tiene arrolladas 3000 vueltas de alambre. **a)** Determine el coeficiente de autoinducción del solenoide. Justifique la fórmula utilizada. **b)** Se dispone al solenoide de forma coaxial con otro solenoide de la misma longitud, radio 3 cm y 2000 vueltas de alambre. ¿Cuál es la inductancia mutua? Justifique la fórmula utilizada.
 
@@ -715,7 +715,7 @@ $$M = \frac{N_1B_2\pi R_1^2}{I_2} = \frac{\mu_0 N_1N_2\pi R_1^2}{\ell} = \frac{4
 
 **Nivel:** 🔴 Parcial · **Fuente:** [2º Parcial — 28/11/2024, Ej. 3](2024-11-28-2do-parcial.md#ejercicio-3) (enunciado textual) · **Tipo de la guía de resolución:** [14. Solenoide: campo, inductancia, energía y longitud](guia-de-resolucion-6-induccion.md#14-solenoide-campo-inductancia-energ%C3%ADa-y-longitud)
 
-**Probabilidad de que aparezca uno parecido:** ≈ 25 % · el tipo 14 apareció en 2 de los 10 exámenes, la última vez el 28/11/2024 ([cómo se calcula](guia-de-ejercicios.md#composición-de-los-parciales)).
+**Probabilidad de que aparezca uno parecido:** ≈ 20 % · el tipo 14 apareció en 2 de los 11 exámenes, la última vez el 28/11/2024 ([cómo se calcula](guia-de-ejercicios.md#composición-de-los-parciales)).
 
 Un solenoide muy largo de radio R=0,8 cm y autoinducción L=2 x 10<sup>-5</sup> H transporta una corriente I=18 A. Sabiendo que el módulo del campo magnético en su interior es B=5 x 10<sup>-4</sup> T, determinar la longitud del solenoide.
 
@@ -781,6 +781,71 @@ Verificación por el otro camino: $n = B/(\mu_0 I) = 22{,}1$ m⁻¹ y $\ell = L/
 </details>
 
 **Respuesta:** $\ell = 162$ m.
+
+</details>
+
+---
+
+### Ejercicio 56
+
+**Nivel:** 🔴 Parcial · **Fuente:** [2º Parcial — 26/11/2026, Ej. 3](2026-11-26-2do-parcial.md#ejercicio-3) (enunciado textual del Tema 1) · **Tipo de la guía de resolución:** [10. Barra sobre rieles](guia-de-resolucion-6-induccion.md#10-barra-sobre-rieles) (variante con una espira en un campo no uniforme)
+
+**Probabilidad de que aparezca uno parecido:** ≈ 35 % · el tipo 10 apareció en 3 de los 11 exámenes, la última vez el 26/11/2026 ([cómo se calcula](guia-de-ejercicios.md#composición-de-los-parciales)).
+
+Una espira conductora cuadrada de lado L se desplaza con velocidad constante **v**=v**i** por una región en la que existe un campo magnético entrante y de módulo dependiente de la posición B(x)=cx<sup>2</sup>, siendo c un coeficiente. La resistencia de la espira es R. Determine la corriente inducida en la espira, cuando x=L.
+**Datos:** L=6 cm ; c=0,2 T/m<sup>2</sup> ; v=40 m/s ; R=12 Ω.
+
+![Figura del ejercicio 3](img/2026-11-26-ej3.png)
+
+<details>
+<summary><b>Solución</b></summary>
+
+<details>
+<summary>Solución paso a paso</summary>
+
+**Paso 1 — Flujo.** El lado izquierdo de la espira está en $x$ y el derecho en $x + L$. Como $B$ depende de $x$, se integra en franjas verticales de ancho $dx'$ y alto $L$:
+
+$$\phi = \int_x^{x + L}cx'^2\ L\ dx' = \frac{cL}{3}\left[(x + L)^3 - x^3\right]$$
+
+**Paso 2 — fem.** $\lvert\mathcal E\rvert = \left\lvert\dfrac{d\phi}{dt}\right\rvert$, con $\dfrac{dx}{dt} = v$:
+
+$$\lvert\mathcal E\rvert = \frac{cL}{3}\left[3(x + L)^2 - 3x^2\right]v = cL^2v(2x + L)$$
+
+**Paso 3 — Corriente en $x = L$.**
+
+$$I = \frac{\lvert\mathcal E\rvert}{R} = \frac{3cL^3v}{R} = \frac{3\cdot0{,}2\cdot0{,}06^3\cdot40}{12}\ \text{A} = 0{,}432\ \text{mA}$$
+
+**Paso 4 — Sentido.** El flujo entrante crece, porque la espira avanza hacia campos más intensos. La corriente inducida genera campo saliente adentro de la espira: circula en sentido **antihorario**.
+
+<details>
+<summary>Solución paso a paso desde 0</summary>
+
+**Qué piden, en palabras.**
+
+- Una espira cuadrada de lado $L$ avanza hacia la derecha con velocidad $v$, en un campo entrante que crece con $x$: $B = cx^2$.
+- **Qué piden:** la corriente inducida cuando su lado izquierdo está en $x = L$.
+
+**La idea, desde cero.** El **flujo magnético** mide cuánto campo atraviesa la espira: $\phi = \int B\ dA$. La **ley de Faraday** dice que, si el flujo cambia, aparece una fem $\lvert\mathcal E\rvert = \left\lvert\frac{d\phi}{dt}\right\rvert$, y por la espira circula $I = \frac{\mathcal E}{R}$. Acá el campo no cambia con el tiempo, pero la espira se mueve hacia donde es más fuerte, y eso cambia el flujo. Como $B$ no es el mismo en toda la espira, no alcanza con $BA$: hay que sumar franjas.
+
+**Resolución explicada.**
+
+**Paso 1 — Flujo.** Se corta la espira en franjas verticales de ancho $dx'$ y alto $L$. En cada una $B = cx'^2$ es constante. Sumando desde el lado izquierdo ($x$) hasta el derecho ($x + L$): $\phi = cL\int_x^{x + L}x'^2dx' = \frac{cL}{3}\left[(x + L)^3 - x^3\right]$.
+
+**Paso 2 — Derivar.** El flujo depende de $x$, y $x$ cambia con el tiempo a razón $v$. Regla de la cadena: $\frac{d\phi}{dt} = \frac{d\phi}{dx}\cdot v = cL\left[(x + L)^2 - x^2\right]v = cL^2v(2x + L)$.
+
+**Paso 3 — En $x = L$.** $\mathcal E = cL^2v\cdot3L = 3cL^3v = 3\cdot0{,}2\cdot2{,}16\times10^{-4}\cdot40$ V $= 5{,}18$ mV.
+
+**Paso 4 — Corriente.** $I = \frac{5{,}18\ \text{mV}}{12\ \Omega} = 0{,}432$ mA.
+
+**Paso 5 — Sentido (ley de Lenz).** La corriente inducida se opone al cambio: el flujo entrante aumenta, así que la corriente crea campo saliente, y eso es sentido antihorario.
+
+</details>
+
+</details>
+
+**Respuesta:** $I = \dfrac{cL^2v(2x + L)}{R}$; en $x = L$, $I = \dfrac{3cL^3v}{R}$, en sentido antihorario:
+- Tema 1: $I = 0{,}432$ mA
+- Tema 2: $I = 1{,}84$ mA
 
 </details>
 

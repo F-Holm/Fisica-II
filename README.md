@@ -55,7 +55,7 @@ Teoría para el examen: [teoría del 1er Parcial](Primer%20Parcial/teoria.md).
 
 ### [2º Parcial](Segundo%20Parcial/README.md)
 
-Teoría para el examen: [teoría del 2º Parcial](Segundo%20Parcial/teoria.md). Para aprender desde cero: [guía de ejercicios](Segundo%20Parcial/guia-de-ejercicios.md) (54 ejercicios de fácil a parcial) y [guía de resolución](Segundo%20Parcial/guia-de-resolucion.md).
+Teoría para el examen: [teoría del 2º Parcial](Segundo%20Parcial/teoria.md). Para aprender desde cero: [guía de ejercicios](Segundo%20Parcial/guia-de-ejercicios.md) (56 ejercicios de fácil a parcial) y [guía de resolución](Segundo%20Parcial/guia-de-resolucion.md).
 
 | Examen | Fecha |
 |---|---|
@@ -69,6 +69,7 @@ Teoría para el examen: [teoría del 2º Parcial](Segundo%20Parcial/teoria.md). 
 | [2º Parcial](Segundo%20Parcial/2024-11-28-2do-parcial.md) | 28/11/2024 |
 | [1er Recuperatorio del 2º Parcial](Segundo%20Parcial/2024-12-12-1er-recuperatorio-2do-parcial.md) | 12/12/2024 |
 | [2º Parcial (Tema 2)](Segundo%20Parcial/2025-11-27-2do-parcial-tema-2.md) | 27/11/2025 |
+| [2º Parcial (Temas 1 y 2)](Segundo%20Parcial/2026-11-26-2do-parcial.md) | 26/11/2026 |
 
 ## Cómo usar los ejercicios
 

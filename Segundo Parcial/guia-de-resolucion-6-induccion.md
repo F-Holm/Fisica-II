@@ -310,6 +310,12 @@ $$\phi(x) = \int_0^x kx'\ \ell\ dx' = \frac{k\ell x^2}{2} \quad\Rightarrow\quad 
 
 Con $x = vt = 40$ m: $\mathcal E = 0{,}5\cdot40\cdot0{,}24\cdot20 = 96$ V e $I = 96/8 = 12$ A.
 
+[2º Parcial 26/11/2026, Ej. 3](2026-11-26-2do-parcial.md#ejercicio-3): en vez de una barra, una **espira cuadrada** de lado $L$ que avanza entera en $B(x) = cx^2$. El flujo se integra entre sus dos lados, $x$ y $x + L$, y la fem es la diferencia entre lo que entra por adelante y lo que sale por atrás:
+
+$$\phi = \int_x^{x + L}cx'^2\ L\ dx' = \frac{cL}{3}\left[(x + L)^3 - x^3\right] \quad\Rightarrow\quad \mathcal E = cL^2v(2x + L)$$
+
+En $x = L$: $I = 3cL^3v/R = 0{,}432$ mA, antihorario. Está en la guía de ejercicios como [Ej. 56](guia-de-ejercicios-6-induccion-2.md#ejercicio-56).
+
 **Para practicar** (ejercicios ⭐ de la práctica): [Inducción, Ej. 10](../6%20-%20Inducci%C3%B3n%20Magn%C3%A9tica/practica.md#ejercicio-10) · [Inducción, Ej. 14](../6%20-%20Inducci%C3%B3n%20Magn%C3%A9tica/practica-2.md#ejercicio-14) · [Magnetostática, Ej. 6 (base)](../5%20-%20Magnetost%C3%A1tica/practica.md#ejercicio-6) · [Magnetostática, Ej. 7 (base)](../5%20-%20Magnetost%C3%A1tica/practica.md#ejercicio-7) · [Inducción, Ej. 7 (base)](../6%20-%20Inducci%C3%B3n%20Magn%C3%A9tica/practica.md#ejercicio-7)
 
 ---
