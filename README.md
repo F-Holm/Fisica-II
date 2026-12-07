@@ -52,6 +52,7 @@ Teoría para el examen: [teoría del 1er Parcial](Primer%20Parcial/teoria.md).
 | [2º Recuperatorio del 1er Parcial](Primer%20Parcial/2021-02-12-2do-recuperatorio-1er-parcial.md) | 12/02/2021 |
 | [1er Parcial](Primer%20Parcial/2021-08-19-1er-parcial.md) | 19/08/2021 |
 | [1er Recuperatorio del 1er Parcial](Primer%20Parcial/2021-12-16-1er-recuperatorio-1er-parcial.md) | 16/12/2021 |
+| [1er Recuperatorio del 1er Parcial](Primer%20Parcial/2026-12-03-1er-recuperatorio-1er-parcial.md) | 03/12/2026 |
 
 ### [2º Parcial](Segundo%20Parcial/README.md)
 

@@ -2,7 +2,7 @@
 
 Esta guía es para quien ya aprobó Análisis Matemático II (integrales múltiples, de línea, de superficie, teorema de la divergencia) pero **no sabe nada de Física II**. No hace falta haber leído la teoría del repo: todo lo necesario está acá.
 
-Se revisaron los 14 ejercicios de los 3 exámenes del 1er Parcial de esta carpeta y se agruparon en **10 tipos**. Para cada tipo hay:
+Se revisaron los 17 ejercicios de los 4 exámenes del 1er Parcial de esta carpeta y se agruparon en **11 tipos**. Para cada tipo hay:
 
 - **Cómo reconocerlo** en el enunciado.
 - **Receta**: los pasos que siempre se siguen.
@@ -37,6 +37,7 @@ Volver al [índice de parciales](README.md).
 
 9. [Conducción del calor: barras en serie](#9-conducción-del-calor-barras-en-serie)
 10. [Máquina de Carnot](#10-máquina-de-carnot)
+11. [Ciclo de un gas ideal: calores, coordenadas y trabajo](#11-ciclo-de-un-gas-ideal-calores-coordenadas-y-trabajo)
 
 **[Tabla de cobertura](#tabla-de-cobertura)**: a qué tipo corresponde cada ejercicio de cada examen.
 
@@ -189,6 +190,7 @@ $$R = \frac{V_p}{I_3} = \frac{0{,}8}{0{,}367}\ \Omega = 2{,}18\ \Omega$$
 - [1er Parcial 19/08/2021, Ej. 1a](2021-08-19-1er-parcial.md#ejercicio-1): el voltímetro mide la tensión de un paralelo; con la malla sale la corriente y de ahí $R_{eq}$. Después se cambia una resistencia y se recalcula $P = VI$.
 - [2º Recuperatorio 12/02/2021, Ej. 1](2021-02-12-2do-recuperatorio-1er-parcial.md#ejercicio-1): igual, pero con R₁ desconocida y $R_2 = 2R_1$. Todo queda en función de $R_1$ y la malla da una ecuación lineal ($15 = 7R_1$).
 - [1er Recuperatorio 16/12/2021, Ej. 1b](2021-12-16-1er-recuperatorio-1er-parcial.md#ejercicio-1): el **mismo circuito** con 1 A y la rama de 2 Ω abierta por un capacitor (ver [tipo 2](#2-capacitor-en-un-circuito-de-continua-y-efecto-joule)).
+- [1er Recuperatorio 03/12/2026, Ej. 3](2026-12-03-1er-recuperatorio-1er-parcial.md#ejercicio-3): sin instrumentos y con **dos pilas enfrentadas** ($2V$ y $V$) y una llave. Abierta: una sola malla, $2V - V = (R + \frac23R)I$, y la $2R$ lleva un tercio de $I$ ($P = 0{,}08V^2/R$). Cerrada: la llave deja a la pila $V$ conectada directo al paralelo, así que la $2R$ tiene tensión $V$ ($P = V^2/2R$).
 
 ---
 
@@ -338,6 +340,8 @@ $$V(0{,}12) = \frac{23751}{0{,}1342}\ \text{V} = 177035\ \text{V} \qquad V(0{,}1
 $$W = -q[V(0{,}18) - V(0{,}12)] = 8\times10^{-6}\cdot(-51855)\ \text{J} = -0{,}41\ \text{J}$$
 
 Negativo: se aleja la carga del anillo, contra la atracción.
+
+**Variantes.** [1er Recuperatorio 03/12/2026, Ej. 2](2026-12-03-1er-recuperatorio-1er-parcial.md#ejercicio-2): todo en letras, con la carga que pasa de $z = -2R$ a $z = 2R$ y a $z = 3R$. El potencial depende de $z^2$, así que entre $-2R$ y $2R$ el trabajo es **cero** por simetría; hasta $3R$, $W = 2\pi kQ\lambda\left(\frac{1}{\sqrt5} - \frac{1}{\sqrt{10}}\right) = 0{,}823\ kQ\lambda$.
 
 ---
 
@@ -494,16 +498,50 @@ $$Q_A = \frac{W}{\eta_{real}} = \frac{15}{0{,}134}\ \text{J} = 111{,}9\ \text{J}
 
 ---
 
+## 11. Ciclo de un gas ideal: calores, coordenadas y trabajo
+
+**Cómo reconocerlo.** Un diagrama $p$–$V$ con un ciclo de tramos rectos (isobáricas, isocóricas, rectas inclinadas), algunos calores como dato y la pregunta por un trabajo, un calor o una coordenada que falta.
+
+**Receta.**
+
+1. Leer del gráfico qué tramos son **isobáricos** (horizontales) e **isocóricos** (verticales).
+2. Con $pV = nRT$, los calores se escriben sin $n$ ni $T$:
+   - isobárica: $Q = nC_P\Delta T = \dfrac{C_P}{R}\ p\Delta V$ (monoatómico: $\frac52p\Delta V$);
+   - isocórica: $Q = nC_V\Delta T = \dfrac{C_V}{R}\ V\Delta p$ (monoatómico: $\frac32V\Delta p$).
+3. Con cada calor dato se despeja la coordenada que falta ($\Delta V$ o $\Delta p$).
+4. **Trabajo de un tramo** = área bajo la curva en el diagrama $p$–$V$: rectángulo en una isobárica, cero en una isocórica, trapecio en una recta. Positivo si el volumen aumenta, negativo si disminuye.
+5. Unidades: kPa·L = J.
+6. Control: en el ciclo completo $\Delta U = 0$, así que $W_{neto} = Q_{neto}$, y $W_{neto}$ es el área encerrada (positiva si el ciclo va en sentido horario).
+
+### Ejemplo — 1er Recuperatorio 03/12/2026, Ej. 1
+
+> Un gas ideal monoatómico (C<sub>V</sub>=3R/2, C<sub>P</sub>=5R/2) evoluciona cíclicamente según se indica en la figura. Calcule W<sub>AB</sub> (trabajo realizado por el gas). **Datos:** Q<sub>BC</sub>=900 J ; Q<sub>CA</sub>=1300 J.
+
+![Figura](img/2026-12-03-ej1.png)
+
+B = (5 L; 80 kPa). BC es isobárica, CA es isocórica y AB es una recta.
+
+**BC:** $900 = \frac52\cdot80\cdot\Delta V$, así que $\Delta V = 4{,}5$ L y $V_C = V_A = 9{,}5$ L.
+
+**CA:** $1300 = \frac32\cdot9{,}5\cdot\Delta p$, así que $\Delta p = 91{,}23$ kPa y $p_A = 171{,}23$ kPa.
+
+**AB:** el volumen baja, así que el trabajo del gas es negativo y su módulo es el área del trapecio:
+
+$$W_{AB} = -\frac{171{,}23 + 80}{2}\cdot4{,}5\ \text{J} = -565{,}3\ \text{J}$$
+
+---
+
 ## Tabla de cobertura
 
-Cada ejercicio de los 3 exámenes, con el tipo de esta guía que lo resuelve. En negrita, los que se usaron como ejemplo.
+Cada ejercicio de los 4 exámenes, con el tipo de esta guía que lo resuelve. En negrita, los que se usaron como ejemplo.
 
 | Examen | Ej. 1 | Ej. 2 | Ej. 3 | Ej. 4 | Ej. 5 |
 |---|---|---|---|---|---|
 | [12/02/2021](2021-02-12-2do-recuperatorio-1er-parcial.md) | 1 | **7** | 4 | 9 | — |
 | [19/08/2021](2021-08-19-1er-parcial.md) | **1** (a y b) | **3** | **5** | **8** | **9** |
 | [16/12/2021](2021-12-16-1er-recuperatorio-1er-parcial.md) | **2** + 1 | **10** | **6** | 8 | **4** |
+| [03/12/2026](2026-12-03-1er-recuperatorio-1er-parcial.md) | **11** | 5 | 1 | — | — |
 
-**Lo que más se repite:** un circuito de continua (tipos 1-3), uno o dos de electrostática con integrales o Gauss (tipos 4-8) y uno de térmica (tipos 9-10). Otros temas que pueden tomar pero no aparecieron en estos exámenes (dilatación, gas ideal y primer principio, barras en paralelo) no están en esta guía; para esos ver la [teoría del 1er Parcial](teoria.md).
+**Lo que más se repite:** un circuito de continua (tipos 1-3), uno o dos de electrostática con integrales o Gauss (tipos 4-8) y uno de térmica (tipos 9-11). Otros temas que pueden tomar pero no aparecieron en estos exámenes (dilatación, barras en paralelo) no están en esta guía; para esos ver la [teoría del 1er Parcial](teoria.md).
 
 Volver al [índice de parciales](README.md).

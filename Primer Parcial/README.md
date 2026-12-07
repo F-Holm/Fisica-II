@@ -11,5 +11,6 @@ Cada ejercicio tiene un botón **Solución** y, adentro, un botón **Solución p
 | [2º Recuperatorio del 1er Parcial](2021-02-12-2do-recuperatorio-1er-parcial.md) | 12/02/2021 | Circuitos, Gauss y potencial (esfera), hilos cargados, barras en serie | ✅ |
 | [1er Parcial](2021-08-19-1er-parcial.md) | 19/08/2021 | Circuitos, capacitores con llaves, anillo cargado, Gauss con ρ(r), barras en serie | ✅ |
 | [1er Recuperatorio del 1er Parcial](2021-12-16-1er-recuperatorio-1er-parcial.md) | 16/12/2021 | Circuito con capacitor y Joule, Carnot, anillo con dos densidades, cilindros, hilo cargado | ✅ |
+| [1er Recuperatorio del 1er Parcial](2026-12-03-1er-recuperatorio-1er-parcial.md) | 03/12/2026 | Ciclo de un gas ideal, anillo cargado, circuito con dos pilas y una llave | ✅ |
 
 Ver también los exámenes del [2º Parcial](../Segundo%20Parcial/README.md). Volver al [inicio](../README.md).

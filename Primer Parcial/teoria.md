@@ -27,14 +27,15 @@ El examen tiene 4 o 5 ejercicios. Casi siempre hay **un circuito**, **un ejercic
 
 | Tipo de ejercicio | Dónde apareció | Sección |
 |---|---|---|
-| Circuito con amperímetro/voltímetro, potencia de la fuente | [12/02/21 Ej 1](2021-02-12-2do-recuperatorio-1er-parcial.md#ejercicio-1), [19/08/21 Ej 1](2021-08-19-1er-parcial.md#ejercicio-1) | [1](#1-circuitos-de-corriente-continua) |
+| Circuito con amperímetro/voltímetro, potencia de la fuente | [12/02/21 Ej 1](2021-02-12-2do-recuperatorio-1er-parcial.md#ejercicio-1), [19/08/21 Ej 1](2021-08-19-1er-parcial.md#ejercicio-1), [03/12/26 Ej 3](2026-12-03-1er-recuperatorio-1er-parcial.md#ejercicio-3) (dos pilas y una llave) | [1](#1-circuitos-de-corriente-continua) |
 | Circuito con capacitor en estado estacionario + Joule + calorimetría | [16/12/21 Ej 1](2021-12-16-1er-recuperatorio-1er-parcial.md#ejercicio-1) | [1](#1-circuitos-de-corriente-continua), [7](#7-calorimetría-y-dilatación) |
 | Capacitores con llaves (cargas finales, energía disipada) | [19/08/21 Ej 2](2021-08-19-1er-parcial.md#ejercicio-2), [28/11/24 Ej 1](../Segundo%20Parcial/2024-11-28-2do-parcial.md#ejercicio-1), [12/12/24 Ej 1](../Segundo%20Parcial/2024-12-12-1er-recuperatorio-2do-parcial.md#ejercicio-1) | [2](#2-capacitores-llaves-redistribución-de-carga-y-energía) |
 | Hilo finito cargado sobre el eje: campo, fuerza, trabajo | [12/02/21 Ej 3](2021-02-12-2do-recuperatorio-1er-parcial.md#ejercicio-3), [16/12/21 Ej 5](2021-12-16-1er-recuperatorio-1er-parcial.md#ejercicio-5) | [3](#3-campo-y-potencial-de-distribuciones-de-carga) |
-| Anillo cargado: fuerza en el eje, trabajo, mitades con distinta λ | [19/08/21 Ej 3](2021-08-19-1er-parcial.md#ejercicio-3), [16/12/21 Ej 3](2021-12-16-1er-recuperatorio-1er-parcial.md#ejercicio-3) | [3](#3-campo-y-potencial-de-distribuciones-de-carga) |
+| Anillo cargado: fuerza en el eje, trabajo, mitades con distinta λ | [19/08/21 Ej 3](2021-08-19-1er-parcial.md#ejercicio-3), [16/12/21 Ej 3](2021-12-16-1er-recuperatorio-1er-parcial.md#ejercicio-3), [03/12/26 Ej 2](2026-12-03-1er-recuperatorio-1er-parcial.md#ejercicio-2) | [3](#3-campo-y-potencial-de-distribuciones-de-carga) |
 | Gauss: esfera uniforme, cilindro con ρ(r), cilindro con σ | [12/02/21 Ej 2](2021-02-12-2do-recuperatorio-1er-parcial.md#ejercicio-2), [19/08/21 Ej 4](2021-08-19-1er-parcial.md#ejercicio-4), [16/12/21 Ej 4](2021-12-16-1er-recuperatorio-1er-parcial.md#ejercicio-4) | [4](#4-ley-de-gauss) |
 | Barras en serie entre dos focos | [12/02/21 Ej 4](2021-02-12-2do-recuperatorio-1er-parcial.md#ejercicio-4), [19/08/21 Ej 5](2021-08-19-1er-parcial.md#ejercicio-5) | [5](#5-conducción-del-calor-barras-en-serie-y-en-paralelo) |
 | Carnot vs. máquina real | [16/12/21 Ej 2](2021-12-16-1er-recuperatorio-1er-parcial.md#ejercicio-2) | [6](#6-termodinámica-primer-principio-máquinas-y-carnot) |
+| Ciclo de gas ideal: calores, coordenadas y trabajo | [03/12/26 Ej 1](2026-12-03-1er-recuperatorio-1er-parcial.md#ejercicio-1) | [6](#6-termodinámica-primer-principio-máquinas-y-carnot) |
 | Capacitor cilíndrico (en un RLC) | [12/12/24 Ej 3](../Segundo%20Parcial/2024-12-12-1er-recuperatorio-2do-parcial.md#ejercicio-3) | [2](#2-capacitores-llaves-redistribución-de-carga-y-energía) |
 
 **Formato del examen** (desde 2024): cada ítem se califica B (2 puntos), R (1 punto) o M (0). Hay que **justificar los pasos y las fórmulas**: un error conceptual grave anula el ítem. Conviene escribir siempre la fórmula simbólica antes de reemplazar.
@@ -215,7 +216,7 @@ $$\text{Frigorífica:}\quad \varepsilon = \frac{Q_F}{W} \qquad \varepsilon_{Carn
 - Ninguna máquina real supera a la de Carnot entre los mismos focos.
 - **Máquina real con "rendimiento la mitad que Carnot":** $\eta_r = \eta_C/2$, después $Q_{abs} = W/\eta_r$ y $|Q_{ced}| = Q_{abs} - W$. Ejemplo: [16/12/21 Ej 2](2021-12-16-1er-recuperatorio-1er-parcial.md#ejercicio-2).
 
-### Primer principio y gas ideal (por si aparece)
+### Primer principio y gas ideal
 
 $$\Delta U = Q - W \qquad pV = nRT \qquad \Delta U = nc_V\Delta T \qquad c_P - c_V = R$$
 
@@ -227,6 +228,8 @@ $$\Delta U = Q - W \qquad pV = nRT \qquad \Delta U = nc_V\Delta T \qquad c_P - c
 | Adiabático ($pV^\gamma$ = cte) | $-\Delta U$ | 0 |
 
 En un ciclo $\Delta U = 0$, así que $W_{neto} = Q_{neto}$.
+
+**Ciclo con tramos rectos en el diagrama $p$–$V$:** con $pV = nRT$, en una isobárica $Q = \frac{C_P}{R}p\Delta V$ y en una isocórica $Q = \frac{C_V}{R}V\Delta p$; así cada calor dato da una coordenada. El trabajo de un tramo es el área bajo la curva (negativa si el volumen baja), y kPa·L = J. Ejemplo: [03/12/26 Ej 1](2026-12-03-1er-recuperatorio-1er-parcial.md#ejercicio-1).
 
 ---
 
