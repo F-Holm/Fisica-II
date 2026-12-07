@@ -43,7 +43,7 @@ El examen tiene 4 o 5 ejercicios. Casi siempre hay **un campo por superposición
 | Dos valores de C / corrección del factor de potencia | [19/02/21 Ej 4](2021-02-19-2do-recuperatorio-2do-parcial.md#ejercicio-4), [28/11/24 Ej 4](2024-11-28-2do-parcial.md#ejercicio-4), [simulacro Ej 5](simulacro-2do-parcial.md#ejercicio-5) | [8](#8-corriente-alterna-circuito-rlc-serie) |
 | Afirmaciones conceptuales sobre RLC | [19/02/21 Ej 5](2021-02-19-2do-recuperatorio-2do-parcial.md#ejercicio-5) | [8](#8-corriente-alterna-circuito-rlc-serie) |
 | Diagrama de fasores con dos elementos | [27/11/25 Ej 4](2025-11-27-2do-parcial-tema-2.md#ejercicio-4) | [8](#8-corriente-alterna-circuito-rlc-serie) |
-| Capacitores con llaves / en un circuito con resistencias / cilíndrico | [28/11/24 Ej 1](2024-11-28-2do-parcial.md#ejercicio-1), [12/12/24 Ej 1 y 3](2024-12-12-1er-recuperatorio-2do-parcial.md#ejercicio-1), [26/11/26 Ej 1](2026-11-26-2do-parcial.md#ejercicio-1) (capacitor en un circuito con resistencias) | [9](#9-capacitores-desde-2024) |
+| Capacitores con llaves / en un circuito con resistencias / cilíndrico | [28/11/24 Ej 1](2024-11-28-2do-parcial.md#ejercicio-1), [12/12/24 Ej 1 y 3](2024-12-12-1er-recuperatorio-2do-parcial.md#ejercicio-1), [26/11/26 Ej 1](2026-11-26-2do-parcial.md#ejercicio-1) (capacitor en un circuito con resistencias), [capacitores con polaridades opuestas](ejercicio-capacitores-invertidos.md#ejercicio-1) | [9](#9-capacitores-desde-2024) |
 
 **Formato del examen** (desde 2024): cada ítem se califica B (2 puntos), R (1 punto) o M (0). Hay que **justificar los pasos y las fórmulas**: un error conceptual grave anula el ítem. En los campos siempre se pide **módulo, dirección y sentido**.
 
@@ -281,6 +281,7 @@ Los parciales desde 2024 incluyeron ejercicios de capacitores: llaves con energ�
 - Al **cargar** un capacitor desde una fuente se disipa $\tfrac12CV^2$, la mitad de lo que entrega la fuente.
 - Al **repartir** carga entre capacitores, se conserva la carga, todos los capacitores en paralelo terminan a la misma tensión, y se disipa $U_{antes} - U_{después}$.
 - **Capacitor dentro de un circuito con resistencias:** pasado un tiempo largo no lleva corriente. Se borra su rama, se resuelve el resto con Ohm, y $V_C$ es la tensión entre los nodos de la rama (sus resistencias no tienen caída). Si una llave une esos nodos, $V_C = 0$ y $Q = 0$.
+- **Dos capacitores cargados unidos con polaridades opuestas** ($+$ con $-$): la carga de cada isla es la **diferencia** de las cargas, y se reparte a igual tensión, $V_f = \dfrac{\lvert Q_2 - Q_1\rvert}{C_1 + C_2}$. Ejemplo: [ejercicio de capacitores](ejercicio-capacitores-invertidos.md#ejercicio-1).
 - Capacitor cilíndrico: $C = \dfrac{2\pi\varepsilon_0\ell}{\ln(b/a)}$. Combinado con la resonancia: $L = \dfrac{1}{\omega_0^2C}$.
 
 Ejemplos: [28/11/24 Ej 1](2024-11-28-2do-parcial.md#ejercicio-1), [12/12/24 Ej 1](2024-12-12-1er-recuperatorio-2do-parcial.md#ejercicio-1), [12/12/24 Ej 3](2024-12-12-1er-recuperatorio-2do-parcial.md#ejercicio-3), [26/11/26 Ej 1](2026-11-26-2do-parcial.md#ejercicio-1).

@@ -94,6 +94,8 @@ $$V_f = \frac{1200\ \mu\text{C}}{50\ \mu\text{F}} = 24\ \text{V} \qquad U_f = \t
 
 **Variantes.** [2º Parcial 28/11/2024, Ej. 1](2024-11-28-2do-parcial.md#ejercicio-1): igual, pero en la etapa de reparto C₁ se conecta con $C_2\parallel C_3$ (se suman: 80 μF).
 
+[Ejercicio de capacitores con polaridades opuestas](ejercicio-capacitores-invertidos.md#ejercicio-1): no hay fuente en la etapa de reparto, sino **dos capacitores ya cargados** (300 y 400 μC) unidos $+$ con $-$. La carga de cada isla es la **diferencia**, $400 - 300 = 100$ μC, y se reparte con la misma tensión: $V_f = 100/70 = 1{,}43$ V. Si después se da vuelta uno, se repite con la nueva diferencia ($71{,}4 - 28{,}6 = 42{,}9$ μC). Si al suponer las polaridades finales la suma de cargas da negativa, la suposición era la equivocada.
+
 **Para practicar** (ejercicios ⭐ de la práctica): [Capacitores, Ej. 1](../4%20-%20Capacitores%20y%20Diel%C3%A9ctricos/practica.md#ejercicio-1) · [Capacitores, Ej. 5](../4%20-%20Capacitores%20y%20Diel%C3%A9ctricos/practica.md#ejercicio-5) · [Capacitores, Ej. 6](../4%20-%20Capacitores%20y%20Diel%C3%A9ctricos/practica.md#ejercicio-6) · [Capacitores, Ej. 3 (base)](../4%20-%20Capacitores%20y%20Diel%C3%A9ctricos/practica.md#ejercicio-3)
 
 ---
