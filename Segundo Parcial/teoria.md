@@ -37,7 +37,7 @@ El examen tiene 4 o 5 ejercicios. Casi siempre hay **un campo por superposición
 | Solenoide: L, M, energía, longitud | [09/12/21 Ej 2](2021-12-09-1er-recuperatorio-2do-parcial.md#ejercicio-2), [18/02/22 Ej 4](2022-02-18-2do-recuperatorio-2do-parcial.md#ejercicio-4), [28/11/24 Ej 3](2024-11-28-2do-parcial.md#ejercicio-3), [simulacro Ej 3](simulacro-2do-parcial.md#ejercicio-3) | [5](#5-solenoides-campo-autoinducción-inductancia-mutua-y-energía) |
 | Espira junto a un hilo: flujo y fem | [19/02/21 Ej 3](2021-02-19-2do-recuperatorio-2do-parcial.md#ejercicio-3), [25/11/21 Ej 1](2021-11-25-2do-parcial.md#ejercicio-1) | [6](#6-flujo-e-inducción-ley-de-faraday-lenz) |
 | Bobina con B(t) | [simulacro Ej 2](simulacro-2do-parcial.md#ejercicio-2) | [6](#6-flujo-e-inducción-ley-de-faraday-lenz) |
-| Barra o espira que avanza (B uniforme o B(x)) | [03/12/20 Ej 3](2020-12-03-2do-parcial.md#ejercicio-3), [27/11/25 Ej 3](2025-11-27-2do-parcial-tema-2.md#ejercicio-3), [26/11/26 Ej 3](2026-11-26-2do-parcial.md#ejercicio-3) (espira en B(x)) | [7](#7-fem-de-movimiento-barras) |
+| Barra o espira que avanza (B uniforme o B(x)) | [03/12/20 Ej 3](2020-12-03-2do-parcial.md#ejercicio-3), [27/11/25 Ej 3](2025-11-27-2do-parcial-tema-2.md#ejercicio-3), [26/11/26 Ej 3](2026-11-26-2do-parcial.md#ejercicio-3) (espira en B(x)), [repaso: barra en rieles inclinados](ejercicio-repaso-barra-rieles-inclinados.md#ejercicio-1) | [7](#7-fem-de-movimiento-barras) |
 | Barra paralela a un hilo / barra que gira | [18/02/22 Ej 3](2022-02-18-2do-recuperatorio-2do-parcial.md#ejercicio-3), [12/12/24 Ej 4](2024-12-12-1er-recuperatorio-2do-parcial.md#ejercicio-4), [2015 Ej 3](2015-11-20-2do-parcial.md#ejercicio-3) | [7](#7-fem-de-movimiento-barras) |
 | RLC serie (R, L, C, potencias, resonancia) | todos los parciales | [8](#8-corriente-alterna-circuito-rlc-serie) |
 | Dos valores de C / corrección del factor de potencia | [19/02/21 Ej 4](2021-02-19-2do-recuperatorio-2do-parcial.md#ejercicio-4), [28/11/24 Ej 4](2024-11-28-2do-parcial.md#ejercicio-4), [simulacro Ej 5](simulacro-2do-parcial.md#ejercicio-5) | [8](#8-corriente-alterna-circuito-rlc-serie) |
@@ -215,6 +215,7 @@ $$\mathcal E = \int(\vec v\times\vec B)\cdot d\vec l$$
 - **Velocidad constante** significa fuerza neta nula: el agente externo hace $\vec F_{ext} = -\vec F_{mag}$.
 - **Potencia:** $F_{ext}v = I^2R$. Sirve de verificación.
 - **Rieles con varias resistencias:** la barra es una fuente de fem $BLv$; el resto se resuelve como un circuito de CC ([teoría del 1er Parcial](../Primer%20Parcial/teoria.md#1-circuitos-de-corriente-continua)). Ejemplo: [03/12/20 Ej 3](2020-12-03-2do-parcial.md#ejercicio-3).
+- **Rieles inclinados un ángulo $\theta$ con B vertical:** solo atraviesa la espira la parte de $B$ perpendicular al plano ($\phi = BLx\cos\theta$), y la fuerza magnética es horizontal, así que frena con $F\cos\theta$. Con la barra soltada, $mg\ \mathrm{sen}\ \theta = \frac{B^2L^2\cos^2\theta}{R}v_T$. Ejemplo: [ejercicio de repaso](ejercicio-repaso-barra-rieles-inclinados.md#ejercicio-1).
 
 ---
 
