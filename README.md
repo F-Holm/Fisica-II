@@ -61,7 +61,7 @@ Teoría para el examen: [teoría del 2º Parcial](Segundo%20Parcial/teoria.md). 
 | Examen | Fecha |
 |---|---|
 | [Simulacro del 2º Parcial](Segundo%20Parcial/simulacro-2do-parcial.md) | sin fecha |
-| [Ejercicio de capacitores con polaridades opuestas](Segundo%20Parcial/ejercicio-capacitores-invertidos.md) | sin fecha |
+| [Ejercicios extra](Segundo%20Parcial/ejercicios-extra.md) | sin fecha |
 | [Ejercicios de repaso de clase](Segundo%20Parcial/ejercicios-de-repaso.md) | sin fecha |
 | [2º Parcial](Segundo%20Parcial/2015-11-20-2do-parcial.md) | 20/11/2015 |
 | [2º Parcial](Segundo%20Parcial/2020-12-03-2do-parcial.md) | 03/12/2020 |

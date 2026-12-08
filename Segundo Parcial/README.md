@@ -11,7 +11,7 @@ Cada ejercicio tiene un botón **Solución** y, adentro, un botón **Solución p
 | Examen | Fecha | Temas | Resolución oficial |
 |---|---|---|---|
 | [Simulacro del 2º Parcial](simulacro-2do-parcial.md) | sin fecha | Fuerza entre hilos y sobre una carga, bobina con B(t), solenoide, espira circular vs. cuadrada, corrección del factor de potencia | ❌ |
-| [Ejercicio de capacitores con polaridades opuestas](ejercicio-capacitores-invertidos.md) | sin fecha | Un solo ejercicio: dos capacitores cargados unidos con polaridades opuestas, y después se invierte uno (enunciado reconstruido de la resolución de un alumno) | ❌ |
+| [Ejercicios extra](ejercicios-extra.md) | sin fecha | Dos ejercicios: capacitores cargados unidos con polaridades opuestas (enunciado reconstruido de la resolución de un alumno), y RLC serie a partir de mediciones (mismo enunciado que el 09/12/2021 Ej. 4) | ❌ |
 | [Ejercicios de repaso de clase](ejercicios-de-repaso.md) | sin fecha | Dos ejercicios resueltos en el pizarrón: velocidad terminal de una barra sobre rieles inclinados con B vertical, y transformador con núcleo de hierro (autoinductancias e inductancia mutua) | ❌ |
 | [2º Parcial](2015-11-20-2do-parcial.md) | 20/11/2015 | Espira rectangular, espira + hilo, barra que gira, RLC | ❌ |
 | [2º Parcial](2020-12-03-2do-parcial.md) | 03/12/2020 | Hilos paralelos, espiras, barra sobre rieles, Biot-Savart, RLC | ❌ |

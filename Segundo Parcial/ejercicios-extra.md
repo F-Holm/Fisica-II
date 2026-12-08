@@ -1,10 +1,17 @@
-# 2º Parcial — Ejercicio de capacitores conectados con polaridades opuestas (sin fecha)
+# 2º Parcial — Ejercicios extra (sin fecha)
 
-[Resolución de un alumno, hoja 1 (foto)](Aula%20Virtual/Ejercicio%20de%20capacitores%20-%20Resoluci%C3%B3n%20de%20un%20alumno%20(1).jpeg) · [Hoja 2 (foto)](Aula%20Virtual/Ejercicio%20de%20capacitores%20-%20Resoluci%C3%B3n%20de%20un%20alumno%20(2).jpeg) · [Resolución oficial de un ejercicio parecido, de un final (foto)](Aula%20Virtual/Ejercicio%20de%20capacitores%20-%20Resoluci%C3%B3n%20oficial%20de%20un%20ejercicio%20parecido%20(final).jpeg) · Tema: dos capacitores cargados que se conectan entre sí (reparto de carga con polaridades opuestas).
+Ejercicios del estilo del 2º Parcial que no vienen de un examen con fecha.
 
-> **De dónde sale.** No hay enunciado original: solo está la resolución manuscrita de un alumno (fotos del 26/11/2026). El enunciado de abajo está **reconstruido** a partir de esa resolución, con sus datos. Además hay una resolución oficial de un ejercicio del mismo estilo, tomado en un final, con otros números. Se resuelve con ese mismo método, y al final se muestra ese otro ejercicio como comparación.
+| Ejercicio | Tema | Fotos |
+|---|---|---|
+| [1](#ejercicio-1) | Dos capacitores cargados unidos con polaridades opuestas | [resolución de un alumno, hoja 1](Aula%20Virtual/Ejercicio%20de%20capacitores%20-%20Resoluci%C3%B3n%20de%20un%20alumno%20(1).jpeg) · [hoja 2](Aula%20Virtual/Ejercicio%20de%20capacitores%20-%20Resoluci%C3%B3n%20de%20un%20alumno%20(2).jpeg) · [resolución oficial de un ejercicio parecido, de un final](Aula%20Virtual/Ejercicio%20de%20capacitores%20-%20Resoluci%C3%B3n%20oficial%20de%20un%20ejercicio%20parecido%20(final).jpeg) |
+| [2](#ejercicio-2) | RLC serie a partir de mediciones: R, L, factor de potencia, resonancia y otro capacitor | [enunciado](Aula%20Virtual/Ejercicio%20extra%20-%20RLC%20serie%20-%20Enunciado.jpeg) |
 
-Cada ejercicio tiene un botón **Solución** con la respuesta y, adentro, un botón **Solución paso a paso** con la resolución corta (fórmulas y cuentas). Dentro de ese está **Solución paso a paso desde 0**, que traduce el enunciado, explica la teoría desde cero y deduce cada fórmula. Los resultados coinciden con los de la resolución del alumno.
+> **De dónde sale cada uno.**
+> - **Ejercicio 1.** No hay enunciado original: solo está la resolución manuscrita de un alumno (fotos del 26/11/2026). El enunciado está **reconstruido** a partir de esa resolución, con sus datos. Además hay una resolución oficial de un ejercicio del mismo estilo, tomado en un final, con otros números. Se resuelve con ese mismo método, y al final se muestra ese otro ejercicio como comparación.
+> - **Ejercicio 2.** Solo está el enunciado (foto del 08/12/2026). Es, palabra por palabra, el [Ej. 4 del 1er Recuperatorio del 09/12/2021](2021-12-09-1er-recuperatorio-2do-parcial.md#ejercicio-4), así que se copia su resolución, que coincide con la del profesor de ese examen.
+
+Cada ejercicio tiene un botón **Solución** con la respuesta y, adentro, un botón **Solución paso a paso** con la resolución corta (fórmulas y cuentas). Dentro de ese está **Solución paso a paso desde 0**, que traduce el enunciado, explica la teoría desde cero y deduce cada fórmula.
 
 Volver al [índice de parciales](README.md).
 
@@ -102,6 +109,82 @@ Si se une $+$ con $-$, las cargas de la isla se cancelan en parte: queda la **di
 - conservación en la isla: $\lvert Q_{1f}\rvert + \lvert Q_{2f}\rvert = -\lvert Q_{1o}\rvert + \lvert Q_{2o}\rvert = 300\ \mu\text{C}$;
 - resultado: $\lvert Q_{1f}\rvert = 100\ \mu\text{C}$ y $\lvert Q_{2f}\rvert = 200\ \mu\text{C}$;
 - energía: de $U_o = 4500\ \mu\text{J}$ a $U_f = 1500\ \mu\text{J}$.
+
+---
+
+### Ejercicio 2
+
+Se conecta una bobina L en serie con una resistencia R, un capacitor C=60 μF y un generador de alterna a 80 Hz. La lectura del amperímetro es de 3 A, y la tensión eficaz medida en los extremos de la bobina es 120 V. **a)** Determine R y L, y justifique si el circuito es capacitivo o inductivo. **b)** Calcule el factor de potencia y la frecuencia de resonancia. **c)** ¿Existe un capacitor que pueda reemplazar al que se encuentra en el circuito sin que cambie el factor de potencia? En caso afirmativo, determínelo. En caso negativo, justifique.
+
+> Es el mismo enunciado que el [Ej. 4 del 09/12/2021](2021-12-09-1er-recuperatorio-2do-parcial.md#ejercicio-4).
+
+<details>
+<summary><b>Solución</b></summary>
+
+<details>
+<summary>Solución paso a paso</summary>
+
+**Paso 1 — L.** $V_L = X_LI$:
+
+$$X_L = \frac{120}{3}\ \Omega = 40\ \Omega \qquad L = \frac{X_L}{\omega} = \frac{40}{160\pi}\ \text{H} = 79{,}6\ \text{mH}$$
+
+**Paso 2 — Tipo de circuito.** $X_C = \dfrac{1}{160\pi\cdot60\times10^{-6}} = 33{,}16\ \Omega < X_L$: **inductivo**.
+
+**Paso 3 — R.** ⚠️ El enunciado no da la tensión del generador ni otro dato que fije R. La resolución del profesor usa $Z = 12{,}12\ \Omega$, que corresponde a $R = 10\ \Omega$. Se sigue con ese valor.
+
+**Paso 4 — Factor de potencia y resonancia (ítem b).**
+
+$$Z = \sqrt{R^2 + (X_L - X_C)^2} = \sqrt{100 + 6{,}84^2}\ \Omega = 12{,}12\ \Omega \qquad \cos\phi = \frac RZ = 0{,}825$$
+
+$$f_R = \frac{1}{2\pi\sqrt{LC}} = \frac{1}{2\pi\sqrt{0{,}0796\cdot60\times10^{-6}}}\ \text{Hz} = 72{,}8\ \text{Hz}$$
+
+**Paso 5 — Otro capacitor (ítem c).** El factor de potencia depende de $|X_L - X_C|$. Se mantiene si la reactancia neta cambia de signo con el mismo módulo:
+
+$$X'_C - X_L = X_L - X_C \quad\Rightarrow\quad X'_C = 2X_L - X_C = 46{,}84\ \Omega \qquad C' = \frac{1}{160\pi\cdot46{,}84}\ \text{F} = 42{,}5\ \mu\text{F}$$
+
+Con $C'$ el circuito pasa a ser capacitivo, pero con el mismo factor de potencia.
+
+<details>
+<summary>Solución paso a paso desde 0</summary>
+
+**Qué piden, en palabras.**
+
+- Una bobina, una resistencia, un capacitor de 60 μF y un generador de 80 Hz, en serie. El amperímetro marca 3 A y la tensión en la bobina es 120 V.
+- **a)** R y L, y si es capacitivo o inductivo. **b)** El factor de potencia y la frecuencia de resonancia. **c)** Si otro capacitor daría el mismo factor de potencia.
+
+**La idea, desde cero.** En alterna cada elemento cumple su propia ley de Ohm con valores eficaces: $V_R = RI$, $V_L = X_LI$ con $X_L = \omega L$, $V_C = X_CI$ con $X_C = 1/\omega C$. En serie, $R$ y $X_L - X_C$ son los catetos del triángulo de impedancias, de hipotenusa $Z$, y el factor de potencia es $\cos\varphi = R/Z$. Si $X_L > X_C$ es inductivo. La **resonancia** es la frecuencia en que $X_L = X_C$.
+
+**Resolución explicada.**
+
+**Paso 1 — L.** De $V_L = X_LI$: $X_L = 120/3 = 40\ \Omega$. Con $\omega = 2\pi\cdot80 = 160\pi$ rad/s:
+
+$$L = \frac{40}{160\pi}\ \text{H} = 79{,}6\ \text{mH}$$
+
+**Paso 2 — Tipo.** $X_C = \frac{1}{160\pi\cdot60\times10^{-6}} = 33{,}16\ \Omega$. Como $X_L > X_C$, es inductivo.
+
+**Paso 3 — R.** El enunciado no da la tensión del generador ni otra medición que fije $R$. La resolución del profesor usa $Z = 12{,}12\ \Omega$, que corresponde a $R = 10\ \Omega$; se sigue con ese valor.
+
+**Paso 4 — Factor de potencia (ítem b).** $X_L - X_C = 6{,}84\ \Omega$:
+
+$$Z = \sqrt{10^2 + 6{,}84^2}\ \Omega = 12{,}12\ \Omega \qquad \cos\varphi = \frac{R}{Z} = 0{,}825$$
+
+**Paso 5 — Resonancia.** De $\omega_0L = \frac{1}{\omega_0C}$ sale $\omega_0 = \frac{1}{\sqrt{LC}}$:
+
+$$f_R = \frac{1}{2\pi\sqrt{0{,}0796\cdot60\times10^{-6}}}\ \text{Hz} = 72{,}8\ \text{Hz}$$
+
+**Paso 6 — Otro capacitor (ítem c).** $\cos\varphi = R/\sqrt{R^2 + X^2}$ depende de $X^2$: da lo mismo con $X = +6{,}84$ que con $X = -6{,}84\ \Omega$. Para la segunda, $X_C' = X_L + 6{,}84 = 46{,}84\ \Omega$:
+
+$$C' = \frac{1}{160\pi\cdot46{,}84}\ \text{F} = 42{,}5\ \mu\text{F}$$
+
+Con $C'$ el circuito queda capacitivo, con el mismo factor de potencia.
+
+</details>
+
+</details>
+
+**Respuesta:** a) $L = 79{,}6$ mH, inductivo ($X_L = 40\ \Omega > X_C = 33{,}16\ \Omega$); R no surge de los datos del enunciado (la resolución usa $R = 10\ \Omega$); b) $\cos\phi = 0{,}825$, $f_R = 72{,}83$ Hz; c) sí: $C' = 42{,}5\ \mu\text{F}$
+
+</details>
 
 ---
 
