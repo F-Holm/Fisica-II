@@ -1,6 +1,6 @@
 # Guía de ejercicios del 2º Parcial · Unidad 4: Capacitores y dieléctricos
 
-Ejercicios 1 a 8 de la guía, de fácil a parcial, y el 55 (agregado en 2026, al final). Cómo usarla, los niveles (🟢 🟡 🔴) y la composición de los parciales están en el [índice](guia-de-ejercicios.md).
+Ejercicios 1 a 8 de la guía, de fácil a parcial, y el 55 y el 57 (agregados en 2026, al final). Cómo usarla, los niveles (🟢 🟡 🔴) y la composición de los parciales están en el [índice](guia-de-ejercicios.md).
 
 [Índice de la guía de ejercicios](guia-de-ejercicios.md) · [Unidad 5 →](guia-de-ejercicios-5-magnetostatica.md)
 
@@ -621,7 +621,7 @@ $$E(a) = \frac{V}{a\ln(b/a)} = \frac{100}{10^{-3}\cdot1{,}609}\ \tfrac{\text{V}}
 
 **Nivel:** 🔴 Parcial · **Fuente:** [1er Recuperatorio del 2º Parcial — 12/12/2024, Ej. 1](2024-12-12-1er-recuperatorio-2do-parcial.md#ejercicio-1) (enunciado textual) · **Tipo de la guía de resolución:** [1. Capacitores con llaves: energía disipada](guia-de-resolucion-4-capacitores.md#1-capacitores-con-llaves-energ%C3%ADa-disipada)
 
-**Probabilidad de que aparezca uno parecido:** ≈ 50 % · el tipo 1 apareció en 2 de los 4 exámenes desde 2024 (antes no se tomaba), la última vez el 12/12/2024 ([cómo se calcula](guia-de-ejercicios.md#composición-de-los-parciales)).
+**Probabilidad de que aparezca uno parecido:** ≈ 40 % · el tipo 1 apareció en 2 de los 5 exámenes desde 2024 (antes no se tomaba), la última vez el 12/12/2024 ([cómo se calcula](guia-de-ejercicios.md#composición-de-los-parciales)).
 
 En el circuito de la figura, inicialmente los capacitores se hallan descargados y las llaves se encuentran abiertas. Se cierra la llave 1 y, transcurrido un tiempo muy largo, se abre la llave 1 y a continuación se cierra la llave 2. Calcular la energía disipada en las resistencias en la evolución completa del sistema.
 **Datos:** V=60 V; C<sub>1</sub>=20 μF; C<sub>2</sub>=30 μF.
@@ -698,7 +698,7 @@ $$V_f = \frac{1200\ \mu\text{C}}{50\ \mu\text{F}} = 24\ \text{V} \qquad U_f = \t
 
 **Nivel:** 🔴 Parcial · **Fuente:** [2º Parcial — 28/11/2024, Ej. 1](2024-11-28-2do-parcial.md#ejercicio-1) (enunciado textual) · **Tipo de la guía de resolución:** [1. Capacitores con llaves: energía disipada](guia-de-resolucion-4-capacitores.md#1-capacitores-con-llaves-energ%C3%ADa-disipada)
 
-**Probabilidad de que aparezca uno parecido:** ≈ 50 % · el tipo 1 apareció en 2 de los 4 exámenes desde 2024 (antes no se tomaba), la última vez el 12/12/2024 ([cómo se calcula](guia-de-ejercicios.md#composición-de-los-parciales)).
+**Probabilidad de que aparezca uno parecido:** ≈ 40 % · el tipo 1 apareció en 2 de los 5 exámenes desde 2024 (antes no se tomaba), la última vez el 12/12/2024 ([cómo se calcula](guia-de-ejercicios.md#composición-de-los-parciales)).
 
 En el circuito de la figura, inicialmente los capacitores se encuentran descargados y las llaves se hallan abiertas. Se cierra la llave 1 y, transcurrido un tiempo muy largo, se abre la llave 1 y luego se cierra la llave 2. Determine la carga final de cada capacitor, y calcule la energía disipada en las resistencias del circuito desde que se cierra la llave 1 hasta alcanzado el estado final del sistema.
 **Datos:** V=50 V, C<sub>1</sub>=30 μF, C<sub>2</sub>=20 μF, C<sub>3</sub>=60 μF.
@@ -818,7 +818,7 @@ $$E = E_1 + E_2 = 37{,}5 + 27{,}27 = 64{,}77\ \text{mJ}$$
 
 **Nivel:** 🔴 Parcial · **Fuente:** [2º Parcial — 26/11/2026, Ej. 1](2026-11-26-2do-parcial.md#ejercicio-1) (enunciado textual del Tema 1) · **Tipo de la guía de resolución:** [20. Capacitor en un circuito con resistencias](guia-de-resolucion-4-capacitores.md#20-capacitor-en-un-circuito-con-resistencias-carga-en-estado-estacionario)
 
-**Probabilidad de que aparezca uno parecido:** ≈ 25 % · el tipo 20 apareció en 1 de los 4 exámenes desde 2024 (antes no se tomaba), la última vez el 26/11/2026 ([cómo se calcula](guia-de-ejercicios.md#composición-de-los-parciales)).
+**Probabilidad de que aparezca uno parecido:** ≈ 40 % · el tipo 20 apareció en 2 de los 5 exámenes desde 2024 (antes no se tomaba), la última vez el 10/12/2026 ([cómo se calcula](guia-de-ejercicios.md#composición-de-los-parciales)).
 
 En el circuito de la figura, inicialmente las llaves se hallan abiertas y el capacitor está descargado.
 **a)** Se cierra la llave 1, manteniendo la llave 2 abierta. Determine la carga final del capacitor.
@@ -882,6 +882,85 @@ Una resistencia sin corriente no tiene caída de tensión ($V = RI = 0$). Por es
 **Respuesta:**
 - a) $Q = \dfrac{CV}{2}$: **400 μC** (Tema 1); **900 μC** (Tema 2)
 - b) $Q = 0$ en los dos temas: la llave 2 deja a la rama del capacitor sin tensión.
+
+</details>
+
+---
+
+### Ejercicio 57
+
+**Nivel:** 🔴 Parcial · **Fuente:** [1er Recuperatorio del 2º Parcial — 10/12/2026, Ej. 1](2026-12-10-1er-recuperatorio-2do-parcial.md#ejercicio-1) (enunciado textual) · **Tipo de la guía de resolución:** [20. Capacitor en un circuito con resistencias](guia-de-resolucion-4-capacitores.md#20-capacitor-en-un-circuito-con-resistencias-carga-en-estado-estacionario) (variante: además del estado final, piden el instante justo después de cerrar la llave)
+
+**Probabilidad de que aparezca uno parecido:** ≈ 40 % · el tipo 20 apareció en 2 de los 5 exámenes desde 2024 (antes no se tomaba), la última vez el 10/12/2026 ([cómo se calcula](guia-de-ejercicios.md#composición-de-los-parciales)).
+
+
+En el circuito de la figura, inicialmente la llave se halla abierta y los capacitores están descargados.
+**a)** Determine la potencia entregada por la batería, inmediatamente después de cerrar la llave.
+**b)** Calcule la carga final que adquieren los capacitores.
+**Datos:** V, R, C.
+
+![Circuito: a la izquierda una R; en el medio R, la batería V, C1 = C y la llave en serie; a la derecha 2R y C2 = 2C en serie](img/2026-12-10-ej1.png)
+
+<details>
+<summary><b>Solución</b></summary>
+
+<details>
+<summary>Solución paso a paso</summary>
+
+**Paso 1 — Ítem a: capacitores como cables.** Recién cerrada la llave, los capacitores están descargados: $V_C = Q/C = 0$, así que se comportan como cables. La rama del medio (R y la batería) alimenta a la $R$ de la izquierda y a la $2R$ de la derecha, que quedan en paralelo:
+
+$$R_\parallel = \frac{R\cdot2R}{R + 2R} = \frac23R \qquad R_{eq} = R + \frac23R = \frac53R$$
+
+**Paso 2 — Corriente y potencia.**
+
+$$I = \frac{V}{R_{eq}} = \frac{3V}{5R} \qquad ⭐\ P = VI = \frac{3V^2}{5R}$$
+
+**Paso 3 — Ítem b: estado final.** Las ramas del medio y de la derecha tienen un capacitor, así que al final no llevan corriente. La $R$ de la izquierda no puede formar ninguna malla sin pasar por un capacitor: tampoco lleva corriente. Sin corriente, ninguna $R$ tiene caída.
+
+- Entre los dos nodos la tensión es la de la $R$ izquierda: $0$.
+- Rama del medio: $V = V_{C_1}$, así que $Q_1 = CV$.
+- Rama de la derecha: $V_{C_2} = 0$, así que $Q_2 = 0$.
+
+<details>
+<summary>Solución paso a paso desde 0</summary>
+
+**Qué piden, en palabras.**
+
+- Un circuito con tres ramas entre dos nodos (arriba y abajo):
+  - a la izquierda, una resistencia $R$;
+  - en el medio, una $R$, la batería $V$, un capacitor $C_1 = C$ y la llave;
+  - a la derecha, una $2R$ y un capacitor $C_2 = 2C$.
+- Los capacitores empiezan descargados y la llave abierta.
+- **a)** La potencia de la batería justo después de cerrar la llave. **b)** La carga de cada capacitor cuando pasó mucho tiempo.
+
+**La idea, desde cero.** Un capacitor son dos placas separadas por un aislante. Su tensión es $V_C = \frac{Q}{C}$: depende de la carga que tiene.
+
+- **Justo al cerrar**, todavía no tiene carga: $V_C = 0$. No tiene tensión, igual que un cable. Entonces, en ese instante, **se lo reemplaza por un cable**.
+- **Después de mucho tiempo**, ya se cargó y la corriente por su rama se cortó (el aislante no la deja pasar). Entonces, al final, **se lo reemplaza por una rama abierta**.
+
+La potencia que entrega una batería es $P = VI$, con $I$ la corriente que pasa por ella.
+
+**Resolución explicada.**
+
+**Paso 1 — El circuito justo al cerrar.** Con los capacitores como cables y la llave cerrada, la rama del medio es la batería con su $R$. Por los nodos de arriba y de abajo, la corriente que sale de esa rama se divide entre la $R$ de la izquierda y la $2R$ de la derecha. Esas dos están conectadas entre los mismos nodos: están en **paralelo**.
+
+**Paso 2 — Resistencia equivalente.** Dos resistencias en paralelo equivalen a $\frac{R_aR_b}{R_a + R_b}$: $\frac{R\cdot2R}{3R} = \frac23R$. Ese paralelo está en serie con la $R$ del medio, porque toda la corriente de la batería pasa por las dos: $R_{eq} = R + \frac23R = \frac53R$.
+
+**Paso 3 — Potencia (ítem a).** Por la ley de Ohm, la corriente de la batería es $I = \frac{V}{R_{eq}} = \frac{3V}{5R}$. La potencia: $P = VI = \frac{3V^2}{5R}$.
+
+**Paso 4 — El circuito al final.** Las ramas del medio y de la derecha están cortadas por sus capacitores. La $R$ de la izquierda solo podría llevar corriente si hubiera un camino cerrado, y cualquier camino cerrado que pase por ella sigue por la rama del medio o la de la derecha. Entonces **no circula corriente por ningún lado**, y ninguna resistencia tiene caída ($V = RI = 0$).
+
+**Paso 5 — Tensión entre los nodos.** Entre el nodo de arriba y el de abajo está la $R$ izquierda, sin caída: los dos nodos quedan al mismo potencial.
+
+**Paso 6 — Carga de $C_1$.** Recorriendo la rama del medio de un nodo al otro: la $R$ no tiene caída, la batería sube $V$, y el capacitor tiene que bajar lo mismo para volver al mismo potencial. Entonces $V_{C_1} = V$ y $Q_1 = CV$.
+
+**Paso 7 — Carga de $C_2$.** En la rama de la derecha, la $2R$ no tiene caída y los extremos están al mismo potencial: $V_{C_2} = 0$ y $Q_2 = 0$. $C_2$ se carga un poco al principio, pero después se descarga por la $R$ de la izquierda.
+
+</details>
+
+</details>
+
+**Respuesta:** a) $P = \dfrac{3V^2}{5R}$; b) $Q_1 = CV$ y $Q_2 = 0$.
 
 </details>
 

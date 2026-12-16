@@ -96,6 +96,8 @@ $$V_f = \frac{1200\ \mu\text{C}}{50\ \mu\text{F}} = 24\ \text{V} \qquad U_f = \t
 
 [Ejercicio de capacitores con polaridades opuestas](ejercicios-extra.md#ejercicio-1): no hay fuente en la etapa de reparto, sino **dos capacitores ya cargados** (300 y 400 μC) unidos $+$ con $-$. La carga de cada isla es la **diferencia**, $400 - 300 = 100$ μC, y se reparte con la misma tensión: $V_f = 100/70 = 1{,}43$ V. Si después se da vuelta uno, se repite con la nueva diferencia ($71{,}4 - 28{,}6 = 42{,}9$ μC). Si al suponer las polaridades finales la suma de cargas da negativa, la suposición era la equivocada.
 
+**Del 1er Parcial** (antes de 2024): [1er Parcial 19/08/2021, Ej. 2](capacitores-de-primeros-parciales.md#ejercicio-1), solo el reparto de carga entre dos columnas de capacitores en serie, sin energía.
+
 **Para practicar** (ejercicios ⭐ de la práctica): [Capacitores, Ej. 1](../4%20-%20Capacitores%20y%20Diel%C3%A9ctricos/practica.md#ejercicio-1) · [Capacitores, Ej. 5](../4%20-%20Capacitores%20y%20Diel%C3%A9ctricos/practica.md#ejercicio-5) · [Capacitores, Ej. 6](../4%20-%20Capacitores%20y%20Diel%C3%A9ctricos/practica.md#ejercicio-6) · [Capacitores, Ej. 3 (base)](../4%20-%20Capacitores%20y%20Diel%C3%A9ctricos/practica.md#ejercicio-3)
 
 ---
@@ -166,7 +168,11 @@ $$V_C = RI = \frac V2 = 20\ \text{V} \qquad Q = CV_C = 400\ \mu\text{C}$$
 
 </details>
 
-**Variantes.** Los mismos datos con otros números en el Tema 2 de ese examen (60 V, 4 Ω, 30 μF: 900 μC y 0).
+**Variantes.**
+
+- Los mismos datos con otros números en el Tema 2 de ese examen (60 V, 4 Ω, 30 μF: 900 μC y 0).
+- [1er Recuperatorio 10/12/2026, Ej. 1](2026-12-10-1er-recuperatorio-2do-parcial.md#ejercicio-1): dos capacitores en ramas distintas, y además piden la potencia de la batería **justo después** de cerrar la llave. En ese instante los capacitores están descargados ($V_C = 0$) y se reemplazan por **cables**; al final, por ramas **abiertas**. Con la $R$ izquierda en paralelo con la $2R$: $R_{eq} = \frac53R$ y $P = \frac{3V^2}{5R}$. Al final no circula corriente por ningún lado: $Q_1 = CV$ y $Q_2 = 0$. Está en la guía de ejercicios como [Ej. 57](guia-de-ejercicios-4-capacitores.md#ejercicio-57).
+- Del 1er Parcial (antes de 2024): [1er Recuperatorio del 1er Parcial 16/12/2021, Ej. 1](capacitores-de-primeros-parciales.md#ejercicio-2), un capacitor en serie con una resistencia, colgado de un circuito de resistencias con amperímetro.
 
 **Para practicar** (ejercicios con capacitores en estado estacionario de la práctica de Electrodinámica): [Electrodinámica, Ej. 11](../3%20-%20Electrodin%C3%A1mica/practica.md#ejercicio-11) · [Electrodinámica, Ej. 14](../3%20-%20Electrodin%C3%A1mica/practica.md#ejercicio-14) · [Electrodinámica, Ej. 15](../3%20-%20Electrodin%C3%A1mica/practica.md#ejercicio-15) · [Electrodinámica, Ej. 17](../3%20-%20Electrodin%C3%A1mica/practica.md#ejercicio-17)
 

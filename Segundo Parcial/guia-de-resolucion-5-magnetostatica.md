@@ -112,6 +112,7 @@ $$F = 6\times10^{-6}\cdot4\times10^4\cdot30\times10^{-6}\ \text{N} = 7{,}2\ \mu\
 - [2º Parcial 28/11/2024, Ej. 2](2024-11-28-2do-parcial.md#ejercicio-2): mismas preguntas al revés (dan las dos corrientes antiparalelas, piden B en un punto intermedio y dónde se anula).
 - [2º Parcial 03/12/2020, Ej. 1](2020-12-03-2do-parcial.md#ejercicio-1): además piden la fuerza **vectorial** sobre una carga negativa que se mueve perpendicular a los hilos. Ahí sí hay que hacer $q\ \vec v\times\vec B$ con versores y con el signo de $q$.
 - [2º Parcial 25/11/2021, Ej. 1a](2021-11-25-2do-parcial.md#ejercicio-1): el campo se anula **entre** los hilos → corrientes paralelas.
+- [1er Recuperatorio 10/12/2026, Ej. 3](2026-12-10-1er-recuperatorio-2do-parcial.md#ejercicio-3): **tres** hilos con la misma corriente, separados $D$. Afuera los tres campos se suman; entre dos hilos, uno compensa a los otros dos: $\frac{1}{D - x} = \frac1x + \frac{1}{D + x}$, de donde $x = \frac{D}{\sqrt3}$ a cada lado del hilo central.
 
 **Para practicar** (ejercicios ⭐ de la práctica): [Magnetostática, Ej. 11](../5%20-%20Magnetost%C3%A1tica/practica.md#ejercicio-11) · [Magnetostática, Ej. 13](../5%20-%20Magnetost%C3%A1tica/practica.md#ejercicio-13) · [Magnetostática, Ej. 14](../5%20-%20Magnetost%C3%A1tica/practica.md#ejercicio-14)
 

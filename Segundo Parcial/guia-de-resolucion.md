@@ -2,7 +2,7 @@
 
 Esta guía es para quien ya aprobó Análisis Matemático II (integrales de línea, de superficie, Stokes, producto vectorial) pero **no sabe nada de Física II**. No hace falta haber leído la teoría del repo: todo lo necesario está acá.
 
-Se revisaron los 48 ejercicios de los 11 exámenes del 2º Parcial de esta carpeta y se agruparon en **20 tipos**, ordenados por unidad de la materia (4. Capacitores, 5. Magnetostática, 6. Inducción, 7. Corriente alterna). Para cada tipo hay:
+Se revisaron los 51 ejercicios de los 12 exámenes del 2º Parcial de esta carpeta y se agruparon en **20 tipos**, ordenados por unidad de la materia (4. Capacitores, 5. Magnetostática, 6. Inducción, 7. Corriente alterna). Para cada tipo hay:
 
 - **Qué está pasando (desde cero)**: la física de la situación en palabras, sin fórmulas.
 - **Cómo reconocerlo** en el enunciado.
@@ -329,7 +329,7 @@ $\cos\varphi$ se llama **factor de potencia**.
 
 ### 0.11 Atajos para el día del parcial
 
-Con estos **10 atajos** se evitan todas las integrales que aparecen en los 10 parciales. Cada uno está deducido en la sección de su ley y en el ejemplo del tipo correspondiente. Las leyes, estos atajos y las constantes, sin deducciones, están juntos en el [formulario](formulario.md).
+Con estos **10 atajos** se evitan todas las integrales que aparecen en los 11 parciales. Cada uno está deducido en la sección de su ley y en el ejemplo del tipo correspondiente. Las leyes, estos atajos y las constantes, sin deducciones, están juntos en el [formulario](formulario.md).
 
 | # | Atajo | Integral que ahorra | Tipos |
 |---|---|---|---|
@@ -370,7 +370,7 @@ Los imprescindibles son el **1**, el **2** y el **4**: entre los tres aparecen e
 
 ## Tabla de cobertura
 
-Cada ejercicio de los 11 exámenes, con el tipo de esta guía que lo resuelve. En negrita, los que se usaron como ejemplo.
+Cada ejercicio de los 12 exámenes, con el tipo de esta guía que lo resuelve. En negrita, los que se usaron como ejemplo.
 
 | Examen | Ej. 1 | Ej. 2 | Ej. 3 | Ej. 4 | Ej. 5 |
 |---|---|---|---|---|---|
@@ -385,6 +385,7 @@ Cada ejercicio de los 11 exámenes, con el tipo de esta guía que lo resuelve. E
 | [12/12/2024](2024-12-12-1er-recuperatorio-2do-parcial.md) | **1** | **6** | 16 | **11** | — |
 | [27/11/2025](2025-11-27-2do-parcial-tema-2.md) | 6 | **3** | 10 | **18** | — |
 | [26/11/2026](2026-11-26-2do-parcial.md) | **20** | 6 | 10 | 15 | — |
+| [10/12/2026](2026-12-10-1er-recuperatorio-2do-parcial.md) | 20 | 12 | 2 | — | — |
 
 **Lo que más se repite** (aparece en casi todos los exámenes): un ejercicio de hilos o espiras (tipos 2-6), uno de inducción (8-12) y uno de RLC serie (15-17). Desde 2024 se suma uno de capacitores: con llaves (1) o dentro de un circuito con resistencias (20).
 

@@ -479,6 +479,13 @@ P (el más cercano al eje) está a mayor potencial.
 
 </details>
 
+**Variantes.** [1er Recuperatorio 10/12/2026, Ej. 2](2026-12-10-1er-recuperatorio-2do-parcial.md#ejercicio-2):
+
+- **a)** La barra gira alrededor de un extremo sobre un riel y cierra un circuito con forma de sector, pero además el campo crece, $B = \alpha t$. El flujo cambia por las dos cosas: $\phi = \alpha t\cdot\tfrac12\omega L^2t$, así que $\mathcal E = \alpha\omega L^2t$ (el doble de lo que daría solo el área) e $I = \frac{\alpha\omega L^2t}{R}$.
+- **b)** El mismo planteo del ejemplo, con O a $L/4$ de un extremo: $V_2 - V_1 = \tfrac12B\omega\left[\left(\tfrac34L\right)^2 - \left(\tfrac14L\right)^2\right] = \tfrac14B\omega L^2$.
+
+Está en la guía de ejercicios como [Ej. 58](guia-de-ejercicios-6-induccion-2.md#ejercicio-58).
+
 **Para practicar** (ejercicios ⭐ de la práctica): [Inducción, Ej. 8](../6%20-%20Inducci%C3%B3n%20Magn%C3%A9tica/practica.md#ejercicio-8)
 
 ---

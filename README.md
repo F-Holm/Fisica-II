@@ -56,13 +56,14 @@ Teoría para el examen: [teoría del 1er Parcial](Primer%20Parcial/teoria.md).
 
 ### [2º Parcial](Segundo%20Parcial/README.md)
 
-Teoría para el examen: [teoría del 2º Parcial](Segundo%20Parcial/teoria.md). Para aprender desde cero: [guía de ejercicios](Segundo%20Parcial/guia-de-ejercicios.md) (56 ejercicios de fácil a parcial) y [guía de resolución](Segundo%20Parcial/guia-de-resolucion.md).
+Teoría para el examen: [teoría del 2º Parcial](Segundo%20Parcial/teoria.md). Para aprender desde cero: [guía de ejercicios](Segundo%20Parcial/guia-de-ejercicios.md) (58 ejercicios de fácil a parcial) y [guía de resolución](Segundo%20Parcial/guia-de-resolucion.md).
 
 | Examen | Fecha |
 |---|---|
 | [Simulacro del 2º Parcial](Segundo%20Parcial/simulacro-2do-parcial.md) | sin fecha |
 | [Ejercicios extra](Segundo%20Parcial/ejercicios-extra.md) | sin fecha |
 | [Ejercicios de repaso de clase](Segundo%20Parcial/ejercicios-de-repaso.md) | sin fecha |
+| [Capacitores de los primeros parciales](Segundo%20Parcial/capacitores-de-primeros-parciales.md) | 2021 |
 | [2º Parcial](Segundo%20Parcial/2015-11-20-2do-parcial.md) | 20/11/2015 |
 | [2º Parcial](Segundo%20Parcial/2020-12-03-2do-parcial.md) | 03/12/2020 |
 | [2º Recuperatorio del 2º Parcial](Segundo%20Parcial/2021-02-19-2do-recuperatorio-2do-parcial.md) | 19/02/2021 |
@@ -73,6 +74,7 @@ Teoría para el examen: [teoría del 2º Parcial](Segundo%20Parcial/teoria.md). 
 | [1er Recuperatorio del 2º Parcial](Segundo%20Parcial/2024-12-12-1er-recuperatorio-2do-parcial.md) | 12/12/2024 |
 | [2º Parcial (Tema 2)](Segundo%20Parcial/2025-11-27-2do-parcial-tema-2.md) | 27/11/2025 |
 | [2º Parcial (Temas 1 y 2)](Segundo%20Parcial/2026-11-26-2do-parcial.md) | 26/11/2026 |
+| [1er Recuperatorio del 2º Parcial](Segundo%20Parcial/2026-12-10-1er-recuperatorio-2do-parcial.md) | 10/12/2026 |
 
 ## Cómo usar los ejercicios
 

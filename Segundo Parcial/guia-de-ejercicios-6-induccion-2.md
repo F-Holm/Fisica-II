@@ -1,6 +1,6 @@
 # Guía de ejercicios del 2º Parcial · Unidad 6: Inducción magnética (parte 2)
 
-Ejercicios 36 a 44, y el 56 (agregado en 2026, al final). [← Parte 1](guia-de-ejercicios-6-induccion.md) (ejercicios 27 a 35).
+Ejercicios 36 a 44, y el 56 y el 58 (agregados en 2026, al final). [← Parte 1](guia-de-ejercicios-6-induccion.md) (ejercicios 27 a 35).
 
 ---
 
@@ -285,7 +285,7 @@ Restando dos veces la primera a la segunda: $24b = -41{,}48$, así que $b = -1{,
 
 **Nivel:** 🔴 Parcial · **Fuente:** [2º Recuperatorio del 2º Parcial — 19/02/2021, Ej. 3](2021-02-19-2do-recuperatorio-2do-parcial.md#ejercicio-3) (enunciado textual) · **Tipo de la guía de resolución:** [9. Espira junto a un hilo: flujo con integral](guia-de-resolucion-6-induccion.md#9-espira-junto-a-un-hilo-flujo-con-integral)
 
-**Probabilidad de que aparezca uno parecido:** ≈ 15 % · el tipo 9 apareció en 2 de los 11 exámenes, la última vez el 25/11/2021 ([cómo se calcula](guia-de-ejercicios.md#composición-de-los-parciales)).
+**Probabilidad de que aparezca uno parecido:** ≈ 10 % · el tipo 9 apareció en 2 de los 12 exámenes, la última vez el 25/11/2021 ([cómo se calcula](guia-de-ejercicios.md#composición-de-los-parciales)).
 
 En la figura el hilo es muy largo, y la corriente por el mismo varía en el tiempo según la ley I(t) = I<sub>0</sub> sen (ωt). **a)** Determine la fem inducida en la espira. **b)** Suponga ahora que la corriente en el hilo se mantiene constante en el tiempo con valor I<sub>0</sub>, y que la espira parte de la posición inicial anterior y se aleja del hilo con velocidad constante de módulo 5 cm/s. Determinar la fem inducida en la espira. **c)** Suponga que la espira es conductora, con resistencia 3Ω. Determinar, para el caso del ítem anterior, la corriente inducida en la espira, indicando el sentido de circulación. **Datos:** L<sub>1</sub>=12 cm, L<sub>2</sub>=20 cm, L<sub>3</sub>=15 cm, I<sub>0</sub>=3 A, ω=5π 1/s, μ<sub>0</sub>=4π x 10<sup>-7</sup> Tm/A.
 
@@ -388,7 +388,7 @@ En $t = 0$: $\lvert\mathcal E\rvert = 2\times10^{-7}\cdot3\cdot0{,}15\cdot\dfrac
 
 **Nivel:** 🔴 Parcial · **Fuente:** [2º Parcial — 03/12/2020, Ej. 3](2020-12-03-2do-parcial.md#ejercicio-3) (enunciado textual) · **Tipo de la guía de resolución:** [10. Barra sobre rieles](guia-de-resolucion-6-induccion.md#10-barra-sobre-rieles)
 
-**Probabilidad de que aparezca uno parecido:** ≈ 35 % · el tipo 10 apareció en 3 de los 11 exámenes, la última vez el 26/11/2026 ([cómo se calcula](guia-de-ejercicios.md#composición-de-los-parciales)).
+**Probabilidad de que aparezca uno parecido:** ≈ 30 % · el tipo 10 apareció en 3 de los 12 exámenes, la última vez el 26/11/2026 ([cómo se calcula](guia-de-ejercicios.md#composición-de-los-parciales)).
 
 La barra de longitud L=11 cm se desplaza con velocidad constante hacia la izquierda y de módulo 15 m/s, sobre rieles conductores, en presencia de un campo magnético entrante y uniforme de módulo B=3 T. No hay rozamiento. Determine: **a)** Valor y sentido de circulación de la corriente inducida, y **b)** Módulo, dirección y sentido de la fuerza magnética y de la fuerza del agente externo que actúan sobre la barra. R<sub>1</sub>=5Ω, R<sub>2</sub>=2Ω, R<sub>3</sub>=6Ω.
 
@@ -487,7 +487,7 @@ Hacia la derecha: frena la barra. El agente externo hace $1{,}42$ N hacia la izq
 
 **Nivel:** 🔴 Parcial · **Fuente:** [1er Recuperatorio del 2º Parcial — 12/12/2024, Ej. 4](2024-12-12-1er-recuperatorio-2do-parcial.md#ejercicio-4) (enunciado textual) · **Tipo de la guía de resolución:** [11. Barra que se mueve junto a un hilo](guia-de-resolucion-6-induccion.md#11-barra-que-se-mueve-junto-a-un-hilo)
 
-**Probabilidad de que aparezca uno parecido:** ≈ 20 % · el tipo 11 apareció en 2 de los 11 exámenes, la última vez el 12/12/2024 ([cómo se calcula](guia-de-ejercicios.md#composición-de-los-parciales)).
+**Probabilidad de que aparezca uno parecido:** ≈ 20 % · el tipo 11 apareció en 2 de los 12 exámenes, la última vez el 12/12/2024 ([cómo se calcula](guia-de-ejercicios.md#composición-de-los-parciales)).
 
 Un hilo muy largo transporta una corriente I=3A. Una barra conductora de longitud l=10 cm se mueve en dirección paralela al hilo, con velocidad de módulo 20 m/s y de sentido opuesto al de circulación de la corriente. La distancia entre el hilo y el extremo más próximo de la barra es d=5 cm. Determinar la diferencia de potencial inducida entre los extremos de la barra. Justificar cuál se halla a mayor potencial.
 
@@ -557,7 +557,7 @@ $$\mathcal E = \frac{d\phi}{dt} = \frac{\mu_0 Iv}{2\pi}\ln\frac{d + \ell}{d} = 2
 
 **Nivel:** 🔴 Parcial · **Fuente:** [2º Parcial — 20/11/2015, Ej. 3](2015-11-20-2do-parcial.md#ejercicio-3) (enunciado textual) · **Tipo de la guía de resolución:** [12. Barra que gira](guia-de-resolucion-6-induccion.md#12-barra-que-gira)
 
-**Probabilidad de que aparezca uno parecido:** ≈ 5 % · el tipo 12 apareció en 1 de los 11 exámenes, la última vez el 20/11/2015 ([cómo se calcula](guia-de-ejercicios.md#composición-de-los-parciales)).
+**Probabilidad de que aparezca uno parecido:** ≈ 20 % · el tipo 12 apareció en 2 de los 12 exámenes, la última vez el 10/12/2026 ([cómo se calcula](guia-de-ejercicios.md#composición-de-los-parciales)).
 
 Una barra conductora de longitud 45 cm y extremos P y Q, gira en sentido horario alrededor del punto O de la barra, situado a una distancia de 15 cm del extremo P. Existe un campo magnético uniforme, saliente respecto del plano de la hoja. Sabiendo que ω=8 1/s y B=0,3 T, determine la diferencia de tensión entre P y Q. Justifique cuál de ellos se halla a mayor potencial.
 
@@ -644,7 +644,7 @@ P (el más cercano al eje) está a mayor potencial.
 
 **Nivel:** 🔴 Parcial · **Fuente:** [1er Recuperatorio del 2º Parcial — 09/12/2021, Ej. 2](2021-12-09-1er-recuperatorio-2do-parcial.md#ejercicio-2) (enunciado textual) · **Tipo de la guía de resolución:** [13. Autoinductancia e inductancia mutua de solenoides](guia-de-resolucion-6-induccion.md#13-autoinductancia-e-inductancia-mutua-de-solenoides)
 
-**Probabilidad de que aparezca uno parecido:** ≈ 15 % · el tipo 13 apareció en 2 de los 11 exámenes, la última vez el 18/02/2022 ([cómo se calcula](guia-de-ejercicios.md#composición-de-los-parciales)).
+**Probabilidad de que aparezca uno parecido:** ≈ 10 % · el tipo 13 apareció en 2 de los 12 exámenes, la última vez el 18/02/2022 ([cómo se calcula](guia-de-ejercicios.md#composición-de-los-parciales)).
 
 Un solenoide de radio 2 cm y longitud 60 cm tiene arrolladas 3000 vueltas de alambre. **a)** Determine el coeficiente de autoinducción del solenoide. Justifique la fórmula utilizada. **b)** Se dispone al solenoide de forma coaxial con otro solenoide de la misma longitud, radio 3 cm y 2000 vueltas de alambre. ¿Cuál es la inductancia mutua? Justifique la fórmula utilizada.
 
@@ -715,7 +715,7 @@ $$M = \frac{N_1B_2\pi R_1^2}{I_2} = \frac{\mu_0 N_1N_2\pi R_1^2}{\ell} = \frac{4
 
 **Nivel:** 🔴 Parcial · **Fuente:** [2º Parcial — 28/11/2024, Ej. 3](2024-11-28-2do-parcial.md#ejercicio-3) (enunciado textual) · **Tipo de la guía de resolución:** [14. Solenoide: campo, inductancia, energía y longitud](guia-de-resolucion-6-induccion.md#14-solenoide-campo-inductancia-energ%C3%ADa-y-longitud)
 
-**Probabilidad de que aparezca uno parecido:** ≈ 20 % · el tipo 14 apareció en 2 de los 11 exámenes, la última vez el 28/11/2024 ([cómo se calcula](guia-de-ejercicios.md#composición-de-los-parciales)).
+**Probabilidad de que aparezca uno parecido:** ≈ 20 % · el tipo 14 apareció en 2 de los 12 exámenes, la última vez el 28/11/2024 ([cómo se calcula](guia-de-ejercicios.md#composición-de-los-parciales)).
 
 Un solenoide muy largo de radio R=0,8 cm y autoinducción L=2 x 10<sup>-5</sup> H transporta una corriente I=18 A. Sabiendo que el módulo del campo magnético en su interior es B=5 x 10<sup>-4</sup> T, determinar la longitud del solenoide.
 
@@ -790,7 +790,7 @@ Verificación por el otro camino: $n = B/(\mu_0 I) = 22{,}1$ m⁻¹ y $\ell = L/
 
 **Nivel:** 🔴 Parcial · **Fuente:** [2º Parcial — 26/11/2026, Ej. 3](2026-11-26-2do-parcial.md#ejercicio-3) (enunciado textual del Tema 1) · **Tipo de la guía de resolución:** [10. Barra sobre rieles](guia-de-resolucion-6-induccion.md#10-barra-sobre-rieles) (variante con una espira en un campo no uniforme)
 
-**Probabilidad de que aparezca uno parecido:** ≈ 35 % · el tipo 10 apareció en 3 de los 11 exámenes, la última vez el 26/11/2026 ([cómo se calcula](guia-de-ejercicios.md#composición-de-los-parciales)).
+**Probabilidad de que aparezca uno parecido:** ≈ 30 % · el tipo 10 apareció en 3 de los 12 exámenes, la última vez el 26/11/2026 ([cómo se calcula](guia-de-ejercicios.md#composición-de-los-parciales)).
 
 Una espira conductora cuadrada de lado L se desplaza con velocidad constante **v**=v**i** por una región en la que existe un campo magnético entrante y de módulo dependiente de la posición B(x)=cx<sup>2</sup>, siendo c un coeficiente. La resistencia de la espira es R. Determine la corriente inducida en la espira, cuando x=L.
 **Datos:** L=6 cm ; c=0,2 T/m<sup>2</sup> ; v=40 m/s ; R=12 Ω.
@@ -846,6 +846,85 @@ $$I = \frac{\lvert\mathcal E\rvert}{R} = \frac{3cL^3v}{R} = \frac{3\cdot0{,}2\cd
 **Respuesta:** $I = \dfrac{cL^2v(2x + L)}{R}$; en $x = L$, $I = \dfrac{3cL^3v}{R}$, en sentido antihorario:
 - Tema 1: $I = 0{,}432$ mA
 - Tema 2: $I = 1{,}84$ mA
+
+</details>
+
+---
+
+### Ejercicio 58
+
+**Nivel:** 🔴 Parcial · **Fuente:** [1er Recuperatorio del 2º Parcial — 10/12/2026, Ej. 2](2026-12-10-1er-recuperatorio-2do-parcial.md#ejercicio-2) (enunciado textual) · **Tipo de la guía de resolución:** [12. Barra que gira](guia-de-resolucion-6-induccion.md#12-barra-que-gira) (variante: en a) el campo también cambia con el tiempo)
+
+**Probabilidad de que aparezca uno parecido:** ≈ 20 % · el tipo 12 apareció en 2 de los 12 exámenes, la última vez el 10/12/2026 ([cómo se calcula](guia-de-ejercicios.md#composición-de-los-parciales)).
+
+
+Una barra conductora de longitud L y extremos 1 y 2 gira en sentido antihorario alrededor del extremo 1 que se halla fijo, con velocidad angular constante ω. Existe un campo magnético perpendicular al plano en el que gira la barra y de sentido saliente (ver figura). El campo es uniforme pero su módulo evoluciona en el tiempo según la ley B(t)=αt, siendo α un coeficiente positivo con las unidades adecuadas. La barra se apoya sobre un riel conductor libre de rozamiento, y en t=0 coincide con el conductor fijo, según se observa en la figura. La barra tiene una resistencia R, y se desprecian las resistencias del riel y del conductor fijo y los efectos autoinductivos.
+**a)** Calcule la corriente inducida en t=3 s. **Datos:** L, R, ω, α.
+**b)** Suponga ahora que los rieles no están presentes, y que el campo saliente es uniforme y también constante en el tiempo. En este caso, la barra gira alrededor de un punto O situado entre los extremos 1 y 2, y a distancia L/4 del extremo 1 (ver figura). Calcule la diferencia de potencial V<sub>2</sub>−V<sub>1</sub> inducida entre los extremos de la barra. **Datos:** L, B, ω.
+
+![a) Barra que gira alrededor del extremo 1 sobre un riel en forma de arco, con B(t) saliente y el ángulo ωt medido desde el conductor fijo. b) Barra que gira alrededor de O, a L/4 del extremo 1, con B saliente](img/2026-12-10-ej2.png)
+
+<details>
+<summary><b>Solución</b></summary>
+
+<details>
+<summary>Solución paso a paso</summary>
+
+**Paso 1 — Ítem a: flujo.** El circuito es el sector circular entre el conductor fijo, el riel y la barra. En el instante $t$ la barra formó el ángulo $\omega t$, y el sector tiene área $A = \tfrac12L^2\omega t$:
+
+$$\phi = BA = (\alpha t)\left(\tfrac12\omega L^2t\right) = \tfrac12\alpha\omega L^2t^2$$
+
+**Paso 2 — Fem y corriente.**
+
+$$\lvert\mathcal E\rvert = \frac{d\phi}{dt} = \alpha\omega L^2t \qquad I(t) = \frac{\alpha\omega L^2t}{R} \qquad ⭐\ I(3\ \text{s}) = \frac{3\alpha\omega L^2}{R}$$
+
+**Paso 3 — Ítem b: cada tramo.** Un tramo de largo $r_0$ que gira alrededor de un extremo tiene fem $\tfrac12B\omega r_0^2$. Para un electrón, $\vec F = -e\vec v\times\vec B$ apunta hacia O en los dos tramos, así que O queda al menor potencial:
+
+$$V_2 - V_O = \tfrac12B\omega\left(\tfrac34L\right)^2 = \tfrac{9}{32}B\omega L^2 \qquad V_1 - V_O = \tfrac12B\omega\left(\tfrac14L\right)^2 = \tfrac{1}{32}B\omega L^2$$
+
+**Paso 4 — Resta.**
+
+$$⭐\ V_2 - V_1 = (V_2 - V_O) - (V_1 - V_O) = \tfrac{8}{32}B\omega L^2 = \tfrac14B\omega L^2$$
+
+<details>
+<summary>Solución paso a paso desde 0</summary>
+
+**Qué piden, en palabras.**
+
+- **a)** Una barra de largo $L$ y resistencia $R$ gira con $\omega$ alrededor de su extremo 1, apoyada sobre un riel con forma de arco. Junto con el conductor fijo forma un circuito con forma de "porción de pizza" que se agranda. Además, el campo crece con el tiempo: $B = \alpha t$. Piden la corriente a los 3 s.
+- **b)** Sin rieles y con $B$ constante, la barra gira alrededor de un punto O que está a $L/4$ del extremo 1. Piden la diferencia de potencial entre los extremos.
+
+**La idea, desde cero.** Por la **ley de Faraday**, en un circuito cerrado aparece una fem igual a lo rápido que cambia el flujo: $\lvert\mathcal E\rvert = \frac{d\phi}{dt}$, con $\phi = BA$ si el campo es uniforme y perpendicular. Acá el flujo cambia por **dos** razones a la vez: crece el área (la barra barre más sector) y crece el campo. La corriente sale de la ley de Ohm, $I = \frac{\mathcal E}{R}$.
+
+En b) no hay circuito cerrado, así que no hay corriente, pero sí hay fem en la barra. Cada carga de la barra se mueve con la barra y sufre la fuerza magnética $q\vec v\times\vec B$, que la empuja a lo largo de la barra. Las cargas se acumulan en una punta hasta que el campo eléctrico que forman equilibra esa fuerza. Así aparece una diferencia de potencial entre los extremos.
+
+**Resolución explicada.**
+
+**Paso 1 — Área del sector (ítem a).** Un círculo de radio $L$ tiene área $\pi L^2$ y ángulo $2\pi$. Un sector de ángulo $\theta$ es la fracción $\frac{\theta}{2\pi}$: $A = \tfrac12L^2\theta$. La barra arranca sobre el conductor fijo y gira con $\omega$ constante: $\theta = \omega t$, así que $A = \tfrac12\omega L^2t$.
+
+**Paso 2 — Flujo.** $\phi = BA = \alpha t\cdot\tfrac12\omega L^2t = \tfrac12\alpha\omega L^2t^2$. Crece como $t^2$ porque crecen las dos cosas.
+
+**Paso 3 — Fem.** Derivando: $\frac{d}{dt}\left(\tfrac12\alpha\omega L^2t^2\right) = \alpha\omega L^2t$. Es la suma de dos mitades iguales: $\frac{dB}{dt}A = \alpha\cdot\tfrac12\omega L^2t$ (por el campo que crece) y $B\frac{dA}{dt} = \alpha t\cdot\tfrac12\omega L^2$ (por el área que crece).
+
+**Paso 4 — Corriente.** La única resistencia es la de la barra: $I = \frac{\alpha\omega L^2t}{R}$. En $t = 3$ s: $I = \frac{3\alpha\omega L^2}{R}$ (con $\alpha$ y $\omega$ en unidades del SI, el 3 lleva segundos). El sentido, por Lenz: entra cada vez más flujo saliente, así que la corriente circula en sentido **horario**, para crear campo entrante y oponerse.
+
+**Paso 5 — Velocidad de cada punto (ítem b).** Un punto de la barra a distancia $r$ de O describe un círculo de radio $r$ y se mueve con $v = \omega r$, perpendicular a la barra. Los puntos más lejanos van más rápido.
+
+**Deducción de la fem de un tramo que gira alrededor de un extremo** (atajo: $\tfrac12B\omega r_0^2$). La fuerza magnética por unidad de carga a lo largo de la barra es $\lvert\vec v\times\vec B\rvert = \omega rB$. Sumando desde O hasta la punta, a distancia $r_0$: $\int_0^{r_0}\omega rB\ dr = \tfrac12B\omega r_0^2$.
+
+**Paso 6 — Hacia dónde van las cargas.** Con giro antihorario y $\vec B$ saliente, la regla de la mano derecha da $\vec v\times\vec B$ apuntando **hacia afuera** de O, en los dos tramos. Las cargas positivas van hacia las puntas, y los electrones (que sienten la fuerza opuesta) hacia O. O queda negativo: es el punto de **menor** potencial, y los dos extremos están más altos.
+
+**Paso 7 — Cada tramo.** El tramo O-2 mide $\frac34L$ y el tramo O-1 mide $\frac14L$:
+
+$$V_2 - V_O = \tfrac12B\omega\cdot\tfrac{9}{16}L^2 = \tfrac{9}{32}B\omega L^2 \qquad V_1 - V_O = \tfrac12B\omega\cdot\tfrac{1}{16}L^2 = \tfrac{1}{32}B\omega L^2$$
+
+**Paso 8 — Resta.** $V_2 - V_1 = \frac{9 - 1}{32}B\omega L^2 = \frac14B\omega L^2$. Es positivo: el extremo 2, el más lejano a O, está a mayor potencial. Si O estuviera en el extremo 1, daría $\tfrac12B\omega L^2$; al estar en el medio, las dos fem se restan en parte.
+
+</details>
+
+</details>
+
+**Respuesta:** a) $I(3\ \text{s}) = \dfrac{3\alpha\omega L^2}{R}$, en sentido horario; b) $V_2 - V_1 = \tfrac14B\omega L^2$ (2 a mayor potencial).
 
 </details>
 
