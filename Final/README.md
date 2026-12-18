@@ -56,5 +56,6 @@ Cada ejercicio tiene un botón **Solución** y, adentro, un botón **Solución p
 | [Final](2019-12-10-final.md) | 10/12/2019 | Máquina frigorífica que congela agua, dos anillos cargados, carga entre dos cables paralelos, espira junto a un hilo con corriente variable, frecuencia de un RLC | ✅ Impresa, sin firma (coincide) |
 | [Final](2019-12-03-final.md) | 03/12/2019 | Ciclo con recta, isocora y adiabática, esfera y cascarón con dieléctrico, circuito con cuatro pilas e inductor, fuerza entre un hilo y un tramo perpendicular, bobina en B(t), RLC serie y resonancia | ✅ Impresa, sin firma (error en 2a) |
 | [Final](2019-09-24-final.md) | 24/09/2019 | Ciclo de Carnot y pared con vacío, flujo por Gauss, arco con carga variable, circuito estacionario con tres capacitores, verdadero o falso de inducción y alterna | ✅ Impresa, sin firma (coincide) |
+| [Final](2019-05-24-final.md) | 24/05/2019 | Energía interna entre dos estados, esfera y cascarón con dieléctrico y pila, balance de potencias, espira entre dos alambres, RLC serie y resonancia | ✅ Impresa, sin firma (coincide) |
 
 Ver también los exámenes del [1er Parcial](../Primer%20Parcial/README.md) y del [2º Parcial](../Segundo%20Parcial/README.md). Volver al [inicio](../README.md).
