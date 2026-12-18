@@ -40,5 +40,6 @@ Cada ejercicio tiene un botón **Solución** y, adentro, un botón **Solución p
 | [Final](2022-09-06-final.md) | 06/09/2022 | Ciclo isoterma-adiabática-isocora, rendimiento respecto de Carnot, flujo eléctrico, potencial de dos cargas, solenoide ideal, espira de radio variable, fem de autoinducción, RLC serie | ✅ Oficial (coincide) |
 | [Final](2022-08-03-final.md) | 03/08/2022 | Adiabática y ciclo rectangular, conducción en una esfera hueca, tres placas con dieléctrico, circuito con capacitor, barra oblicua cerca de un hilo, carga en un campo no uniforme, transitorio RL, RLC serie | ✅ Impresa, sin firma (coincide) |
 | [Final](2022-07-20-final.md) | 20/07/2022 | Enfriamiento de un cuerpo, isoterma e isocora en P-T, potencial de dos segmentos, capacitores con dieléctrico, circuito con tres pilas, dos conductores paralelos, espira junto a un hilo, RLC serie | ✅ Impresa, sin firma (errores en 3 y 7a) |
+| [Final](2022-05-26-final.md) | 26/05/2022 | Pared de dos capas, compresión adiabática, puente de Wheatstone, campo en la unión de dos dieléctricos, descarga de un capacitor, fuerza entre conductores, barra que cae en un campo, circuito RL | ✅ Impresa, sin firma |
 
 Ver también los exámenes del [1er Parcial](../Primer%20Parcial/README.md) y del [2º Parcial](../Segundo%20Parcial/README.md). Volver al [inicio](../README.md).
