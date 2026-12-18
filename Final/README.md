@@ -71,5 +71,6 @@ Cada ejercicio tiene un botón **Solución** y, adentro, un botón **Solución p
 | [Final](2018-02-15-final.md) | 15/02/2018 | Enfriamiento de un recipiente con agua, ciclo triangular, tres cargas en línea, calentador con resistencia variable, campo de dos hilos, RLC con capacitor variable | ✅ Impresa, sin firma (coincide) |
 | [Final](2018-02-08-final.md) | 08/02/2018 | Cubo que irradia en el vacío, evolución ABC con opciones, cascarón dieléctrico, circuito con dos pilas, solenoide con una bobina adentro | ✅ Impresa, sin firma (coincide) |
 | [Final](2017-12-19-final.md) | 19/12/2017 | Ciclo de Carnot, cuatro capacitores con dos llaves, dos anillos cargados con cambio de dieléctrico, barra que cae con rozamiento en un campo, bobina con un alambre en su eje | ✅ Impresa, sin firma (coincide) |
+| [Final](2017-12-12-final.md) | 12/12/2017 | Ciclo en el plano P-T, dos alambres cargados, capacitores con dieléctrico y carga de polarización, fuerza sobre un protón, varilla acodada en movimiento, lámpara con capacitor | ✅ Impresa, sin firma (redondeo en 1a) |
 
 Ver también los exámenes del [1er Parcial](../Primer%20Parcial/README.md) y del [2º Parcial](../Segundo%20Parcial/README.md). Volver al [inicio](../README.md).
