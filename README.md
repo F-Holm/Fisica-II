@@ -141,6 +141,7 @@ Exámenes finales resueltos, del más reciente al más antiguo.
 | [Final](Final/2018-08-01-final.md) | 01/08/2018 |
 | [Final](Final/2018-07-18-final.md) | 18/07/2018 |
 | [Final](Final/2018-06-08-final.md) | 08/06/2018 |
+| [Final](Final/2018-02-22-final.md) | 22/02/2018 |
 
 ## Cómo usar los ejercicios
 

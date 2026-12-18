@@ -67,5 +67,6 @@ Cada ejercicio tiene un botón **Solución** y, adentro, un botón **Solución p
 | [Final](2018-08-01-final.md) | 01/08/2018 | Pared de horno de dos capas, circuito con capacitor, inductor y llave, dos dieléctricos en paralelo, flujo de un alambre en una espira, reemplazo de una bobina por un capacitor | ✅ Impresa, sin firma (coincide) |
 | [Final](2018-07-18-final.md) | 18/07/2018 | Isoterma y adiabática con opciones, esferas concéntricas con opciones, campo de un arco, diagrama fasorial y resonancia, barra sobre un plano inclinado con resorte | ✅ Impresa, sin firma (coincide) |
 | [Final](2018-06-08-final.md) | 08/06/2018 | Varilla entre dos resistores, mezcla de agua, hielo y vapor, fuerza sobre una carga cerca de una espira, potencial y trabajo, reactancia y resonancia | ✅ Impresa, sin firma (coincide) |
+| [Final](2018-02-22-final.md) | 22/02/2018 | Ciclos con el mismo calor, carga entre dos placas con resortes, alambre y carga puntual, conductores concéntricos, RLC con dos valores de L, cuadro que se aleja con fem nula | ✅ Impresa, sin firma (errores en 1a y 4b) |
 
 Ver también los exámenes del [1er Parcial](../Primer%20Parcial/README.md) y del [2º Parcial](../Segundo%20Parcial/README.md). Volver al [inicio](../README.md).
