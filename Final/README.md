@@ -85,5 +85,6 @@ Cada ejercicio tiene un botón **Solución** y, adentro, un botón **Solución p
 | [Final](2016-12-06-final.md) | 06/12/2016 | Ciclo en el plano P-T, capacitores en serie con dieléctrico, carga en equilibrio con un alambre, RLC capacitivo con diagrama de tensiones, espira que atraviesa una región con campo | ✅ Sin firma (coincide) |
 | [Final](2016-10-06-final.md) | 06/10/2016 | Barras en paralelo y mezcla con hielo, curva de calentamiento, dos cargas a partir del campo, circuito con capacitor, alambre con un cuarto de circunferencia, RL y RC en alterna | ❌ |
 | [Final](2016-07-27-final.md) | 27/07/2016 | Ciclo con isoterma, isobara y adiabática, heladera de Carnot, alambre con carga impar, selector de velocidades y densidad de placas, espira de radio variable, semiespira y alambre paralelo | ❌ |
+| [Final](2016-07-13-final.md) | 13/07/2016 | Tabiques en serie y paralelo, cuatro cargas en un cuadrado, circuito en continua y en alterna, bobina con un alambre en su eje, barra que cae con rozamiento | ❌ |
 
 Ver también los exámenes del [1er Parcial](../Primer%20Parcial/README.md) y del [2º Parcial](../Segundo%20Parcial/README.md). Volver al [inicio](../README.md).
