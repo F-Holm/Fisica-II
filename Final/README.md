@@ -17,5 +17,6 @@ Cada ejercicio tiene un botón **Solución** y, adentro, un botón **Solución p
 | [Final](2025-12-11-final.md) | 11/12/2025 | Calorimetría, esfera hueca metálica con carga central (E y V), circuito con tres pilas y un capacitor, fuerza magnética sobre una carga, espira en un campo que decae, espira que se aleja de un hilo | ✅ Impresa, sin firma (dos detalles mal en 4 y 5) |
 | [Final](2025-12-04-final.md) | 04/12/2025 | Pared con conducción y convección, capacitor esférico con dieléctrico, circuito con capacitores en estacionario, flujo en un toroide rectangular, barra sobre rieles, carga de un RC | ✅ Impresa, sin firma (coincide) |
 | [Final](2025-07-30-final.md) | 30/07/2025 | Ciclo isocora-isoterma-isobara en PV, VT y PT, dos planos cargados, dos capacitores con llave, campo dentro de un conductor, espira que entra en un campo | ✅ Impresa, sin firma (coincide) |
+| [Final](2025-07-16-final.md) | 16/07/2025 | Conducción en una esfera hueca, ciclo en el plano V-T, carga en un cascarón dieléctrico, circuito con capacitores en estacionario, carga en un campo magnético, espira entre dos cables, RLC en resonancia | ❌ |
 
 Ver también los exámenes del [1er Parcial](../Primer%20Parcial/README.md) y del [2º Parcial](../Segundo%20Parcial/README.md). Volver al [inicio](../README.md).
