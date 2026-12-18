@@ -58,5 +58,6 @@ Cada ejercicio tiene un botón **Solución** y, adentro, un botón **Solución p
 | [Final](2019-09-24-final.md) | 24/09/2019 | Ciclo de Carnot y pared con vacío, flujo por Gauss, arco con carga variable, circuito estacionario con tres capacitores, verdadero o falso de inducción y alterna | ✅ Impresa, sin firma (coincide) |
 | [Final](2019-05-24-final.md) | 24/05/2019 | Energía interna entre dos estados, esfera y cascarón con dieléctrico y pila, balance de potencias, espira entre dos alambres, RLC serie y resonancia | ✅ Impresa, sin firma (coincide) |
 | [Final](2019-02-28-final.md) | 28/02/2019 | Vapor que se condensa por conducción, semicircunferencia con cargas opuestas, circuito con cuatro ramas y capacitor, flujo en una pirámide, verdadero o falso | ❌ |
+| [Final](2019-02-21-final.md) | 21/02/2019 | Ciclo con isoterma, isocora y adiabática, convección y radiación entre paredes, circuito con puesta a tierra, fuerza sobre un tramo quebrado, inductancia de un toroide, fem en una bobina, RLC con inductancia variable | ✅ Impresa, sin firma (coincide) |
 
 Ver también los exámenes del [1er Parcial](../Primer%20Parcial/README.md) y del [2º Parcial](../Segundo%20Parcial/README.md). Volver al [inicio](../README.md).
