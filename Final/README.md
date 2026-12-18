@@ -88,5 +88,6 @@ Cada ejercicio tiene un botón **Solución** y, adentro, un botón **Solución p
 | [Final](2016-07-13-final.md) | 13/07/2016 | Tabiques en serie y paralelo, cuatro cargas en un cuadrado, circuito en continua y en alterna, bobina con un alambre en su eje, barra que cae con rozamiento | ❌ |
 | [Final](2016-05-26-final.md) | 26/05/2016 | Pared de horno y frigorífica de Carnot, ciclo con opciones, barra de cobre y esfera a tierra, alambre con un rulo, dos alambres cruzados, RLC por mediciones | ❌ |
 | [Final](2016-02-25-final.md) | 25/02/2016 | Gas a volumen y a presión constante, alambre semicircular con densidad variable, reparto de carga entre capacitores, partícula que cruza una región con campo, bobina que se invierte, RLC serie | ✅ Impresa, sin firma (error en 1a) |
+| [Final](2016-02-18-final.md) | 18/02/2016 | Tabique de dos capas, ciclo con isoterma auxiliar, capacitor con medio dieléctrico, barra que sube por un plano inclinado, espira en B(t), RLC por encima de la resonancia | ❌ |
 
 Ver también los exámenes del [1er Parcial](../Primer%20Parcial/README.md) y del [2º Parcial](../Segundo%20Parcial/README.md). Volver al [inicio](../README.md).
