@@ -73,5 +73,6 @@ Cada ejercicio tiene un botón **Solución** y, adentro, un botón **Solución p
 | [Final](2017-12-19-final.md) | 19/12/2017 | Ciclo de Carnot, cuatro capacitores con dos llaves, dos anillos cargados con cambio de dieléctrico, barra que cae con rozamiento en un campo, bobina con un alambre en su eje | ✅ Impresa, sin firma (coincide) |
 | [Final](2017-12-12-final.md) | 12/12/2017 | Ciclo en el plano P-T, dos alambres cargados, capacitores con dieléctrico y carga de polarización, fuerza sobre un protón, varilla acodada en movimiento, lámpara con capacitor | ✅ Impresa, sin firma (redondeo en 1a) |
 | [Final](2017-12-05-final.md) | 05/12/2017 | Evolución recta en P-V, motor real contra Carnot, circuito con instrumentos ideales, fuerza sobre un cuarto de circunferencia, verdadero o falso de inducción, RL y resonancia con llave | ✅ Impresa, sin firma (coincide) |
+| [Final](2017-09-26-final.md) | 26/09/2017 | Compresión recta en P-V, fuerza de una carga sobre un alambre, dos capacitores en serie, electrón en un campo magnético, bobina que gira, bobina real en alterna, flujo de un cable sobre una espira | ❌ |
 
 Ver también los exámenes del [1er Parcial](../Primer%20Parcial/README.md) y del [2º Parcial](../Segundo%20Parcial/README.md). Volver al [inicio](../README.md).
