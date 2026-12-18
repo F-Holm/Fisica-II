@@ -79,5 +79,6 @@ Cada ejercicio tiene un botón **Solución** y, adentro, un botón **Solución p
 | [Final](2017-05-26-final.md) | 26/05/2017 | Isocora más isobara, dos esferas conductoras que se conectan, carga en equilibrio con un alambre cargado, circuito con tres pilas, barra sobre rieles en ángulo, capacidad para un desfasaje | ✅ Impresa, sin firma (error en 4a) |
 | [Final](2017-02-23-final.md) | 23/02/2017 | Ciclo con adiabática contra isoterma, trabajo entre dos cargas con opciones, circuito con interruptor y capacitores, carga que circula al girar una espira, factor de potencia y diagrama de impedancia | ❌ |
 | [Final](2017-02-16-final.md) | 16/02/2017 | Calorimetría con hielo y vapor, dos máquinas térmicas con opciones, carga en equilibrio entre dos planos, anillo cargado que gira en un campo, RLC con diagrama fasorial | ❌ |
+| [Final](2017-02-09-final.md) | 09/02/2017 | Rendimiento de un ciclo, barra cargada y carga puntual, dieléctricos en paralelo con carga constante, carga que cae sobre un alambre, espira entre dos cables con flujo nulo | ✅ Parcial, impresa (coincide) |
 
 Ver también los exámenes del [1er Parcial](../Primer%20Parcial/README.md) y del [2º Parcial](../Segundo%20Parcial/README.md). Volver al [inicio](../README.md).
