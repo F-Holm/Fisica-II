@@ -43,5 +43,6 @@ Cada ejercicio tiene un botón **Solución** y, adentro, un botón **Solución p
 | [Final](2022-05-26-final.md) | 26/05/2022 | Pared de dos capas, compresión adiabática, puente de Wheatstone, campo en la unión de dos dieléctricos, descarga de un capacitor, fuerza entre conductores, barra que cae en un campo, circuito RL | ✅ Impresa, sin firma |
 | [Final](2022-03-02-final.md) | 02/03/2022 | Expansión libre, campo D de un anillo y una línea, capacitor esférico con dieléctrico, tramo de circuito con capacitor, conductor en dos arcos, fuerza sobre un tramo irregular, barra en campo no uniforme, transitorio RL | ❌ (hay una sin firma, no incluida) |
 | [Final](2022-02-23-final.md) | 23/02/2022 | Barra de tres materiales, energía interna, dos esferas conectadas, capacitor con dieléctrico parcial, circuito con inductor, fuerza sobre un tramo curvo, espira acelerada en un campo, RLC serie | ✅ Impresa, sin firma (error de unidades en 4) |
+| [Final](2022-02-16-final.md) | 16/02/2022 | Cilindro que funde hielo, energía interna de un gas, carga frente a un hilo cargado, capacitor con media lámina dieléctrica, tramo de circuito, transitorio RL, espira en B(t), RLC serie y resonancia | ✅ Impresa, sin firma |
 
 Ver también los exámenes del [1er Parcial](../Primer%20Parcial/README.md) y del [2º Parcial](../Segundo%20Parcial/README.md). Volver al [inicio](../README.md).
