@@ -8,6 +8,7 @@ Cada ejercicio tiene un botón **Solución** y, adentro, un botón **Solución p
 
 | Examen | Fecha | Temas | Resolución que circula |
 |---|---|---|---|
+| [Final](2026-07-15-final.md) | 15/07/2026 | Conducción de calor en un cilindro, potencia en un circuito, esferas concéntricas y tierra, campo de dos semicircunferencias, circuito magnético y autoinducción, barra sobre rieles | ❌ |
 | [Final](2026-05-20-final.md) | 20/05/2026 | Ciclo isoterma-isocora-adiabática (rendimiento), anillo cargado (D y su flujo), circuito con capacitor, flujo en un toroide rectangular, espira en B(t) con autoinducción, bobina en un solenoide, RLC serie | ❌ |
 | [Final](2026-02-25-final.md) | 25/02/2026 | Isoterma + isobara y entropía del Universo, circuito con capacitores en estacionario, RLC serie, esfera con dieléctrico, fuerza hilo-tramo, inductancia mutua solenoide-espira | ✅ Impresa, sin firma (error en 5b) |
 | [Final](2026-02-18-final.md) | 18/02/2026 | Isoterma + isocora y entropía, fuerza entre hilo infinito y carga, esfera con cáscara dieléctrica (V y cargas de polarización), espira circular, descarga de un capacitor y calorimetría, espira en B(t) | ❌ |
