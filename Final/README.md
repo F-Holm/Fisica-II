@@ -8,6 +8,7 @@ Cada ejercicio tiene un botón **Solución** y, adentro, un botón **Solución p
 
 | Examen | Fecha | Temas | Resolución que circula |
 |---|---|---|---|
+| [Final](2026-02-25-final.md) | 25/02/2026 | Isoterma + isobara y entropía del Universo, circuito con capacitores en estacionario, RLC serie, esfera con dieléctrico, fuerza hilo-tramo, inductancia mutua solenoide-espira | ✅ Impresa, sin firma (error en 5b) |
 | [Final](2026-02-18-final.md) | 18/02/2026 | Isoterma + isocora y entropía, fuerza entre hilo infinito y carga, esfera con cáscara dieléctrica (V y cargas de polarización), espira circular, descarga de un capacitor y calorimetría, espira en B(t) | ❌ |
 | [Final](2026-02-11-final.md) | 11/02/2026 | Ciclo de gas ideal y entropía, semianillo con λ(α), esfera con dieléctrico (C y energía), espira en B(x), toroide ferromagnético (H, B, M), disco que gira | ❌ |
 
