@@ -61,5 +61,6 @@ Cada ejercicio tiene un botón **Solución** y, adentro, un botón **Solución p
 | [Final](2019-02-21-final.md) | 21/02/2019 | Ciclo con isoterma, isocora y adiabática, convección y radiación entre paredes, circuito con puesta a tierra, fuerza sobre un tramo quebrado, inductancia de un toroide, fem en una bobina, RLC con inductancia variable | ✅ Impresa, sin firma (coincide) |
 | [Final](2019-02-14-final.md) | 14/02/2019 | Máquina frigorífica imposible, capacitores con polaridades opuestas, circuito con fuente de corriente, descarga RC, potencias en un RL, dos discos conductores giratorios | ✅ Impresa, sin firma (coincide) |
 | [Final](2018-12-18-final.md) | 18/12/2018 | Tres barras térmicas en serie, capacitor con un tercio de dieléctrico, dos semiespiras con cables, espira junto a un hilo con corriente variable, RLC con potencia y desfasaje | ✅ Impresa, sin firma (coincide) |
+| [Final](2018-12-11-final.md) | 11/12/2018 | Ciclo con adiabática e isoterma, anillo con carga λ₀cos φ, barra que cuelga de un resorte en un campo magnético, circuito con dos pilas y dieléctrico, inductancia mutua entre toroide y alambre | ✅ Impresa, sin firma (coincide) |
 
 Ver también los exámenes del [1er Parcial](../Primer%20Parcial/README.md) y del [2º Parcial](../Segundo%20Parcial/README.md). Volver al [inicio](../README.md).
