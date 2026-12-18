@@ -54,5 +54,6 @@ Cada ejercicio tiene un botón **Solución** y, adentro, un botón **Solución p
 | [Final](2020-02-13-final.md) | 13/02/2020 | Gas en un recipiente con tapa móvil, carga dentro de un capacitor con dieléctrico, campo de un conductor con un arco y fuerza magnética, espira dentro de un solenoide, circuito con llaves en continua y en alterna | ❌ |
 | [Final](2019-12-17-final.md) | 17/12/2019 | Motor reversible e irreversible, capacitor al que se le saca medio dieléctrico, campo de dos arcos, espira triangular en B(t), diagrama de impedancia de un RLC | ❌ |
 | [Final](2019-12-10-final.md) | 10/12/2019 | Máquina frigorífica que congela agua, dos anillos cargados, carga entre dos cables paralelos, espira junto a un hilo con corriente variable, frecuencia de un RLC | ✅ Impresa, sin firma (coincide) |
+| [Final](2019-12-03-final.md) | 03/12/2019 | Ciclo con recta, isocora y adiabática, esfera y cascarón con dieléctrico, circuito con cuatro pilas e inductor, fuerza entre un hilo y un tramo perpendicular, bobina en B(t), RLC serie y resonancia | ✅ Impresa, sin firma (error en 2a) |
 
 Ver también los exámenes del [1er Parcial](../Primer%20Parcial/README.md) y del [2º Parcial](../Segundo%20Parcial/README.md). Volver al [inicio](../README.md).
