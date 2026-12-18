@@ -103,6 +103,7 @@ Exámenes finales resueltos, del más reciente al más antiguo.
 | [Final](Final/2024-02-22-final.md) | 22/02/2024 |
 | [Final](Final/2024-02-15-final.md) | 15/02/2024 |
 | [Final](Final/2023-12-13-final.md) | 13/12/2023 |
+| [Final](Final/2023-12-06-final.md) | 06/12/2023 |
 
 ## Cómo usar los ejercicios
 
