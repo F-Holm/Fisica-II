@@ -1,0 +1,13 @@
+# Finales — exámenes resueltos
+
+Exámenes finales de Física II (UTN FRBA), ordenados del más reciente al más antiguo. El final abarca toda la materia: termodinámica, electrostática, electrodinámica, capacitores y dieléctricos, magnetostática (incluido el magnetismo en la materia), inducción y corriente alterna. En [Originales](Originales) están los enunciados escaneados.
+
+Ninguna resolución se tomó por buena sin verificar: los resultados están calculados acá. Cuando hay una resolución que circula (oficial o de alumnos) y no coincide, se aclara en el ejercicio.
+
+Cada ejercicio tiene un botón **Solución** y, adentro, un botón **Solución paso a paso**, con otro **Solución paso a paso desde 0** adentro.
+
+| Examen | Fecha | Temas | Resolución que circula |
+|---|---|---|---|
+| [Final](2026-02-11-final.md) | 11/02/2026 | Ciclo de gas ideal y entropía, semianillo con λ(α), esfera con dieléctrico (C y energía), espira en B(x), toroide ferromagnético (H, B, M), disco que gira | ❌ |
+
+Ver también los exámenes del [1er Parcial](../Primer%20Parcial/README.md) y del [2º Parcial](../Segundo%20Parcial/README.md). Volver al [inicio](../README.md).

@@ -76,6 +76,14 @@ Teoría para el examen: [teoría del 2º Parcial](Segundo%20Parcial/teoria.md). 
 | [2º Parcial (Temas 1 y 2)](Segundo%20Parcial/2026-11-26-2do-parcial.md) | 26/11/2026 |
 | [1er Recuperatorio del 2º Parcial](Segundo%20Parcial/2026-12-10-1er-recuperatorio-2do-parcial.md) | 10/12/2026 |
 
+### [Finales](Final/README.md)
+
+Exámenes finales resueltos, del más reciente al más antiguo.
+
+| Examen | Fecha |
+|---|---|
+| [Final](Final/2026-02-11-final.md) | 11/02/2026 |
+
 ## Cómo usar los ejercicios
 
 Cada ejercicio tiene un botón **Solución** que muestra la respuesta. Adentro aparece otro botón, **Solución paso a paso**, con el desarrollo completo: primero se obtiene la fórmula en forma simbólica y al final se reemplazan los números. Así se puede intentar resolverlo antes de mirar.
