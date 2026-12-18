@@ -30,5 +30,6 @@ Cada ejercicio tiene un botón **Solución** y, adentro, un botón **Solución p
 | [Final](2024-02-15-final.md) | 15/02/2024 | Máquina de Carnot, placa conductora en un campo, circuito con capacitor, fuerza sobre un circuito cerrado, espira que entra acelerada, carga al girar una espira, RLC serie | ✅ Impresa, sin firma (coincide) |
 | [Final](2023-12-13-final.md) | 13/12/2023 | Espesor de un aislante cilíndrico, energía interna por dos caminos, circuito con capacitor, capacitores con llave, dos conductores paralelos, barra sobre rieles, RLC serie (fecha inferida) | ❌ |
 | [Final](2023-12-06-final.md) | 06/12/2023 | Cámara frigorífica, barra que funde hielo, puente con capacitor, carga cerca de un hilo, energía disipada en un resistor, espira que gira, RLC serie | ❌ |
+| [Final](2023-07-27-final.md) | 27/07/2023 | Cañería con convección y conducción, ciclo en el plano T-V, circuito con dos capacitores, esferas concéntricas con llave, hilo con bucle, descarga de un capacitor, barra que cae, circuito RL | ❌ |
 
 Ver también los exámenes del [1er Parcial](../Primer%20Parcial/README.md) y del [2º Parcial](../Segundo%20Parcial/README.md). Volver al [inicio](../README.md).
