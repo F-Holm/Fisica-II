@@ -52,5 +52,6 @@ Cada ejercicio tiene un botón **Solución** y, adentro, un botón **Solución p
 | [Final](2020-12-14-final.md) | 14/12/2020 | Polarización en dos dieléctricos, capacitores con polaridad opuesta, circuito con un inductor, flujo magnético en un cono, energía cinética en un campo magnético, espira que se aleja de un hilo, descarga de un capacitor, RLC con llave y resonancia, aislante en una cámara frigorífica, motor de Carnot | ✅ Respuestas oficiales (aula virtual) |
 | [Final](2020-02-20-final.md) | 20/02/2020 | Ciclo con recta, isocora y adiabática, flujo eléctrico en un cubo, capacitor con dos dieléctricos, fuerza entre conductores oblicuos, barra en movimiento, RLC en resonancia | ✅ Manuscrita, sin firma (coincide; no incluida) |
 | [Final](2020-02-13-final.md) | 13/02/2020 | Gas en un recipiente con tapa móvil, carga dentro de un capacitor con dieléctrico, campo de un conductor con un arco y fuerza magnética, espira dentro de un solenoide, circuito con llaves en continua y en alterna | ❌ |
+| [Final](2019-12-17-final.md) | 17/12/2019 | Motor reversible e irreversible, capacitor al que se le saca medio dieléctrico, campo de dos arcos, espira triangular en B(t), diagrama de impedancia de un RLC | ❌ |
 
 Ver también los exámenes del [1er Parcial](../Primer%20Parcial/README.md) y del [2º Parcial](../Segundo%20Parcial/README.md). Volver al [inicio](../README.md).
