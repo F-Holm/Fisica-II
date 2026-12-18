@@ -152,6 +152,7 @@ Exámenes finales resueltos, del más reciente al más antiguo.
 | [Final](Final/2017-07-12-final.md) | 12/07/2017 |
 | [Final](Final/2017-05-26-final.md) | 26/05/2017 |
 | [Final](Final/2017-02-23-final.md) | 23/02/2017 |
+| [Final](Final/2017-02-16-final.md) | 16/02/2017 |
 
 ## Cómo usar los ejercicios
 
