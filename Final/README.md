@@ -77,5 +77,6 @@ Cada ejercicio tiene un botón **Solución** y, adentro, un botón **Solución p
 | [Final](2017-07-26-final.md) | 26/07/2017 | Fusión de hielo por conducción y máquina frigorífica, isobara, baterías con resistencia interna y RLC, conductor inclinado en movimiento, flujo del vector desplazamiento, hilo de cobre y aluminio | ✅ Impresa, sin firma (coincide) |
 | [Final](2017-07-12-final.md) | 12/07/2017 | Flujo de un hilo en un cilindro y dieléctrico con la pila conectada, máquina térmica contra reversible, RLC capacitivo y resonancia, espira en B(t) con carga y energía, circuito con puesta a tierra | ✅ Sin firma (coincide) |
 | [Final](2017-05-26-final.md) | 26/05/2017 | Isocora más isobara, dos esferas conductoras que se conectan, carga en equilibrio con un alambre cargado, circuito con tres pilas, barra sobre rieles en ángulo, capacidad para un desfasaje | ✅ Impresa, sin firma (error en 4a) |
+| [Final](2017-02-23-final.md) | 23/02/2017 | Ciclo con adiabática contra isoterma, trabajo entre dos cargas con opciones, circuito con interruptor y capacitores, carga que circula al girar una espira, factor de potencia y diagrama de impedancia | ❌ |
 
 Ver también los exámenes del [1er Parcial](../Primer%20Parcial/README.md) y del [2º Parcial](../Segundo%20Parcial/README.md). Volver al [inicio](../README.md).
