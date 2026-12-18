@@ -33,5 +33,6 @@ Cada ejercicio tiene un botón **Solución** y, adentro, un botón **Solución p
 | [Final](2023-07-27-final.md) | 27/07/2023 | Cañería con convección y conducción, ciclo en el plano T-V, circuito con dos capacitores, esferas concéntricas con llave, hilo con bucle, descarga de un capacitor, barra que cae, circuito RL | ❌ |
 | [Final](2023-03-01-final.md) | 01/03/2023 | Varilla de cobre y acero, potencial de un semianillo, capacitores con carga inicial, circuito con tres pilas y capacitor, carga en un campo magnético, cable por un toroide, RLC serie | ❌ |
 | [Final](2023-02-22-final.md) | 22/02/2023 | Calorimetría, ciclo en el plano V-T, carga en un cascarón dieléctrico, circuito con capacitores, carga en un campo magnético, espira entre dos cables, RLC en fase | ❌ |
+| [Final](2023-02-15-final.md) | 15/02/2023 | Conducción en una esfera hueca, evolución lineal de un gas, anillo y línea cargados, circuito con tres pilas, campo en el eje de una espira, inductancia mutua hilo-espira, RLC serie | ✅ Manuscrita, de un alumno (errores en 3b y 6) |
 
 Ver también los exámenes del [1er Parcial](../Primer%20Parcial/README.md) y del [2º Parcial](../Segundo%20Parcial/README.md). Volver al [inicio](../README.md).
