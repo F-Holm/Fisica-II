@@ -82,5 +82,6 @@ Cada ejercicio tiene un botón **Solución** y, adentro, un botón **Solución p
 | [Final](2017-02-09-final.md) | 09/02/2017 | Rendimiento de un ciclo, barra cargada y carga puntual, dieléctricos en paralelo con carga constante, carga que cae sobre un alambre, espira entre dos cables con flujo nulo | ✅ Parcial, impresa (coincide) |
 | [Final](2016-12-20-final.md) | 20/12/2016 | Isoterma y conducción con formación de hielo, tres cargas en un triángulo, afirmaciones sobre toda la materia, semiespira que anula un campo, RLC con inductancia variable | ❌ |
 | [Final](2016-12-13-final.md) | 13/12/2016 | Varillas en serie, dos alambres perpendiculares con opciones, circuito con calorimetría y capacitor, espira que avanza y gira, RLC al doble de la resonancia | ❌ |
+| [Final](2016-12-06-final.md) | 06/12/2016 | Ciclo en el plano P-T, capacitores en serie con dieléctrico, carga en equilibrio con un alambre, RLC capacitivo con diagrama de tensiones, espira que atraviesa una región con campo | ✅ Sin firma (coincide) |
 
 Ver también los exámenes del [1er Parcial](../Primer%20Parcial/README.md) y del [2º Parcial](../Segundo%20Parcial/README.md). Volver al [inicio](../README.md).
