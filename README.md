@@ -94,6 +94,7 @@ Exámenes finales resueltos, del más reciente al más antiguo.
 | [Final](Final/2025-07-16-final.md) | 16/07/2025 |
 | [Final](Final/2025-05-20-final.md) | 20/05/2025 |
 | [Final](Final/2025-02-12-final.md) | 12/02/2025 |
+| [Final](Final/2024-12-18-final.md) | 18/12/2024 |
 
 ## Cómo usar los ejercicios
 
