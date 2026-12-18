@@ -27,5 +27,6 @@ Cada ejercicio tiene un botón **Solución** y, adentro, un botón **Solución p
 | [Final](2024-07-25-final.md) | 25/07/2024 | Pared de dos capas, esfera recubierta de dieléctrico, tramo de circuito con una fuente, campo de dos cuartos de circunferencia, fem con autoinducción, RLC en resonancia | ✅ Impresa, incompleta (error en 3) |
 | [Final](2024-02-29-final.md) | 29/02/2024 | Isoterma e isobara, potencia de una heladera, barra y carga puntual, circuito con dos pilas, campo de un circuito con arco, barra oblicua en un campo, RLC serie | ✅ Impresa, sin firma (coincide) |
 | [Final](2024-02-22-final.md) | 22/02/2024 | Calorimetría con vapor, trabajo en un ciclo, plano cargado y carga puntual, circuito con capacitor, carga entre dos cables, bobina que gira en un solenoide, barra que rota, RLC | ❌ |
+| [Final](2024-02-15-final.md) | 15/02/2024 | Máquina de Carnot, placa conductora en un campo, circuito con capacitor, fuerza sobre un circuito cerrado, espira que entra acelerada, carga al girar una espira, RLC serie | ✅ Impresa, sin firma (coincide) |
 
 Ver también los exámenes del [1er Parcial](../Primer%20Parcial/README.md) y del [2º Parcial](../Segundo%20Parcial/README.md). Volver al [inicio](../README.md).
