@@ -111,6 +111,7 @@ Exámenes finales resueltos, del más reciente al más antiguo.
 | [Final](Final/2022-12-20-final.md) | 20/12/2022 |
 | [Final](Final/2022-12-13-final.md) | 13/12/2022 |
 | [Final](Final/2022-12-06-final.md) | 06/12/2022 |
+| [Final](Final/2022-09-06-final.md) | 06/09/2022 |
 
 ## Cómo usar los ejercicios
 

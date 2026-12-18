@@ -37,5 +37,6 @@ Cada ejercicio tiene un botón **Solución** y, adentro, un botón **Solución p
 | [Final](2022-12-20-final.md) | 20/12/2022 | Barra frente a una cavidad (conducción y radiación), motor reversible e irreversible, capacitor con dos dieléctricos, dipolo, flujo en un toroide, hilo y espira con autoinducción, RLC en resonancia | ✅ Impresa, sin firma (errores en 6) |
 | [Final](2022-12-13-final.md) | 13/12/2022 | Barra de dos materiales, máquina imposible, hilo con dieléctrico cilíndrico, circuito con capacitores, campo de una espira en dos planos, inductancia mutua hilo-espira, RLC con fasores | ✅ Impresa, sin firma (coincide) |
 | [Final](2022-12-06-final.md) | 06/12/2022 | Pared de dos capas, energía interna, esfera con dieléctrico, circuito con resistencias internas, campo de varios conductores, inductancia mutua solenoide-bobina, RLC serie | ✅ Impresa, sin firma (un ángulo mal en 7b) |
+| [Final](2022-09-06-final.md) | 06/09/2022 | Ciclo isoterma-adiabática-isocora, rendimiento respecto de Carnot, flujo eléctrico, potencial de dos cargas, solenoide ideal, espira de radio variable, fem de autoinducción, RLC serie | ✅ Oficial (coincide) |
 
 Ver también los exámenes del [1er Parcial](../Primer%20Parcial/README.md) y del [2º Parcial](../Segundo%20Parcial/README.md). Volver al [inicio](../README.md).
