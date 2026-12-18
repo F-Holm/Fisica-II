@@ -64,5 +64,6 @@ Cada ejercicio tiene un botón **Solución** y, adentro, un botón **Solución p
 | [Final](2018-12-11-final.md) | 11/12/2018 | Ciclo con adiabática e isoterma, anillo con carga λ₀cos φ, barra que cuelga de un resorte en un campo magnético, circuito con dos pilas y dieléctrico, inductancia mutua entre toroide y alambre | ✅ Impresa, sin firma (coincide) |
 | [Final](2018-12-04-final.md) | 04/12/2018 | Compresión adiabática, frontera entre dos dieléctricos, carga y descarga de un capacitor, inductancia mutua entre solenoide y bobina, barra sobre rieles, RLC con potencia y resonancia | ✅ Impresa, sin firma (coincide) |
 | [Final](2018-07-18-final.md) | 18/07/2018 | Isoterma y adiabática con opciones, esferas concéntricas con opciones, campo de un arco, diagrama fasorial y resonancia, barra sobre un plano inclinado con resorte | ✅ Impresa, sin firma (coincide) |
+| [Final](2018-06-08-final.md) | 08/06/2018 | Varilla entre dos resistores, mezcla de agua, hielo y vapor, fuerza sobre una carga cerca de una espira, potencial y trabajo, reactancia y resonancia | ✅ Impresa, sin firma (coincide) |
 
 Ver también los exámenes del [1er Parcial](../Primer%20Parcial/README.md) y del [2º Parcial](../Segundo%20Parcial/README.md). Volver al [inicio](../README.md).
