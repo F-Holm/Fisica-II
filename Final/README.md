@@ -24,5 +24,6 @@ Cada ejercicio tiene un botón **Solución** y, adentro, un botón **Solución p
 | [Final](2024-12-11-final.md) | 11/12/2024 | Gases separados por un tabique móvil, esferas concéntricas con una pila, capacitores con polaridad invertida, fuerza sobre una espira, barra sobre rieles, espira junto a un hilo | ✅ Impresa, sin firma (coincide) |
 | [Final](2024-12-04-final.md) | 04/12/2024 | Cañería aislada, energía interna a presión constante, circuito con capacitor o inductor, partícula en un campo magnético, disco de Faraday, RLC serie | ❌ |
 | [Final](2024-10-10-final.md) | 10/10/2024 | Conducción en una esfera hueca, ciclo en PV, VT y PT, dos capacitores con llave, campo en un conductor hueco, espira junto a un hilo con alterna, tramo RL | ❌ |
+| [Final](2024-07-25-final.md) | 25/07/2024 | Pared de dos capas, esfera recubierta de dieléctrico, tramo de circuito con una fuente, campo de dos cuartos de circunferencia, fem con autoinducción, RLC en resonancia | ✅ Impresa, incompleta (error en 3) |
 
 Ver también los exámenes del [1er Parcial](../Primer%20Parcial/README.md) y del [2º Parcial](../Segundo%20Parcial/README.md). Volver al [inicio](../README.md).
