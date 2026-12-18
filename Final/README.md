@@ -15,5 +15,6 @@ Cada ejercicio tiene un botón **Solución** y, adentro, un botón **Solución p
 | [Final](2026-02-11-final.md) | 11/02/2026 | Ciclo de gas ideal y entropía, semianillo con λ(α), esfera con dieléctrico (C y energía), espira en B(x), toroide ferromagnético (H, B, M), disco que gira | ❌ |
 | [Final](2025-12-18-final.md) | 18/12/2025 | Expansión libre y entropía, tres capacitores con carga inicial, circuito con dos pilas, magnetización de un toroide, dos bobinados con transitorio RL, RLC serie | ✅ Impresa, sin firma (coincide) |
 | [Final](2025-12-11-final.md) | 11/12/2025 | Calorimetría, esfera hueca metálica con carga central (E y V), circuito con tres pilas y un capacitor, fuerza magnética sobre una carga, espira en un campo que decae, espira que se aleja de un hilo | ✅ Impresa, sin firma (dos detalles mal en 4 y 5) |
+| [Final](2025-12-04-final.md) | 04/12/2025 | Pared con conducción y convección, capacitor esférico con dieléctrico, circuito con capacitores en estacionario, flujo en un toroide rectangular, barra sobre rieles, carga de un RC | ✅ Impresa, sin firma (coincide) |
 
 Ver también los exámenes del [1er Parcial](../Primer%20Parcial/README.md) y del [2º Parcial](../Segundo%20Parcial/README.md). Volver al [inicio](../README.md).
