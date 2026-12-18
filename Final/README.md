@@ -22,5 +22,6 @@ Cada ejercicio tiene un botón **Solución** y, adentro, un botón **Solución p
 | [Final](2025-02-12-final.md) | 12/02/2025 | Máquina reversible, adiabáticas de dos gases, dos planos cargados (E y V), cable coaxial, espira junto a un hilo (fem y mutua), RLC en resonancia | ❌ |
 | [Final](2024-12-18-final.md) | 18/12/2024 | Ciclo como refrigerador, esfera dieléctrica cargada (D, E y P), circuito con resistencia incógnita, flujo de dos hilos, espira que entra en un campo, RLC en resonancia | ✅ Impresa, sin firma (coincide; una fórmula mal escrita en 2) |
 | [Final](2024-12-11-final.md) | 11/12/2024 | Gases separados por un tabique móvil, esferas concéntricas con una pila, capacitores con polaridad invertida, fuerza sobre una espira, barra sobre rieles, espira junto a un hilo | ✅ Impresa, sin firma (coincide) |
+| [Final](2024-12-04-final.md) | 04/12/2024 | Cañería aislada, energía interna a presión constante, circuito con capacitor o inductor, partícula en un campo magnético, disco de Faraday, RLC serie | ❌ |
 
 Ver también los exámenes del [1er Parcial](../Primer%20Parcial/README.md) y del [2º Parcial](../Segundo%20Parcial/README.md). Volver al [inicio](../README.md).
