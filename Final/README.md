@@ -8,6 +8,7 @@ Cada ejercicio tiene un botón **Solución** y, adentro, un botón **Solución p
 
 | Examen | Fecha | Temas | Resolución que circula |
 |---|---|---|---|
+| [Final](2026-02-18-final.md) | 18/02/2026 | Isoterma + isocora y entropía, fuerza entre hilo infinito y carga, esfera con cáscara dieléctrica (V y cargas de polarización), espira circular, descarga de un capacitor y calorimetría, espira en B(t) | ❌ |
 | [Final](2026-02-11-final.md) | 11/02/2026 | Ciclo de gas ideal y entropía, semianillo con λ(α), esfera con dieléctrico (C y energía), espira en B(x), toroide ferromagnético (H, B, M), disco que gira | ❌ |
 
 Ver también los exámenes del [1er Parcial](../Primer%20Parcial/README.md) y del [2º Parcial](../Segundo%20Parcial/README.md). Volver al [inicio](../README.md).
