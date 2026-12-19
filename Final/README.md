@@ -144,6 +144,7 @@ Cada ejercicio tiene un botón **Solución** y, adentro, un botón **Solución p
 | [Final](2010-05-27-final.md) | 27/05/2010 | Calorímetro con hielo y agua, circuito con instrumentos y capacitor, capacitor con dieléctrico y fuente conectada, campo de un hilo doblado y fuerza sobre un protón, RLC serie | ❌ |
 | [Final](2010-03-04-final.md) | 04/03/2010 | Calorímetro con hielo, capacitor aislado con media capa de dieléctrico, circuito con dos fuentes y un cortocircuito, campo dentro de un cable con otro al lado, energías al conectar un RL, red de difracción | ❌ |
 | [Final](2010-02-25-final.md) | 25/02/2010 | Ciclo de tres tramos, esferas conductoras con dieléctrico, reparto de carga entre capacitores, varilla con fuente en un campo magnético, RC serie en alterna, experiencia de Young | ❌ |
+| [Final](2010-02-18-final.md) | 18/02/2010 | Ciclo rectangular, trabajo para reunir tres cargas, circuito con capacitor, campo de un cable coaxial, fem en una varilla entre dos cables, difracción por una ranura | ❌ |
 | [Final](2010-02-11-final.md) | 11/02/2010 | Pared con conducción y convección, posición de fuerza nula entre dos cargas, capacidad de un cable coaxial, campo de un hilo doblado en semicircunferencia, inductancia propia y mutua de un solenoide, difracción por una rendija | ❌ |
 
 Ver también los exámenes del [1er Parcial](../Primer%20Parcial/README.md) y del [2º Parcial](../Segundo%20Parcial/README.md). Volver al [inicio](../README.md).
