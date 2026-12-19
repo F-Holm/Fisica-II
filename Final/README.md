@@ -116,5 +116,6 @@ Cada ejercicio tiene un botón **Solución** y, adentro, un botón **Solución p
 | [Final](2013-07-31-final.md) | 31/07/2013 | Ciclo con una adiabática, doble ranura, circuito de resistencias con capacitor, campo de dos conductores, RC en alterna | ❌ |
 | [Final](2013-05-22-final.md) | 22/05/2013 | Ciclo con una isoterma, Young con máximo ausente, circuito de tres fuentes con capacitor, hilo y carga puntual, barra que gira en un campo | ❌ |
 | [Final](2013-02-28-final.md) | 28/02/2013 | Densidad de carga de un plano a partir del trabajo, ciclo frigorífico con una recta, espira que sale de un campo, RLC a partir de la resonancia, Young | ❌ |
+| [Final](2013-02-21-final.md) | 21/02/2013 | Calor específico de un sólido, diferencia de potencial de un hilo, circuito con dos baterías y capacitor, espira alrededor de un solenoide, red de difracción | ✅ Respuestas a mano, sin firma |
 
 Ver también los exámenes del [1er Parcial](../Primer%20Parcial/README.md) y del [2º Parcial](../Segundo%20Parcial/README.md). Volver al [inicio](../README.md).
