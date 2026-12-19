@@ -132,6 +132,7 @@ Cada ejercicio tiene un botón **Solución** y, adentro, un botón **Solución p
 | [Final](2011-03-03-final.md) | 03/03/2011 | Varilla cargada sobre su eje, circuito con tres pilas, fuerza dentro de un solenoide, RLC en resonancia, evolución con presión proporcional a la temperatura | ❌ |
 | [Final](2011-02-24-final.md) | 24/02/2011 | Isoterma e isocora, trabajo en el campo de dos cargas, RC en alterna, varilla sobre rieles, difracción de una ranura | ❌ |
 | [Final](2011-02-17-final.md) | 17/02/2011 | RLC completo, Young con esquema, circuito de tres fuentes y capacitor, inducción mutua entre un alambre y una espira, redistribución de carga | ❌ |
+| [Final](2010-12-16-final.md) | 16/12/2010 | Trabajo sobre el eje de un anillo cargado, fuerza magnética sobre una semicircunferencia, solenoide real en alterna, ciclo con tramo irreversible, conducción en una cañería | ❌ |
 | [Final](2010-07-20-final.md) | 20/07/2010 | Primer principio en un ciclo de tres tramos, interferencia con tres rendijas, trabajo en el campo de un plano y una carga, capacitores en régimen estacionario, fem en una bobina dentro de un solenoide | ❌ |
 
 Ver también los exámenes del [1er Parcial](../Primer%20Parcial/README.md) y del [2º Parcial](../Segundo%20Parcial/README.md). Volver al [inicio](../README.md).
