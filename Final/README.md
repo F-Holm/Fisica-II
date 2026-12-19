@@ -114,5 +114,6 @@ Cada ejercicio tiene un botón **Solución** y, adentro, un botón **Solución p
 | [Final](2013-09-26-final.md) | 26/09/2013 | Potencial de un anillo y una carga, aislación de una pared, RLC por potencia y resonancia, conexión de capacitores con dieléctrico, espira giratoria | ❌ |
 | [Final](2013-08-07-final.md) | 07/08/2013 | Compresión adiabática y enfriamiento, red de difracción, campo y trabajo de un alambre cargado, selector de velocidades, RLC por potencia y desfasaje | ❌ |
 | [Final](2013-07-31-final.md) | 31/07/2013 | Ciclo con una adiabática, doble ranura, circuito de resistencias con capacitor, campo de dos conductores, RC en alterna | ❌ |
+| [Final](2013-05-22-final.md) | 22/05/2013 | Ciclo con una isoterma, Young con máximo ausente, circuito de tres fuentes con capacitor, hilo y carga puntual, barra que gira en un campo | ❌ |
 
 Ver también los exámenes del [1er Parcial](../Primer%20Parcial/README.md) y del [2º Parcial](../Segundo%20Parcial/README.md). Volver al [inicio](../README.md).
