@@ -139,5 +139,6 @@ Cada ejercicio tiene un botón **Solución** y, adentro, un botón **Solución p
 | [Final](2010-08-04-final.md) | 04/08/2010 | Isobárica y adiabática de un gas ideal, campo de una semicircunferencia con cargas opuestas, circuito con dos fuentes y capacitor, autoinductancia de un toroide, experiencia de Young | ❌ |
 | [Final](2010-07-20-final.md) | 20/07/2010 | Primer principio en un ciclo de tres tramos, interferencia con tres rendijas, trabajo en el campo de un plano y una carga, capacitores en régimen estacionario, fem en una bobina dentro de un solenoide | ❌ |
 | [Final](2010-05-27-final.md) | 27/05/2010 | Calorímetro con hielo y agua, circuito con instrumentos y capacitor, capacitor con dieléctrico y fuente conectada, campo de un hilo doblado y fuerza sobre un protón, RLC serie | ❌ |
+| [Final](2010-02-25-final.md) | 25/02/2010 | Ciclo de tres tramos, esferas conductoras con dieléctrico, reparto de carga entre capacitores, varilla con fuente en un campo magnético, RC serie en alterna, experiencia de Young | ❌ |
 
 Ver también los exámenes del [1er Parcial](../Primer%20Parcial/README.md) y del [2º Parcial](../Segundo%20Parcial/README.md). Volver al [inicio](../README.md).
