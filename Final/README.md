@@ -91,5 +91,6 @@ Cada ejercicio tiene un botón **Solución** y, adentro, un botón **Solución p
 | [Final](2016-02-18-final.md) | 18/02/2016 | Tabique de dos capas, ciclo con isoterma auxiliar, capacitor con medio dieléctrico, barra que sube por un plano inclinado, espira en B(t), RLC por encima de la resonancia | ❌ |
 | [Final](2016-02-11-final.md) | 11/02/2016 | Ciclo rectangular con isoterma auxiliar, hilo semicircular con carga coseno, circuito con tres pilas y capacitores, selector de velocidades, carga entre dos cables, RLC con capacitor variable | ❌ |
 | [Final](2015-12-22-final.md) | 22/12/2015 | Motor reversible y frigorífica con cambios de estado, carga colgada entre dos planos, capacitor con media separación de dieléctrico, espira sobre plataforma que gira, espiras y alambre con campo nulo, corrección del factor de potencia | ❌ |
+| [Final](2015-12-15-final.md) | 15/12/2015 | Máquina reversible y potencia de una frigorífica, alambre y dos cargas en equilibrio, circuito de mallas con capacitores, fasores por debajo de la resonancia, varilla con velocidad y aceleración | ✅ Impresa, sin firma (error en 4c) |
 
 Ver también los exámenes del [1er Parcial](../Primer%20Parcial/README.md) y del [2º Parcial](../Segundo%20Parcial/README.md). Volver al [inicio](../README.md).
