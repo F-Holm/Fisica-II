@@ -107,5 +107,6 @@ Cada ejercicio tiene un botón **Solución** y, adentro, un botón **Solución p
 | [Final](2014-07-16-final.md) | 16/07/2014 | Flujo en un cubo con campo variable, tres cargas alineadas, pared de dos capas y frigorífica, fuerza de un alambre sobre una bobina, lámpara con inductancia en serie, Young | ✅ Impresa (error en 4a) |
 | [Final](2014-05-27-final.md) | 27/05/2014 | Isoterma y proceso lineal, campo y trabajo de un hilo, bobina dentro de un solenoide, RL que pasa a resonancia, Young con máximo ausente | ❌ |
 | [Final](2014-02-27-final.md) | 27/02/2014 | Máquina de Carnot, circuito con capacitores e instrumentos, pista con un arco de 135°, varilla que alimenta una bobina, RL por potencia | ❌ |
+| [Final](2014-02-20-final.md) | 20/02/2014 | Pared de un horno, carga que anula un campo, circuito de mallas con capacitor, barra que se mueve paralela a un alambre, corrección del factor de potencia | ❌ |
 
 Ver también los exámenes del [1er Parcial](../Primer%20Parcial/README.md) y del [2º Parcial](../Segundo%20Parcial/README.md). Volver al [inicio](../README.md).
