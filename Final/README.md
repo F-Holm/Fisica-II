@@ -110,5 +110,6 @@ Cada ejercicio tiene un botón **Solución** y, adentro, un botón **Solución p
 | [Final](2014-02-20-final.md) | 20/02/2014 | Pared de un horno, carga que anula un campo, circuito de mallas con capacitor, barra que se mueve paralela a un alambre, corrección del factor de potencia | ❌ |
 | [Final](2014-02-13-final.md) | 13/02/2014 | Isoterma e isocora, capacitor con dos dieléctricos en paralelo, Young, varilla con corriente sobre rieles, RLC con inductancia variable | ❌ |
 | [Final](2013-12-10-final.md) | 10/12/2013 | Campo y potencial de dos cargas, flujo de un alambre en un rectángulo, circuito de tres ramas con capacitor, RLC, gas monoatómico a presión constante | ❌ |
+| [Final](2013-12-03-final.md) | 03/12/2013 | Circuito con dos fuentes y dos capacitores, vapor para calentar cobre, RLC con capacitores en paralelo, carga en campos cruzados, difracción de una ranura | ❌ |
 
 Ver también los exámenes del [1er Parcial](../Primer%20Parcial/README.md) y del [2º Parcial](../Segundo%20Parcial/README.md). Volver al [inicio](../README.md).
