@@ -196,6 +196,7 @@ Exámenes finales resueltos, del más reciente al más antiguo.
 | [Final](Final/2012-07-25-final.md) | 25/07/2012 |
 | [Final](Final/2012-05-24-final.md) | 24/05/2012 |
 | [Final](Final/2012-02-16-final.md) | 16/02/2012 |
+| [Final](Final/2011-12-15-final.md) | 15/12/2011 |
 
 ## Cómo usar los ejercicios
 
