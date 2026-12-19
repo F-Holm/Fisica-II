@@ -124,5 +124,6 @@ Cada ejercicio tiene un botón **Solución** y, adentro, un botón **Solución p
 | [Final](2012-02-16-final.md) | 16/02/2012 | Capacitor esférico con dieléctrico, red de difracción, RLC con capacidad variable, expansión isotérmica irreversible sobre agua y hielo, barra giratoria y momento | ❌ |
 | [Final](2011-12-15-final.md) | 15/12/2011 | Compresión adiabática y enfriamiento, red de difracción, campo y trabajo de un alambre cargado, selector de velocidades, RLC por potencia y desfasaje | ❌ |
 | [Final](2011-12-01-final.md) | 01/12/2011 | Compresión adiabática, capacitor con dos capas, bobina entre dos conductores, campo en el centro de una espira cuadrada, potencia de un RLC | ❌ |
+| [Final](2011-09-22-final.md) | 22/09/2011 | Barras térmicas en serie y en paralelo, gas diatómico a presión constante, Young, circuito con capacitor, cable coaxial | ❌ |
 
 Ver también los exámenes del [1er Parcial](../Primer%20Parcial/README.md) y del [2º Parcial](../Segundo%20Parcial/README.md). Volver al [inicio](../README.md).
