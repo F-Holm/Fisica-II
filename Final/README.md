@@ -109,5 +109,6 @@ Cada ejercicio tiene un botón **Solución** y, adentro, un botón **Solución p
 | [Final](2014-02-27-final.md) | 27/02/2014 | Máquina de Carnot, circuito con capacitores e instrumentos, pista con un arco de 135°, varilla que alimenta una bobina, RL por potencia | ❌ |
 | [Final](2014-02-20-final.md) | 20/02/2014 | Pared de un horno, carga que anula un campo, circuito de mallas con capacitor, barra que se mueve paralela a un alambre, corrección del factor de potencia | ❌ |
 | [Final](2014-02-13-final.md) | 13/02/2014 | Isoterma e isocora, capacitor con dos dieléctricos en paralelo, Young, varilla con corriente sobre rieles, RLC con inductancia variable | ❌ |
+| [Final](2013-12-10-final.md) | 10/12/2013 | Campo y potencial de dos cargas, flujo de un alambre en un rectángulo, circuito de tres ramas con capacitor, RLC, gas monoatómico a presión constante | ❌ |
 
 Ver también los exámenes del [1er Parcial](../Primer%20Parcial/README.md) y del [2º Parcial](../Segundo%20Parcial/README.md). Volver al [inicio](../README.md).
