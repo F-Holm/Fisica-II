@@ -100,5 +100,6 @@ Cada ejercicio tiene un botón **Solución** y, adentro, un botón **Solución p
 | [Final](2015-02-19-final.md) | 19/02/2015 | Ciclo triangular, trabajo entre cargas, circuito con interruptor y capacitor, selector de velocidades, barra acelerada sobre rieles, corrección del factor de potencia | ❌ |
 | [Final](2015-02-12-final.md) | 12/02/2015 | Evolución recta en el plano P-V, hilo y cilindro, puente de Wheatstone, conductor doblado en ángulo recto, conductor inclinado en movimiento, RLC por potencia y desfasaje | ❌ |
 | [Final](2014-12-16-final.md) | 16/12/2014 | Mezcla de agua y hielo, varillas en serie, anillo y alambre cargados, esfera con dieléctrico y cascarón, espira en un campo que decae, carga inducida al girar una bobina, RLC por diagrama de impedancias | ❌ |
+| [Final](2014-12-09-final.md) | 09/12/2014 | Ciclo en el plano P-V, anillo con carga variable, circuito con capacitor y amperímetro, bobina en un campo que crece, barra que cae en un cuadro, RLC por potencia aparente y resonancia | ❌ |
 
 Ver también los exámenes del [1er Parcial](../Primer%20Parcial/README.md) y del [2º Parcial](../Segundo%20Parcial/README.md). Volver al [inicio](../README.md).
