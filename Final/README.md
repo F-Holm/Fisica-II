@@ -95,5 +95,6 @@ Cada ejercicio tiene un botón **Solución** y, adentro, un botón **Solución p
 | [Final](2015-12-01-final.md) | 01/12/2015 | Ciclo con isoterma, hilo con carga de dos signos, anillo de dos materiales, barra que se aleja de un alambre, circuito con llave en alterna | ❌ |
 | [Final](2015-10-01-final.md) | 01/10/2015 | Fusión del hielo, carga con resorte entre placas, cilindro con anillo y carga móvil, circuito con amperímetro, espira en un campo que crece, RLC llevado a resonancia, afirmaciones sobre toda la materia | ❌ |
 | [Final](2015-07-15-final.md) | 15/07/2015 | Dos evoluciones con igual trabajo, equipotenciales en un dieléctrico, afirmaciones sobre toda la materia, dos alambres con campo nulo, RLC en función del tiempo, doble ranura | ❌ |
+| [Final](2015-05-27-final.md) | 27/05/2015 | Gas con presión proporcional a la temperatura, plano cargado, circuito con amperímetro, dos alambres, autoinducción y energía de una bobina, RLC en resonancia y al doble | ❌ |
 
 Ver también los exámenes del [1er Parcial](../Primer%20Parcial/README.md) y del [2º Parcial](../Segundo%20Parcial/README.md). Volver al [inicio](../README.md).
