@@ -126,5 +126,8 @@ Cada ejercicio tiene un botón **Solución** y, adentro, un botón **Solución p
 | [Final](2011-12-01-final.md) | 01/12/2011 | Compresión adiabática, capacitor con dos capas, bobina entre dos conductores, campo en el centro de una espira cuadrada, potencia de un RLC | ❌ |
 | [Final](2011-09-22-final.md) | 22/09/2011 | Barras térmicas en serie y en paralelo, gas diatómico a presión constante, Young, circuito con capacitor, cable coaxial | ❌ |
 | [Final](2011-08-03-final.md) | 03/08/2011 | Péndulo cargado entre placas, barras térmicas en paralelo, circuito con instrumentos, autoinductancia de un toroide, sintonía de un RLC | ❌ |
+| [Final](2011-07-20-final.md) | 20/07/2011 | Expansión isotérmica, esfera dentro de un cascarón, fuerza de un hilo sobre una espira, anillo giratorio, circuito con dos fuentes | ❌ |
+| [Final](2011-05-27-final.md) | 27/05/2011 | Convección y ciclo de Carnot, trabajo para armar un dipolo, Biot-Savart en una espira circular, autoinductancia de un solenoide, RLC por factor de potencia y resonancia | ❌ |
+| [Final](2011-03-10-final.md) | 10/03/2011 | Dieléctrico con y sin batería, puente de resistencias con potencia máxima, fuerza sobre un electrón, bobina real en resonancia, medio ciclo de Carnot | ❌ |
 
 Ver también los exámenes del [1er Parcial](../Primer%20Parcial/README.md) y del [2º Parcial](../Segundo%20Parcial/README.md). Volver al [inicio](../README.md).
