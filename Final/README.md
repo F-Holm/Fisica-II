@@ -112,7 +112,7 @@ Cada ejercicio tiene un botón **Solución** y, adentro, un botón **Solución p
 | [Final](2013-12-10-final.md) | 10/12/2013 | Campo y potencial de dos cargas, flujo de un alambre en un rectángulo, circuito de tres ramas con capacitor, RLC, gas monoatómico a presión constante | ❌ |
 | [Final](2013-12-03-final.md) | 03/12/2013 | Circuito con dos fuentes y dos capacitores, vapor para calentar cobre, RLC con capacitores en paralelo, carga en campos cruzados, difracción de una ranura | ❌ |
 | [Final](2013-09-26-final.md) | 26/09/2013 | Potencial de un anillo y una carga, aislación de una pared, RLC por potencia y resonancia, conexión de capacitores con dieléctrico, espira giratoria | ❌ |
-| [Final](2013-08-07-final.md) | 07/08/2013 | Compresión adiabática y enfriamiento, red de difracción, campo y trabajo de un alambre cargado, selector de velocidades, RLC por potencia y desfasaje | ❌ |
+| [Final](2013-08-07-final.md) | 07/08/2013 | Compresión adiabática y enfriamiento, red de difracción, campo y trabajo de un alambre cargado, selector de velocidades, RLC por potencia y desfasaje | ✅ Impresa, sin firma |
 | [Final](2013-07-31-final.md) | 31/07/2013 | Ciclo con una adiabática, doble ranura, circuito de resistencias con capacitor, campo de dos conductores, RC en alterna | ❌ |
 | [Final](2013-05-22-final.md) | 22/05/2013 | Ciclo con una isoterma, Young con máximo ausente, circuito de tres fuentes con capacitor, hilo y carga puntual, barra que gira en un campo | ❌ |
 | [Final](2013-02-28-final.md) | 28/02/2013 | Densidad de carga de un plano a partir del trabajo, ciclo frigorífico con una recta, espira que sale de un campo, RLC a partir de la resonancia, Young | ❌ |
@@ -125,7 +125,7 @@ Cada ejercicio tiene un botón **Solución** y, adentro, un botón **Solución p
 | [Final](2012-05-24-final.md) | 24/05/2012 | Ciclo con una adiabática, dieléctrico entre placas cargadas, espira en un campo que crece, corrección del factor de potencia, doble rendija con difracción | ❌ |
 | [Final](2012-02-16-final.md) | 16/02/2012 | Capacitor esférico con dieléctrico, red de difracción, RLC con capacidad variable, expansión isotérmica irreversible sobre agua y hielo, barra giratoria y momento | ❌ |
 | [Final](2011-12-22-final.md) | 22/12/2011 | Campo de un arco cargado, capacitores que se reconectan con una llave, fem en un toroide por un cable en su eje, RLC serie, expansión adiabática | ❌ |
-| [Final](2011-12-15-final.md) | 15/12/2011 | Compresión adiabática y enfriamiento, red de difracción, campo y trabajo de un alambre cargado, selector de velocidades, RLC por potencia y desfasaje | ❌ |
+| [Final](2011-12-15-final.md) | 15/12/2011 | Compresión adiabática y enfriamiento, red de difracción, campo y trabajo de un alambre cargado, selector de velocidades, RLC por potencia y desfasaje | ✅ Impresa, sin firma |
 | [Final](2011-12-01-final.md) | 01/12/2011 | Compresión adiabática, capacitor con dos capas, bobina entre dos conductores, campo en el centro de una espira cuadrada, potencia de un RLC | ❌ |
 | [Final](2011-09-22-final.md) | 22/09/2011 | Barras térmicas en serie y en paralelo, gas diatómico a presión constante, Young, circuito con capacitor, cable coaxial | ❌ |
 | [Final](2011-08-03-final.md) | 03/08/2011 | Péndulo cargado entre placas, barras térmicas en paralelo, circuito con instrumentos, autoinductancia de un toroide, sintonía de un RLC | ❌ |
@@ -146,5 +146,6 @@ Cada ejercicio tiene un botón **Solución** y, adentro, un botón **Solución p
 | [Final](2010-02-25-final.md) | 25/02/2010 | Ciclo de tres tramos, esferas conductoras con dieléctrico, reparto de carga entre capacitores, varilla con fuente en un campo magnético, RC serie en alterna, experiencia de Young | ❌ |
 | [Final](2010-02-18-final.md) | 18/02/2010 | Ciclo rectangular, trabajo para reunir tres cargas, circuito con capacitor, campo de un cable coaxial, fem en una varilla entre dos cables, difracción por una ranura | ❌ |
 | [Final](2010-02-11-final.md) | 11/02/2010 | Pared con conducción y convección, posición de fuerza nula entre dos cargas, capacidad de un cable coaxial, campo de un hilo doblado en semicircunferencia, inductancia propia y mutua de un solenoide, difracción por una rendija | ❌ |
+| [Final](sin-fecha-1-final.md) | Sin fecha (1) | Isocora e isobara en función de la temperatura inicial, esfera cargada que sale del centro de un anillo, Young, RLC serie, campo de dos semicircunferencias | ✅ Impresa, sin firma |
 
 Ver también los exámenes del [1er Parcial](../Primer%20Parcial/README.md) y del [2º Parcial](../Segundo%20Parcial/README.md). Volver al [inicio](../README.md).
