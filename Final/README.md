@@ -105,5 +105,6 @@ Cada ejercicio tiene un botón **Solución** y, adentro, un botón **Solución p
 | [Final](2014-10-01-final.md) | 01/10/2014 | Dos evoluciones entre los mismos estados, máquina térmica, partícula frente a un plano cargado, cuatro cargas en un cuadrado, capacitor con dieléctrico en un circuito, cable que atraviesa una espira, difracción, RLC | ❌ |
 | [Final](2014-07-30-final.md) | 30/07/2014 | Entropía al mezclar con hielo, resistencia que calienta aceite y conducción, carga en equilibrio sobre un anillo, inducción mutua con dos cables, diagrama de fases RC, isótopos en un campo magnético | ✅ Impresa (errores en 2a, 3a y 4b) |
 | [Final](2014-07-16-final.md) | 16/07/2014 | Flujo en un cubo con campo variable, tres cargas alineadas, pared de dos capas y frigorífica, fuerza de un alambre sobre una bobina, lámpara con inductancia en serie, Young | ✅ Impresa (error en 4a) |
+| [Final](2014-05-27-final.md) | 27/05/2014 | Isoterma y proceso lineal, campo y trabajo de un hilo, bobina dentro de un solenoide, RL que pasa a resonancia, Young con máximo ausente | ❌ |
 
 Ver también los exámenes del [1er Parcial](../Primer%20Parcial/README.md) y del [2º Parcial](../Segundo%20Parcial/README.md). Volver al [inicio](../README.md).
