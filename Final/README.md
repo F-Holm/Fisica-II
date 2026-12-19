@@ -121,5 +121,6 @@ Cada ejercicio tiene un botón **Solución** y, adentro, un botón **Solución p
 | [Final](2012-08-01-final.md) | 01/08/2012 | Cantidad de franjas de Young, cáscara conductora con carga en el centro, puente de resistencias con potencia máxima, bobina real en resonancia, campo nulo entre dos alambres | ❌ |
 | [Final](2012-07-25-final.md) | 25/07/2012 | Lámina cargada, circuito con capacitores en serie, campo a partir de la corriente inducida, hielo en un calorímetro, red de difracción | ❌ |
 | [Final](2012-05-24-final.md) | 24/05/2012 | Ciclo con una adiabática, dieléctrico entre placas cargadas, espira en un campo que crece, corrección del factor de potencia, doble rendija con difracción | ❌ |
+| [Final](2012-02-16-final.md) | 16/02/2012 | Capacitor esférico con dieléctrico, red de difracción, RLC con capacidad variable, expansión isotérmica irreversible sobre agua y hielo, barra giratoria y momento | ❌ |
 
 Ver también los exámenes del [1er Parcial](../Primer%20Parcial/README.md) y del [2º Parcial](../Segundo%20Parcial/README.md). Volver al [inicio](../README.md).
