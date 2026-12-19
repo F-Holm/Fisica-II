@@ -118,5 +118,6 @@ Cada ejercicio tiene un botón **Solución** y, adentro, un botón **Solución p
 | [Final](2013-02-28-final.md) | 28/02/2013 | Densidad de carga de un plano a partir del trabajo, ciclo frigorífico con una recta, espira que sale de un campo, RLC a partir de la resonancia, Young | ❌ |
 | [Final](2013-02-21-final.md) | 21/02/2013 | Calor específico de un sólido, diferencia de potencial de un hilo, circuito con dos baterías y capacitor, espira alrededor de un solenoide, red de difracción | ✅ Respuestas a mano, sin firma |
 | [Final](2013-02-14-final.md) | 14/02/2013 | Reconexión de capacitores, central que aprovecha el calor del océano, Young, puente de Wheatstone, generador de alterna | ✅ Respuestas a mano, sin firma |
+| [Final](2012-08-01-final.md) | 01/08/2012 | Cantidad de franjas de Young, cáscara conductora con carga en el centro, puente de resistencias con potencia máxima, bobina real en resonancia, campo nulo entre dos alambres | ❌ |
 
 Ver también los exámenes del [1er Parcial](../Primer%20Parcial/README.md) y del [2º Parcial](../Segundo%20Parcial/README.md). Volver al [inicio](../README.md).
