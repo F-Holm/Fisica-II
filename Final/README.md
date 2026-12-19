@@ -115,5 +115,6 @@ Cada ejercicio tiene un botón **Solución** y, adentro, un botón **Solución p
 | [Final](2013-08-07-final.md) | 07/08/2013 | Compresión adiabática y enfriamiento, red de difracción, campo y trabajo de un alambre cargado, selector de velocidades, RLC por potencia y desfasaje | ❌ |
 | [Final](2013-07-31-final.md) | 31/07/2013 | Ciclo con una adiabática, doble ranura, circuito de resistencias con capacitor, campo de dos conductores, RC en alterna | ❌ |
 | [Final](2013-05-22-final.md) | 22/05/2013 | Ciclo con una isoterma, Young con máximo ausente, circuito de tres fuentes con capacitor, hilo y carga puntual, barra que gira en un campo | ❌ |
+| [Final](2013-02-28-final.md) | 28/02/2013 | Densidad de carga de un plano a partir del trabajo, ciclo frigorífico con una recta, espira que sale de un campo, RLC a partir de la resonancia, Young | ❌ |
 
 Ver también los exámenes del [1er Parcial](../Primer%20Parcial/README.md) y del [2º Parcial](../Segundo%20Parcial/README.md). Volver al [inicio](../README.md).
