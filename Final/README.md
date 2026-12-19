@@ -102,5 +102,6 @@ Cada ejercicio tiene un botón **Solución** y, adentro, un botón **Solución p
 | [Final](2014-12-16-final.md) | 16/12/2014 | Mezcla de agua y hielo, varillas en serie, anillo y alambre cargados, esfera con dieléctrico y cascarón, espira en un campo que decae, carga inducida al girar una bobina, RLC por diagrama de impedancias | ❌ |
 | [Final](2014-12-09-final.md) | 09/12/2014 | Ciclo en el plano P-V, anillo con carga variable, circuito con capacitor y amperímetro, bobina en un campo que crece, barra que cae en un cuadro, RLC por potencia aparente y resonancia | ❌ |
 | [Final](2014-10-01-final.md) | 01/10/2014 | Dos evoluciones entre los mismos estados, máquina térmica, partícula frente a un plano cargado, cuatro cargas en un cuadrado, capacitor con dieléctrico en un circuito, cable que atraviesa una espira, difracción, RLC | ❌ |
+| [Final](2014-07-30-final.md) | 30/07/2014 | Entropía al mezclar con hielo, resistencia que calienta aceite y conducción, carga en equilibrio sobre un anillo, inducción mutua con dos cables, diagrama de fases RC, isótopos en un campo magnético | ✅ Impresa (errores en 2a, 3a y 4b) |
 
 Ver también los exámenes del [1er Parcial](../Primer%20Parcial/README.md) y del [2º Parcial](../Segundo%20Parcial/README.md). Volver al [inicio](../README.md).

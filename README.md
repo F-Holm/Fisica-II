@@ -176,6 +176,7 @@ Exámenes finales resueltos, del más reciente al más antiguo.
 | [Final](Final/2014-12-16-final.md) | 16/12/2014 |
 | [Final](Final/2014-12-09-final.md) | 09/12/2014 |
 | [Final](Final/2014-10-01-final.md) | 01/10/2014 |
+| [Final](Final/2014-07-30-final.md) | 30/07/2014 |
 
 ## Cómo usar los ejercicios
 
