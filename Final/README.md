@@ -130,5 +130,6 @@ Cada ejercicio tiene un botón **Solución** y, adentro, un botón **Solución p
 | [Final](2011-05-27-final.md) | 27/05/2011 | Convección y ciclo de Carnot, trabajo para armar un dipolo, Biot-Savart en una espira circular, autoinductancia de un solenoide, RLC por factor de potencia y resonancia | ❌ |
 | [Final](2011-03-10-final.md) | 10/03/2011 | Dieléctrico con y sin batería, puente de resistencias con potencia máxima, fuerza sobre un electrón, bobina real en resonancia, medio ciclo de Carnot | ❌ |
 | [Final](2011-03-03-final.md) | 03/03/2011 | Varilla cargada sobre su eje, circuito con tres pilas, fuerza dentro de un solenoide, RLC en resonancia, evolución con presión proporcional a la temperatura | ❌ |
+| [Final](2011-02-24-final.md) | 24/02/2011 | Isoterma e isocora, trabajo en el campo de dos cargas, RC en alterna, varilla sobre rieles, difracción de una ranura | ❌ |
 
 Ver también los exámenes del [1er Parcial](../Primer%20Parcial/README.md) y del [2º Parcial](../Segundo%20Parcial/README.md). Volver al [inicio](../README.md).
