@@ -112,5 +112,6 @@ Cada ejercicio tiene un botón **Solución** y, adentro, un botón **Solución p
 | [Final](2013-12-10-final.md) | 10/12/2013 | Campo y potencial de dos cargas, flujo de un alambre en un rectángulo, circuito de tres ramas con capacitor, RLC, gas monoatómico a presión constante | ❌ |
 | [Final](2013-12-03-final.md) | 03/12/2013 | Circuito con dos fuentes y dos capacitores, vapor para calentar cobre, RLC con capacitores en paralelo, carga en campos cruzados, difracción de una ranura | ❌ |
 | [Final](2013-09-26-final.md) | 26/09/2013 | Potencial de un anillo y una carga, aislación de una pared, RLC por potencia y resonancia, conexión de capacitores con dieléctrico, espira giratoria | ❌ |
+| [Final](2013-08-07-final.md) | 07/08/2013 | Compresión adiabática y enfriamiento, red de difracción, campo y trabajo de un alambre cargado, selector de velocidades, RLC por potencia y desfasaje | ❌ |
 
 Ver también los exámenes del [1er Parcial](../Primer%20Parcial/README.md) y del [2º Parcial](../Segundo%20Parcial/README.md). Volver al [inicio](../README.md).
