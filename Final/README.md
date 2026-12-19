@@ -124,6 +124,7 @@ Cada ejercicio tiene un botón **Solución** y, adentro, un botón **Solución p
 | [Final](2012-07-25-final.md) | 25/07/2012 | Lámina cargada, circuito con capacitores en serie, campo a partir de la corriente inducida, hielo en un calorímetro, red de difracción | ❌ |
 | [Final](2012-05-24-final.md) | 24/05/2012 | Ciclo con una adiabática, dieléctrico entre placas cargadas, espira en un campo que crece, corrección del factor de potencia, doble rendija con difracción | ❌ |
 | [Final](2012-02-16-final.md) | 16/02/2012 | Capacitor esférico con dieléctrico, red de difracción, RLC con capacidad variable, expansión isotérmica irreversible sobre agua y hielo, barra giratoria y momento | ❌ |
+| [Final](2011-12-22-final.md) | 22/12/2011 | Campo de un arco cargado, capacitores que se reconectan con una llave, fem en un toroide por un cable en su eje, RLC serie, expansión adiabática | ❌ |
 | [Final](2011-12-15-final.md) | 15/12/2011 | Compresión adiabática y enfriamiento, red de difracción, campo y trabajo de un alambre cargado, selector de velocidades, RLC por potencia y desfasaje | ❌ |
 | [Final](2011-12-01-final.md) | 01/12/2011 | Compresión adiabática, capacitor con dos capas, bobina entre dos conductores, campo en el centro de una espira cuadrada, potencia de un RLC | ❌ |
 | [Final](2011-09-22-final.md) | 22/09/2011 | Barras térmicas en serie y en paralelo, gas diatómico a presión constante, Young, circuito con capacitor, cable coaxial | ❌ |
