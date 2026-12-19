@@ -119,5 +119,6 @@ Cada ejercicio tiene un botón **Solución** y, adentro, un botón **Solución p
 | [Final](2013-02-21-final.md) | 21/02/2013 | Calor específico de un sólido, diferencia de potencial de un hilo, circuito con dos baterías y capacitor, espira alrededor de un solenoide, red de difracción | ✅ Respuestas a mano, sin firma |
 | [Final](2013-02-14-final.md) | 14/02/2013 | Reconexión de capacitores, central que aprovecha el calor del océano, Young, puente de Wheatstone, generador de alterna | ✅ Respuestas a mano, sin firma |
 | [Final](2012-08-01-final.md) | 01/08/2012 | Cantidad de franjas de Young, cáscara conductora con carga en el centro, puente de resistencias con potencia máxima, bobina real en resonancia, campo nulo entre dos alambres | ❌ |
+| [Final](2012-07-25-final.md) | 25/07/2012 | Lámina cargada, circuito con capacitores en serie, campo a partir de la corriente inducida, hielo en un calorímetro, red de difracción | ❌ |
 
 Ver también los exámenes del [1er Parcial](../Primer%20Parcial/README.md) y del [2º Parcial](../Segundo%20Parcial/README.md). Volver al [inicio](../README.md).
